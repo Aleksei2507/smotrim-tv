@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1795921578,
-  "updatedAt": "2026-11-29T03:02:04Z",
+  "revision": 1795938903,
+  "updatedAt": "2026-11-29T07:55:00Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,241 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt0995747",
+      "ids": [
+        "tt0995747"
+      ],
+      "imdbId": "tt0995747",
+      "name": "Русалка",
+      "type": "movie",
+      "year": "2007",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/72adb52307e992633be366cccc62a453315b6556c3549c099ba9313fbf321f99.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6dac433f19aa3f13a977306630346e49fe049932544df98b32a1a2a1729e0a4e.jpg",
+      "description": "Алиса - хроническая неудачница. Но в одном ей сказочно повезло - Алиса умеет говорить с морем и обладает даром влиять на происходящие в мире события. Достигнув 18-летия, Алиса решает попытать счастья в Москве. В столице Алису поджидают новые неприятности и первая в жизни влюбленность… без взаимно…",
+      "originalName": "Mermaid",
+      "aliases": [
+        "Русалка",
+        "Mermaid"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Фэнтези"
+      ],
+      "imdbRating": "7.2",
+      "runtime": "115 мин",
+      "card": "cards/f0ad94357a99142019424f31f89fa6f335e2e08fe576d70bff9ed58848a2b6c2.json",
+      "sha256": "f0ad94357a99142019424f31f89fa6f335e2e08fe576d70bff9ed58848a2b6c2",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt1343703",
+      "ids": [
+        "tt1343703"
+      ],
+      "imdbId": "tt1343703",
+      "name": "Брестская крепость",
+      "type": "movie",
+      "year": "2010",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1a7aea1326c7866289b311b7d47483ddb269790e7cafc7c4ccfdfe8b7fe29f76.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/86d273067bec416281645d1b427dd86c29d2e2f6f4d9680a00bae723aaa399d1.jpg",
+      "description": "История о героической обороне Брестской крепости, которая приняла на себя первый удар немецко-фашистских захватчиков 22 июня 1941 года. Рассказ о трёх главных очагах сопротивления, возглавляемых командиром полка Петром Гавриловым, комиссаром Ефимом Фоминым и начальником 9-й погранзаставы Андреем…",
+      "originalName": "Fortress of War",
+      "aliases": [
+        "Брестская крепость",
+        "Fortress of War"
+      ],
+      "genres": [
+        "Боевик",
+        "Драма",
+        "Военный"
+      ],
+      "imdbRating": "7.4",
+      "runtime": "138 мин",
+      "card": "cards/f551a5eb3ed9636aaddfee590aa8efc9da1243a96397b56169bbc883bd1dcfbf.json",
+      "sha256": "f551a5eb3ed9636aaddfee590aa8efc9da1243a96397b56169bbc883bd1dcfbf",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt37535840",
+      "ids": [
+        "tt37535840"
+      ],
+      "imdbId": "tt37535840",
+      "name": "Ёлки 12",
+      "type": "movie",
+      "year": "2025",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7e7d0e32ca0392931796db665958ccef23268b671cb218bf399534dd3ea20c47.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/18517584b779a62b051a99214025b366f36947becd003aac727e9ffb49165e12.jpg",
+      "description": "В канун Нового года девятилетний Ваня из Кирова, узнав о расставании родителей, отправляется в Великий Устюг, чтобы попросить Деда Мороза о чуде.",
+      "originalName": "Yolki 12",
+      "aliases": [
+        "Ёлки 12",
+        "Yolki 12"
+      ],
+      "genres": [
+        "Комедия",
+        "Приключения"
+      ],
+      "imdbRating": "3.6",
+      "runtime": "85 мин",
+      "card": "cards/ce034df0fb9d099b6c5daff2c027d8cc95ed9485f57d13a6e5d9a389d884d80c.json",
+      "sha256": "ce034df0fb9d099b6c5daff2c027d8cc95ed9485f57d13a6e5d9a389d884d80c",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt32462790",
+      "ids": [
+        "tt32462790"
+      ],
+      "imdbId": "tt32462790",
+      "name": "Ёлки 11",
+      "type": "movie",
+      "year": "2024",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/36997a8588360d86d415f66359535ca68a57aa9ef5ae862617349483ee3086fc.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/dfe965deb0fb358e3f9c174ec84863e0bf3dfaefaed4562c88c7404eb6baa6aa.jpg",
+      "description": "Судьбы многих людей из разных уголков страны переплетутся самым неожиданным образом, чтобы поздравить одинокую учительницу Валентину Михайловну. Всем им предстоит осознать нечто важное и сделать правильный выбор, чтобы вступить в Новый год с новыми надеждами.",
+      "originalName": "Yolki 11",
+      "aliases": [
+        "Ёлки 11",
+        "Yolki 11"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "imdbRating": "4.2",
+      "runtime": "96 мин",
+      "card": "cards/6f176abc93d71b26184025e1d490b763ee47394227a5dc039c041c9ac4a27811.json",
+      "sha256": "6f176abc93d71b26184025e1d490b763ee47394227a5dc039c041c9ac4a27811",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt28115289",
+      "ids": [
+        "tt28115289"
+      ],
+      "imdbId": "tt28115289",
+      "name": "Ёлки 10",
+      "type": "movie",
+      "year": "2023",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2e3f34c7b63bd03c907177317ed8dfdcb3c9f0906ce949bf8790e45c0a7c07e4.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2e27694f2b409c20f881dcd684e80e63150a0881fd25b97cb289a0d6d9bf8786.jpg",
+      "description": "В новогоднюю ночь всегда есть место чуду, даже если ты вдруг перестал в него верить. Геннадич, коротающий свой век в доме престарелых под Санкт-Петербургом, обретёт свою настоящую семью. Начинающей блогерше Ларисе из Тюмени предстоит узнать, на что ради близких готов её супруг. Марине из Татарста…",
+      "originalName": "Yolki  10",
+      "aliases": [
+        "Ёлки 10",
+        "Yolki  10"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "imdbRating": "3.2",
+      "runtime": "90 мин",
+      "card": "cards/014465b0625282a87054289ab667b6b361921967e282f935118ff826861ffd40.json",
+      "sha256": "014465b0625282a87054289ab667b6b361921967e282f935118ff826861ffd40",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt22059202",
+      "ids": [
+        "tt22059202"
+      ],
+      "imdbId": "tt22059202",
+      "name": "Ёлки 9",
+      "type": "movie",
+      "year": "2022",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6320580cc0238f1ad6dc86e3de7aaecf808139183b9ffa171d40d00e3bdf495c.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/de94770033f80c984c45712bd1dbba8233dccdb2bf0977c22d733d1c8922fada.jpg",
+      "description": "За считанные часы до праздника все с замиранием сердца надеются на чудо. Вся деревня Глухарево готовится с размахом встречать зарубежную кинозвезду. В Тюмени домохозяйке и будущей блогерше необходимо выиграть пари с мужем. В Екатеринбурге влюбленный ролевик разрывается между семейным счастьем и э…",
+      "originalName": "Yolki 9",
+      "aliases": [
+        "Ёлки 9",
+        "Yolki 9"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Семейный"
+      ],
+      "imdbRating": "3.5",
+      "runtime": "94 мин",
+      "card": "cards/702896caa9ee2fe157bc48c77f23e1f0ca2cdf212347ea21cd00dc7f21314b53.json",
+      "sha256": "702896caa9ee2fe157bc48c77f23e1f0ca2cdf212347ea21cd00dc7f21314b53",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt9615680",
+      "ids": [
+        "tt9615680"
+      ],
+      "imdbId": "tt9615680",
+      "name": "Ёлки последние",
+      "type": "movie",
+      "year": "2018",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/32a4688d73a676de5d09d2654a20e178e7b2972c4a8502fa9ec92ffed298757d.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6a3be419135fceca9a47fa943d8ecc3b3916d8267df4787067eb8a9af8a8f69d.jpg",
+      "description": "«Ёлки Последние» станут самыми трогательными, добрыми и волшебными из всех, потому что любимые герои будут прощаться со зрителями. В киноальманах войдет пять новогодних историй. В новелле «Сосны» миллениал поможет своему брутальному отчиму дяде Юре сделать предложение руки и сердца. В «Братьях» н…",
+      "originalName": "Yolki 7",
+      "aliases": [
+        "Ёлки последние",
+        "Yolki 7"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Семейный"
+      ],
+      "imdbRating": "4.2",
+      "runtime": "96 мин",
+      "card": "cards/208a90fdb7f089773ddc57587180cf5f6e72893284c657bc000ae74fd145ac53.json",
+      "sha256": "208a90fdb7f089773ddc57587180cf5f6e72893284c657bc000ae74fd145ac53",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt6907804",
+      "ids": [
+        "tt6907804"
+      ],
+      "imdbId": "tt6907804",
+      "name": "Ёлки новые",
+      "type": "movie",
+      "year": "2017",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/23f050320a8c17168b36f37413d62a06eed6194528567d10f14fd850f0758e07.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c9aa2030cbb1b64f134ae935a3b3b8bf2814aef25fcab51ede56d9e0ccb1715d.jpg",
+      "description": "В декабре 2017 будет жарко! Дружба Жени и Бори едва не сгорит в огне семейного скандала; глубоко беременная Снегурочка отправится в Одиссею по нижегородским семьям; отчаянная Галя из Новосибирска пойдет на все, чтобы провести ночь с любимым врачом; экстремальный поход в лес за елкой станет провер…",
+      "originalName": "Yolki novye",
+      "aliases": [
+        "Ёлки новые",
+        "Yolki novye"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Семейный"
+      ],
+      "imdbRating": "4.2",
+      "runtime": "85 мин",
+      "card": "cards/7592ce139a644971ea7da3c95307281edfcdcc9c0a777592c225fda6d700a26d.json",
+      "sha256": "7592ce139a644971ea7da3c95307281edfcdcc9c0a777592c225fda6d700a26d",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt14141754",
       "ids": [
@@ -25,8 +260,7 @@
       "description": "2040 год. Евгений и Александра уже 20 лет в браке, их отношения похожи на высохший урюк. Развестись у них тоже не получается, поскольку расторжение брака — очень дорогая процедура. Но судьба дает им шанс: Евгений и Александра попадают в прошлое, в тот самый день 20 лет назад, когда влюбленный Жен…",
       "originalName": "Couple from the Future",
       "aliases": [
-        "Пара из будущего",
-        "Couple from the Future"
+        "Пара из будущего"
       ],
       "genres": [
         "Комедия",
@@ -35,8 +269,8 @@
       ],
       "imdbRating": "6.3",
       "runtime": "104 мин",
-      "card": "cards/1bcad17e35f2cca4abcf2f1ba6951baa27467e0ed684c810fc1bb183fa1bfdfc.json",
-      "sha256": "1bcad17e35f2cca4abcf2f1ba6951baa27467e0ed684c810fc1bb183fa1bfdfc",
+      "card": "cards/a047cdc42c414534d35ca05d0b390e779d2d5108328c53c106a9046f405180d4.json",
+      "sha256": "a047cdc42c414534d35ca05d0b390e779d2d5108328c53c106a9046f405180d4",
       "localized": true,
       "provider": "github"
     },
@@ -55,8 +289,7 @@
       "description": "Фильм, рассказывающий о жизни и любви выдающегося боевого офицера военно-морского флота, полярного исследователя, а затем ставшего адмиралом, верховного правителя России - Александра Васильевича Колчака и Анны Тимиревой. События разворачиваются в период 1916-1920 годов на фоне крушения Российской…",
       "originalName": "Admiral",
       "aliases": [
-        "Адмиралъ",
-        "Admiral"
+        "Адмиралъ"
       ],
       "genres": [
         "Биография",
@@ -65,8 +298,8 @@
       ],
       "imdbRating": "6.6",
       "runtime": "123 мин",
-      "card": "cards/f2e86d8319e08de2dbd3e12c99646ab7d9df023a9aa2fc0a33425687d4e5b22b.json",
-      "sha256": "f2e86d8319e08de2dbd3e12c99646ab7d9df023a9aa2fc0a33425687d4e5b22b",
+      "card": "cards/c9dea74e6d34a892faf869ed9432138ef9dda9c50083f5945c17c72178de0200.json",
+      "sha256": "c9dea74e6d34a892faf869ed9432138ef9dda9c50083f5945c17c72178de0200",
       "localized": true,
       "provider": "github"
     },
@@ -116,8 +349,7 @@
       "description": "История о мальчике Савве десяти лет, который живёт в маленькой лесной деревне. Когда-то деревню от врагов защищали благородные белые волки. Но однажды волки исчезли и на деревню напала банда свирепых Гиен. Савве удаётся сбежать в лес, где он знакомится с  Ангой - последним белым волком. \n\nАнга ра…",
       "originalName": "A Warrior's Tail",
       "aliases": [
-        "Савва. Сердце воина",
-        "A Warrior's Tail"
+        "Савва. Сердце воина"
       ],
       "genres": [
         "Мультфильм",
@@ -126,8 +358,8 @@
       ],
       "imdbRating": "4.4",
       "runtime": "85 мин",
-      "card": "cards/9f5c963f7b5bf6b4d985d5f5b718f8dc091461e060866253b98b421cb7f0d7cf.json",
-      "sha256": "9f5c963f7b5bf6b4d985d5f5b718f8dc091461e060866253b98b421cb7f0d7cf",
+      "card": "cards/e3dfe3997f9e605f6944e441df0c04b033c091bcfae5055a8a193c92edf17601.json",
+      "sha256": "e3dfe3997f9e605f6944e441df0c04b033c091bcfae5055a8a193c92edf17601",
       "localized": true,
       "provider": "github"
     },
@@ -186,8 +418,8 @@
       ],
       "imdbRating": "7.7",
       "runtime": "57 мин",
-      "card": "cards/d74e321ae2c3b57c6612a4518f6cd9e5055df0eb1065ea4eb42a92a64b9fd812.json",
-      "sha256": "d74e321ae2c3b57c6612a4518f6cd9e5055df0eb1065ea4eb42a92a64b9fd812",
+      "card": "cards/25790ddd544a9b59923c525520821d26f3fe56f6026b721ad83af0d2cd38bdd5.json",
+      "sha256": "25790ddd544a9b59923c525520821d26f3fe56f6026b721ad83af0d2cd38bdd5",
       "localized": true,
       "provider": "github"
     },
@@ -216,8 +448,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "45 мин",
-      "card": "cards/34ea2b8d6dd63fde1742f83c7d28a793761ef8eda3cd9bc1d762a5f381652649.json",
-      "sha256": "34ea2b8d6dd63fde1742f83c7d28a793761ef8eda3cd9bc1d762a5f381652649",
+      "card": "cards/115f1106f233b290ad75bf5516fabd67a956f64fa5a470d07375fa61d2ece65d.json",
+      "sha256": "115f1106f233b290ad75bf5516fabd67a956f64fa5a470d07375fa61d2ece65d",
       "localized": true,
       "provider": "github"
     },

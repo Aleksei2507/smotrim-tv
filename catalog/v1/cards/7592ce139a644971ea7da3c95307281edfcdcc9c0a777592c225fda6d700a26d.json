@@ -1,0 +1,88 @@
+{
+  "id": "tt6907804",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/23f050320a8c17168b36f37413d62a06eed6194528567d10f14fd850f0758e07.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c9aa2030cbb1b64f134ae935a3b3b8bf2814aef25fcab51ede56d9e0ccb1715d.jpg",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Семейный"
+  ],
+  "runtime": "85 мин",
+  "imdbRating": "4.2",
+  "releaseInfo": "2017",
+  "trailers": [],
+  "name": "Ёлки новые",
+  "description": "В декабре 2017 будет жарко! Дружба Жени и Бори едва не сгорит в огне семейного скандала; глубоко беременная Снегурочка отправится в Одиссею по нижегородским семьям; отчаянная Галя из Новосибирска пойдет на все, чтобы провести ночь с любимым врачом; экстремальный поход в лес за елкой станет проверкой на прочность для юного хипстера из Тюмени и его потенциального отчима. Новые и хорошо знакомые герои «Ёлок» влюбляются, ссорятся и мирятся, совершают геройские поступки и попадают впросак, лишь бы найти на Новый год настоящую родственную душу, как один смелый мальчик из Хабаровска, сбежавший в поисках новой мамы в Москву. И помочь им может только чудо… или вся страна!",
+  "aliases": [
+    "Ёлки новые",
+    "Yolki novye"
+  ],
+  "kpId": 1045310,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt6907804.json",
+    "https://www.kinopoisk.ru/film/1045310/"
+  ],
+  "year": "2017",
+  "imdbId": "tt6907804",
+  "ids": [
+    "tt6907804"
+  ],
+  "originalName": "Yolki novye",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-11-29T07:55:00Z",
+  "sources": [
+    {
+      "title": "Елки новые (Жора Крыжовников, Дмитрий Киселев, Александр Карпиловский) [2017, Россия, комедия, мелодрама, WEB-DL 1080p] Original Rus",
+      "magnet": "magnet:?xt=urn:btih:F46A327BE981C07A2671EDB9768AF21CC8FB67FD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 3500398346,
+      "size": "3.26 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Елки новые (Жора Крыжовников, Дмитрий Киселев, Александр Карпиловский) [2017, Россия, комедия, мелодрама, WEB-DL 1080p] Original Rus"
+    },
+    {
+      "title": "Елки новые / 2017 / РУ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:145A2F1A1B490D71975E316023F95A8D4A814BD4",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 3532610600,
+      "size": "3.29 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Елки новые / 2017 / РУ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Елки новые (Жора Крыжовников, Дмитрий Киселев, Александр Карпиловский) [2017, Россия, комедия, мелодрама, WEB-DL 2160p, HDR10] Original Rus",
+      "magnet": "magnet:?xt=urn:btih:E8D7043BB16358025546D025FC3A7A6BACE698C8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 12466142576,
+      "size": "11.61 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Елки новые (Жора Крыжовников, Дмитрий Киселев, Александр Карпиловский) [2017, Россия, комедия, мелодрама, WEB-DL 2160p, HDR10] Original Rus"
+    },
+    {
+      "title": "Елки новые / 2017 / РУ / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:9C7F736A3A4CF07C14503590FACA1699190E7B14",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 1900523028,
+      "size": "1.77 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Елки новые / 2017 / РУ / WEB-DL (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-11-29T07:53:34Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt6907804/img",
+    "background": "https://images.metahub.space/background/medium/tt6907804/img"
+  }
+}

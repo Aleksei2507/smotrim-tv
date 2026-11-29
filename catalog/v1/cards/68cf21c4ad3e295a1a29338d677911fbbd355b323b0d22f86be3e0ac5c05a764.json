@@ -1,0 +1,89 @@
+{
+  "id": "tt1343703",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt1343703/img",
+  "background": "https://images.metahub.space/background/medium/tt1343703/img",
+  "genres": [
+    "Боевик",
+    "Драма",
+    "Военный"
+  ],
+  "runtime": "138 мин",
+  "imdbRating": "7.4",
+  "releaseInfo": "2010",
+  "trailers": [
+    {
+      "source": "XvWbUj_jlMw",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Брестская крепость",
+  "description": "История о героической обороне Брестской крепости, которая приняла на себя первый удар немецко-фашистских захватчиков 22 июня 1941 года. Рассказ о трёх главных очагах сопротивления, возглавляемых командиром полка Петром Гавриловым, комиссаром Ефимом Фоминым и начальником 9-й погранзаставы Андреем Кижеватовым.",
+  "aliases": [
+    "Брестская крепость",
+    "Fortress of War"
+  ],
+  "kpId": 436263,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt1343703.json",
+    "https://www.kinopoisk.ru/film/436263/"
+  ],
+  "year": "2010",
+  "imdbId": "tt1343703",
+  "ids": [
+    "tt1343703"
+  ],
+  "originalName": "Fortress of War",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-11-29T07:53:34Z",
+  "sources": [
+    {
+      "title": "Брестская крепость (Александр Котт) [2010, Россия, Беларусь, военная драма, BDRip 1080p]",
+      "magnet": "magnet:?xt=urn:btih:F8F1BE26CF48615D954216BB95C23C8E56DF1B0C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 15429670010,
+      "size": "14.37 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Брестская крепость (Александр Котт) [2010, Россия, Беларусь, военная драма, BDRip 1080p]"
+    },
+    {
+      "title": "Брестская крепость / Крепость / Серии: 1-4 из 4 (Александр Котт) [2010, драма, военный, HDTV 1080p] [Полная телеверсия] Sub Rus",
+      "magnet": "magnet:?xt=urn:btih:B333CED2D5DE9DC39B0FE0D759A037D9BF3519E1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 7720203714,
+      "size": "7.19 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Брестская крепость / Крепость / Серии: 1-4 из 4 (Александр Котт) [2010, драма, военный, HDTV 1080p] [Полная телеверсия] Sub Rus"
+    },
+    {
+      "title": "Брестская крепость (2010) BDRip 720p от New-Team",
+      "magnet": "magnet:?xt=urn:btih:d8bb68e9d97a27238fef249f78f2c51d1ff42ba1&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 3113851289,
+      "size": "2.90 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Брестская крепость (2010) BDRip 720p от New-Team"
+    },
+    {
+      "title": "Брестская крепость (Александр Котт) [2010, Россия, Беларусь, драма, военный, BDRip 720p]",
+      "magnet": "magnet:?xt=urn:btih:95D5207F35FCA01B05E1C745E6DB0EE69C4A8CF9&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 4681514352,
+      "size": "4.36 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Брестская крепость (Александр Котт) [2010, Россия, Беларусь, драма, военный, BDRip 720p]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-11-29T07:53:34Z"
+}

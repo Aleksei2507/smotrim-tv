@@ -1,0 +1,67 @@
+{
+  "id": "tt0995747",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt0995747/img",
+  "background": "https://images.metahub.space/background/medium/tt0995747/img",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Фэнтези"
+  ],
+  "runtime": "115 мин",
+  "imdbRating": "7.2",
+  "releaseInfo": "2007",
+  "trailers": [
+    {
+      "source": "Wb0TF1fTx3c",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Русалка",
+  "description": "Алиса - хроническая неудачница. Но в одном ей сказочно повезло - Алиса умеет говорить с морем и обладает даром влиять на происходящие в мире события. Достигнув 18-летия, Алиса решает попытать счастья в Москве. В столице Алису поджидают новые неприятности и первая в жизни влюбленность… без взаимности.\n\nМогут ли волшебные способности Алисы помочь ей завладеть сердцем Саши, или она вновь потерпит неудачу? Сгоряча пожелав Саше смерти, Алиса осознает, что ее воля будет исполнена. Теперь Алиса готова на все, чтобы спасти Сашу, даже ценой собственной жизни.",
+  "aliases": [
+    "Русалка",
+    "Mermaid"
+  ],
+  "kpId": 278156,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0995747.json",
+    "https://www.kinopoisk.ru/film/278156/"
+  ],
+  "year": "2007",
+  "imdbId": "tt0995747",
+  "ids": [
+    "tt0995747"
+  ],
+  "originalName": "Mermaid",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-11-29T07:53:34Z",
+  "sources": [
+    {
+      "title": "Русалка (2007) WEB-DL [H.264/1080p]",
+      "magnet": "magnet:?xt=urn:btih:300D74845987C5EDCE283B57A5DABF53EFF6222C",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 4026531840,
+      "size": "3.75 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Русалка (2007) WEB-DL [H.264/1080p]"
+    },
+    {
+      "title": "Русалка (Анна Меликян) [2007, Россия, драма, WEB-DL 720p]",
+      "magnet": "magnet:?xt=urn:btih:6A506749891D54B0DDC64D5B4933F2D851C2403C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 2115271393,
+      "size": "1.97 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Русалка (Анна Меликян) [2007, Россия, драма, WEB-DL 720p]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-11-29T07:53:34Z"
+}
