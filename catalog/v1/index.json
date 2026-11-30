@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796009208,
-  "updatedAt": "2026-11-30T03:24:58Z",
+  "revision": 1796029024,
+  "updatedAt": "2026-11-30T08:57:03Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,67 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt0120125",
+      "ids": [
+        "tt0120125"
+      ],
+      "imdbId": "tt0120125",
+      "name": "Сибирский цирюльник",
+      "type": "movie",
+      "year": "1998",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fdbd77da6409f85ee6d30689334df8bdf4e8c44535973f00fa6cfea0857854cb.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/51b5f30f856ec0fc068dfad7366e11e10f3d5814dce04543c5e863f827a12f5d.jpg",
+      "description": "Годы правления Александра III. «Сибирский цирюльник» - паровая самоходная лесопилка, заказ на производство которой пытается получить в российских государственных органах американский авантюрист Маккрэкен. Для своей поддержки он вызывает в Москву Джейн, чья задача - обворожить генерала Радлова и у…",
+      "originalName": "The Barber of Siberia",
+      "aliases": [
+        "Сибирский цирюльник",
+        "The Barber of Siberia"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "История"
+      ],
+      "imdbRating": "7.7",
+      "runtime": "180 мин",
+      "card": "cards/ea5958efb90d9268ed322e3da06b8d98b8e9a8cc99f9fe898c07db94af729060.json",
+      "sha256": "ea5958efb90d9268ed322e3da06b8d98b8e9a8cc99f9fe898c07db94af729060",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt32880884",
+      "ids": [
+        "tt32880884"
+      ],
+      "imdbId": "tt32880884",
+      "name": "Девятая планета",
+      "type": "movie",
+      "year": "2026",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/aaf3463629339946d20a12f814abdd37ca098a01e320abfcc6032a0049841f27.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/01cd830f6a6b472dd1b9d69ee75d83439c04a99ecaef3f554d8a85b5f71985bd.jpg",
+      "description": "фильм Николая Рыбникова",
+      "originalName": "The Ultimate Planet",
+      "aliases": [
+        "Девятая планета",
+        "The Ultimate Planet",
+        "Devyataya planeta"
+      ],
+      "genres": [
+        "Драма",
+        "Боевик",
+        "Приключения"
+      ],
+      "imdbRating": "4.8",
+      "runtime": "106 мин",
+      "card": "cards/006ec74a37bbc0aaf0a702a7785c721fb2e3c029fb0f37e0e00cd3874076a388.json",
+      "sha256": "006ec74a37bbc0aaf0a702a7785c721fb2e3c029fb0f37e0e00cd3874076a388",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt0995747",
       "ids": [
@@ -25,8 +86,7 @@
       "description": "Алиса - хроническая неудачница. Но в одном ей сказочно повезло - Алиса умеет говорить с морем и обладает даром влиять на происходящие в мире события. Достигнув 18-летия, Алиса решает попытать счастья в Москве. В столице Алису поджидают новые неприятности и первая в жизни влюбленность… без взаимно…",
       "originalName": "Mermaid",
       "aliases": [
-        "Русалка",
-        "Mermaid"
+        "Русалка"
       ],
       "genres": [
         "Комедия",
@@ -35,8 +95,8 @@
       ],
       "imdbRating": "7.2",
       "runtime": "115 мин",
-      "card": "cards/f0ad94357a99142019424f31f89fa6f335e2e08fe576d70bff9ed58848a2b6c2.json",
-      "sha256": "f0ad94357a99142019424f31f89fa6f335e2e08fe576d70bff9ed58848a2b6c2",
+      "card": "cards/21c05d4670c130f3c746dd4398f564d6ac4aba3ba0fff48a1ceff65fb3912bae.json",
+      "sha256": "21c05d4670c130f3c746dd4398f564d6ac4aba3ba0fff48a1ceff65fb3912bae",
       "localized": true,
       "provider": "github"
     },
@@ -55,8 +115,7 @@
       "description": "История о героической обороне Брестской крепости, которая приняла на себя первый удар немецко-фашистских захватчиков 22 июня 1941 года. Рассказ о трёх главных очагах сопротивления, возглавляемых командиром полка Петром Гавриловым, комиссаром Ефимом Фоминым и начальником 9-й погранзаставы Андреем…",
       "originalName": "Fortress of War",
       "aliases": [
-        "Брестская крепость",
-        "Fortress of War"
+        "Брестская крепость"
       ],
       "genres": [
         "Боевик",
@@ -65,8 +124,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "138 мин",
-      "card": "cards/f551a5eb3ed9636aaddfee590aa8efc9da1243a96397b56169bbc883bd1dcfbf.json",
-      "sha256": "f551a5eb3ed9636aaddfee590aa8efc9da1243a96397b56169bbc883bd1dcfbf",
+      "card": "cards/ea1037ad345e716936ff9f1136b9f1115a97a0004ed8451e842074d6fc072d59.json",
+      "sha256": "ea1037ad345e716936ff9f1136b9f1115a97a0004ed8451e842074d6fc072d59",
       "localized": true,
       "provider": "github"
     },
@@ -85,8 +144,7 @@
       "description": "В канун Нового года девятилетний Ваня из Кирова, узнав о расставании родителей, отправляется в Великий Устюг, чтобы попросить Деда Мороза о чуде.",
       "originalName": "Yolki 12",
       "aliases": [
-        "Ёлки 12",
-        "Yolki 12"
+        "Ёлки 12"
       ],
       "genres": [
         "Комедия",
@@ -94,8 +152,8 @@
       ],
       "imdbRating": "3.6",
       "runtime": "85 мин",
-      "card": "cards/ce034df0fb9d099b6c5daff2c027d8cc95ed9485f57d13a6e5d9a389d884d80c.json",
-      "sha256": "ce034df0fb9d099b6c5daff2c027d8cc95ed9485f57d13a6e5d9a389d884d80c",
+      "card": "cards/1c81af991a2e40014c2d8429e61f219ca4497c5686fbc55b85d31ac947ddb9c3.json",
+      "sha256": "1c81af991a2e40014c2d8429e61f219ca4497c5686fbc55b85d31ac947ddb9c3",
       "localized": true,
       "provider": "github"
     },
@@ -114,16 +172,15 @@
       "description": "Судьбы многих людей из разных уголков страны переплетутся самым неожиданным образом, чтобы поздравить одинокую учительницу Валентину Михайловну. Всем им предстоит осознать нечто важное и сделать правильный выбор, чтобы вступить в Новый год с новыми надеждами.",
       "originalName": "Yolki 11",
       "aliases": [
-        "Ёлки 11",
-        "Yolki 11"
+        "Ёлки 11"
       ],
       "genres": [
         "Комедия"
       ],
       "imdbRating": "4.2",
       "runtime": "96 мин",
-      "card": "cards/6f176abc93d71b26184025e1d490b763ee47394227a5dc039c041c9ac4a27811.json",
-      "sha256": "6f176abc93d71b26184025e1d490b763ee47394227a5dc039c041c9ac4a27811",
+      "card": "cards/a33a96990555cbae983c25244a450cde7a3568c32c6584ca31907114c45f8d40.json",
+      "sha256": "a33a96990555cbae983c25244a450cde7a3568c32c6584ca31907114c45f8d40",
       "localized": true,
       "provider": "github"
     },
@@ -142,16 +199,15 @@
       "description": "В новогоднюю ночь всегда есть место чуду, даже если ты вдруг перестал в него верить. Геннадич, коротающий свой век в доме престарелых под Санкт-Петербургом, обретёт свою настоящую семью. Начинающей блогерше Ларисе из Тюмени предстоит узнать, на что ради близких готов её супруг. Марине из Татарста…",
       "originalName": "Yolki  10",
       "aliases": [
-        "Ёлки 10",
-        "Yolki  10"
+        "Ёлки 10"
       ],
       "genres": [
         "Комедия"
       ],
       "imdbRating": "3.2",
       "runtime": "90 мин",
-      "card": "cards/014465b0625282a87054289ab667b6b361921967e282f935118ff826861ffd40.json",
-      "sha256": "014465b0625282a87054289ab667b6b361921967e282f935118ff826861ffd40",
+      "card": "cards/38f6102479380dcaf5c22b019c9c47330b88b75d78335d06712b0acb6f82f21a.json",
+      "sha256": "38f6102479380dcaf5c22b019c9c47330b88b75d78335d06712b0acb6f82f21a",
       "localized": true,
       "provider": "github"
     },
@@ -170,8 +226,7 @@
       "description": "За считанные часы до праздника все с замиранием сердца надеются на чудо. Вся деревня Глухарево готовится с размахом встречать зарубежную кинозвезду. В Тюмени домохозяйке и будущей блогерше необходимо выиграть пари с мужем. В Екатеринбурге влюбленный ролевик разрывается между семейным счастьем и э…",
       "originalName": "Yolki 9",
       "aliases": [
-        "Ёлки 9",
-        "Yolki 9"
+        "Ёлки 9"
       ],
       "genres": [
         "Комедия",
@@ -180,8 +235,8 @@
       ],
       "imdbRating": "3.5",
       "runtime": "94 мин",
-      "card": "cards/702896caa9ee2fe157bc48c77f23e1f0ca2cdf212347ea21cd00dc7f21314b53.json",
-      "sha256": "702896caa9ee2fe157bc48c77f23e1f0ca2cdf212347ea21cd00dc7f21314b53",
+      "card": "cards/a2713f2f2e75aa34d407b1762f03b28072954ac68c108309ce0f9f4f5a505478.json",
+      "sha256": "a2713f2f2e75aa34d407b1762f03b28072954ac68c108309ce0f9f4f5a505478",
       "localized": true,
       "provider": "github"
     },

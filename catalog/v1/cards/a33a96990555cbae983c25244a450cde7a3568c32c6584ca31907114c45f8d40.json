@@ -1,0 +1,73 @@
+{
+  "id": "tt32462790",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/36997a8588360d86d415f66359535ca68a57aa9ef5ae862617349483ee3086fc.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/dfe965deb0fb358e3f9c174ec84863e0bf3dfaefaed4562c88c7404eb6baa6aa.jpg",
+  "genres": [
+    "Комедия"
+  ],
+  "runtime": "96 мин",
+  "imdbRating": "4.2",
+  "releaseInfo": "2024",
+  "trailers": [],
+  "name": "Ёлки 11",
+  "description": "Судьбы многих людей из разных уголков страны переплетутся самым неожиданным образом, чтобы поздравить одинокую учительницу Валентину Михайловну. Всем им предстоит осознать нечто важное и сделать правильный выбор, чтобы вступить в Новый год с новыми надеждами.",
+  "aliases": [
+    "Ёлки 11"
+  ],
+  "kpId": 5627252,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/5627252/"
+  ],
+  "year": "2024",
+  "imdbId": "tt32462790",
+  "ids": [
+    "tt32462790"
+  ],
+  "originalName": "Yolki 11",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-11-30T08:55:43Z",
+  "sources": [
+    {
+      "title": "Елки 11 (2024) WEBRip [H.264/1080p]",
+      "magnet": "magnet:?xt=urn:btih:BC813B3F6661C1F43C56468084E4B924CC4295FE",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 3801046056,
+      "size": "3.54 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Елки 11 (2024) WEBRip [H.264/1080p]"
+    },
+    {
+      "title": "Елки 11 (Александр Карпиловский, Александр Котт, Сергей Трофимов) [2024, Россия, комедия, WEB-DL 1080p] Original Rus",
+      "magnet": "magnet:?xt=urn:btih:2824E6519D9B182A594FB4B89ACDF80BE4D3E9D4&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 3618509946,
+      "size": "3.37 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Елки 11 (Александр Карпиловский, Александр Котт, Сергей Трофимов) [2024, Россия, комедия, WEB-DL 1080p] Original Rus"
+    },
+    {
+      "title": "Елки 11 / 2024 / РУ / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:A47F8484EBF17A4AE3ACEE863CF97F8028E6E2A3",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 2609192632,
+      "size": "2.43 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Елки 11 / 2024 / РУ / WEB-DL (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-11-29T07:53:34Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt32462790/img",
+    "background": "https://live.metahub.space/background/medium/tt32462790/img"
+  }
+}

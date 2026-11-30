@@ -1,0 +1,73 @@
+{
+  "id": "tt28115289",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2e3f34c7b63bd03c907177317ed8dfdcb3c9f0906ce949bf8790e45c0a7c07e4.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2e27694f2b409c20f881dcd684e80e63150a0881fd25b97cb289a0d6d9bf8786.jpg",
+  "genres": [
+    "Комедия"
+  ],
+  "runtime": "90 мин",
+  "imdbRating": "3.2",
+  "releaseInfo": "2023",
+  "trailers": [],
+  "name": "Ёлки 10",
+  "description": "В новогоднюю ночь всегда есть место чуду, даже если ты вдруг перестал в него верить. Геннадич, коротающий свой век в доме престарелых под Санкт-Петербургом, обретёт свою настоящую семью. Начинающей блогерше Ларисе из Тюмени предстоит узнать, на что ради близких готов её супруг. Марине из Татарстана — научиться любить то, что действительно важно для её мужа. А геймерша Таня из Нижнего Новгорода поймёт, что настоящая любовь — это совсем не игра.",
+  "aliases": [
+    "Ёлки 10"
+  ],
+  "kpId": 5324995,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/5324995/"
+  ],
+  "year": "2023",
+  "imdbId": "tt28115289",
+  "ids": [
+    "tt28115289"
+  ],
+  "originalName": "Yolki  10",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-11-30T08:55:43Z",
+  "sources": [
+    {
+      "title": "Елки 10 (Дамир Мифтахов, Иван Чехов) [2023, Россия, комедия, WEB-DL 1080p] + Sub Rus + Original Rus",
+      "magnet": "magnet:?xt=urn:btih:8866CB444066DE0501F43975FCBDE0994C53309C&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 3639984783,
+      "size": "3.39 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Елки 10 (Дамир Мифтахов, Иван Чехов) [2023, Россия, комедия, WEB-DL 1080p] + Sub Rus + Original Rus"
+    },
+    {
+      "title": "Ёлки 10 (2023) WEB-DL 1080p",
+      "magnet": "magnet:?xt=urn:btih:8613faccca9d5d61a29da11d551c0904467705f0&dn=YOlKi.10.2023.WEB-DL.1080p.ExKinoRay.mkv&tr=udp://tracker.openbittorrent.com:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://explodie.org:6969",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 3908420239,
+      "size": "3.64 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Ёлки 10 (2023) WEB-DL 1080p"
+    },
+    {
+      "title": "Ёлки 10 (2023) WEB-DL 720p",
+      "magnet": "magnet:?xt=urn:btih:5d91b4225f009fd5b632e68bfc6e6cb6a6e43c96&dn=YOlKi.10.2023.WEB-DL.720p.ExKinoRay.mkv&tr=udp://tracker.openbittorrent.com:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://explodie.org:6969",
+      "quality": "720p",
+      "source": "JacRed · megapeer",
+      "bytes": 2684354560,
+      "size": "2.50 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Ёлки 10 (2023) WEB-DL 720p"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-11-29T07:53:34Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt28115289/img",
+    "background": "https://live.metahub.space/background/medium/tt28115289/img"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": "tt0120125",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fdbd77da6409f85ee6d30689334df8bdf4e8c44535973f00fa6cfea0857854cb.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/51b5f30f856ec0fc068dfad7366e11e10f3d5814dce04543c5e863f827a12f5d.jpg",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "История"
+  ],
+  "runtime": "180 мин",
+  "imdbRating": "7.7",
+  "releaseInfo": "1998",
+  "trailers": [
+    {
+      "source": "GzeuxbthFg8",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Сибирский цирюльник",
+  "description": "Годы правления Александра III. «Сибирский цирюльник» - паровая самоходная лесопилка, заказ на производство которой пытается получить в российских государственных органах американский авантюрист Маккрэкен. Для своей поддержки он вызывает в Москву Джейн, чья задача - обворожить генерала Радлова и уговорить его дать согласие на разработку машины. По пути Джейн знакомится с юнкером Андреем Толстым.",
+  "aliases": [
+    "Сибирский цирюльник",
+    "The Barber of Siberia"
+  ],
+  "kpId": 16445,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0120125.json",
+    "https://www.kinopoisk.ru/film/16445/"
+  ],
+  "year": "1998",
+  "imdbId": "tt0120125",
+  "ids": [
+    "tt0120125"
+  ],
+  "originalName": "The Barber of Siberia",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-11-30T08:57:03Z",
+  "sources": [
+    {
+      "title": "Сибирский цирюльник / 1998 / РУ / HEVC / WEBRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:5D0F30295E39584D602368706C4BE16D5B61899F",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 11188389806,
+      "size": "10.42 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Сибирский цирюльник / 1998 / РУ / HEVC / WEBRip (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-11-30T08:55:43Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0120125/img",
+    "background": "https://images.metahub.space/background/medium/tt0120125/img"
+  }
+}
