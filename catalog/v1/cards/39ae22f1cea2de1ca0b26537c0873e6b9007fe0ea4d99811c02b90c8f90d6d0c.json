@@ -1,0 +1,80 @@
+{
+  "id": "tt9615680",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/32a4688d73a676de5d09d2654a20e178e7b2972c4a8502fa9ec92ffed298757d.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6a3be419135fceca9a47fa943d8ecc3b3916d8267df4787067eb8a9af8a8f69d.jpg",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Семейный"
+  ],
+  "runtime": "96 мин",
+  "imdbRating": "4.2",
+  "releaseInfo": "2018",
+  "trailers": [
+    {
+      "source": "wI-b0WLceZ4",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Ёлки последние",
+  "description": "«Ёлки Последние» станут самыми трогательными, добрыми и волшебными из всех, потому что любимые герои будут прощаться со зрителями. В киноальманах войдет пять новогодних историй. В новелле «Сосны» миллениал поможет своему брутальному отчиму дяде Юре сделать предложение руки и сердца. В «Братьях» неразлучные друзья Боря и Женя вновь окажутся на грани расставания, потому что Женя собирается вернуться в Якутск. Лыжник и сноубордист перевернут весь город ради улыбки одной красавицы в новелле «Ресторан быстрого знакомства». «Вокзал на троих» расскажет историю о простой девушке из Воронежа, отправившейся в погоню за своим счастьем — столичным актером Комаровским, а в новелле «Вредный дедушка» Снегурочка поедет спасать одинокого, но очень ворчливого дедушку.",
+  "aliases": [
+    "Ёлки последние"
+  ],
+  "kpId": 1181562,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/1181562/"
+  ],
+  "year": "2018",
+  "imdbId": "tt9615680",
+  "ids": [
+    "tt9615680"
+  ],
+  "originalName": "Yolki 7",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-01T16:34:17Z",
+  "sources": [
+    {
+      "title": "Елки Последние (Тимур Бекмамбетов, Егор Баранов, Анна Пармас) [2018, Россия, комедия, WEB-DL 1080p] Original Rus + Sub Eng",
+      "magnet": "magnet:?xt=urn:btih:53B73140EA5662E17B5E10B4D729500D7FB0CF27&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 3554085437,
+      "size": "3.31 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Елки Последние (Тимур Бекмамбетов, Егор Баранов, Анна Пармас) [2018, Россия, комедия, WEB-DL 1080p] Original Rus + Sub Eng"
+    },
+    {
+      "title": "Елки последние (Тимур Бекмамбетов, Егор Баранов, Анна Пармас) [2018, Россия, комедия, WEB-DL 2160p, HDR10] Original Rus + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:EC768DB9A42EE3FF22BE6109E4722942CAB984AD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 14280766259,
+      "size": "13.30 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Елки последние (Тимур Бекмамбетов, Егор Баранов, Анна Пармас) [2018, Россия, комедия, WEB-DL 2160p, HDR10] Original Rus + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Елки Последние / 2018 / РУ / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:CDD28A1C1B0E2F745B8200F15031027C24E1C44E",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 3189013217,
+      "size": "2.97 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Елки Последние / 2018 / РУ / WEB-DL (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-11-29T07:53:34Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt9615680/img",
+    "background": "https://images.metahub.space/background/medium/tt9615680/img"
+  }
+}

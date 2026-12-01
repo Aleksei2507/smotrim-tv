@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796107951,
-  "updatedAt": "2026-12-01T06:50:00Z",
+  "revision": 1796143843,
+  "updatedAt": "2026-12-01T16:34:17Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -25,8 +25,7 @@
       "description": "Годы правления Александра III. «Сибирский цирюльник» - паровая самоходная лесопилка, заказ на производство которой пытается получить в российских государственных органах американский авантюрист Маккрэкен. Для своей поддержки он вызывает в Москву Джейн, чья задача - обворожить генерала Радлова и у…",
       "originalName": "The Barber of Siberia",
       "aliases": [
-        "Сибирский цирюльник",
-        "The Barber of Siberia"
+        "Сибирский цирюльник"
       ],
       "genres": [
         "Комедия",
@@ -35,8 +34,8 @@
       ],
       "imdbRating": "7.7",
       "runtime": "180 мин",
-      "card": "cards/ea5958efb90d9268ed322e3da06b8d98b8e9a8cc99f9fe898c07db94af729060.json",
-      "sha256": "ea5958efb90d9268ed322e3da06b8d98b8e9a8cc99f9fe898c07db94af729060",
+      "card": "cards/89f9a8001bf4877d62f06a7320163fe43e9b6d56fd4df0798b0d878a13b42288.json",
+      "sha256": "89f9a8001bf4877d62f06a7320163fe43e9b6d56fd4df0798b0d878a13b42288",
       "localized": true,
       "provider": "github"
     },
@@ -255,8 +254,7 @@
       "description": "«Ёлки Последние» станут самыми трогательными, добрыми и волшебными из всех, потому что любимые герои будут прощаться со зрителями. В киноальманах войдет пять новогодних историй. В новелле «Сосны» миллениал поможет своему брутальному отчиму дяде Юре сделать предложение руки и сердца. В «Братьях» н…",
       "originalName": "Yolki 7",
       "aliases": [
-        "Ёлки последние",
-        "Yolki 7"
+        "Ёлки последние"
       ],
       "genres": [
         "Комедия",
@@ -265,8 +263,8 @@
       ],
       "imdbRating": "4.2",
       "runtime": "96 мин",
-      "card": "cards/208a90fdb7f089773ddc57587180cf5f6e72893284c657bc000ae74fd145ac53.json",
-      "sha256": "208a90fdb7f089773ddc57587180cf5f6e72893284c657bc000ae74fd145ac53",
+      "card": "cards/39ae22f1cea2de1ca0b26537c0873e6b9007fe0ea4d99811c02b90c8f90d6d0c.json",
+      "sha256": "39ae22f1cea2de1ca0b26537c0873e6b9007fe0ea4d99811c02b90c8f90d6d0c",
       "localized": true,
       "provider": "github"
     },
@@ -285,8 +283,7 @@
       "description": "В декабре 2017 будет жарко! Дружба Жени и Бори едва не сгорит в огне семейного скандала; глубоко беременная Снегурочка отправится в Одиссею по нижегородским семьям; отчаянная Галя из Новосибирска пойдет на все, чтобы провести ночь с любимым врачом; экстремальный поход в лес за елкой станет провер…",
       "originalName": "Yolki novye",
       "aliases": [
-        "Ёлки новые",
-        "Yolki novye"
+        "Ёлки новые"
       ],
       "genres": [
         "Комедия",
@@ -295,8 +292,8 @@
       ],
       "imdbRating": "4.2",
       "runtime": "85 мин",
-      "card": "cards/7592ce139a644971ea7da3c95307281edfcdcc9c0a777592c225fda6d700a26d.json",
-      "sha256": "7592ce139a644971ea7da3c95307281edfcdcc9c0a777592c225fda6d700a26d",
+      "card": "cards/7224bf73e657e36e17bf51320404309d25e40931c5d9cd7f049535c3be266540.json",
+      "sha256": "7224bf73e657e36e17bf51320404309d25e40931c5d9cd7f049535c3be266540",
       "localized": true,
       "provider": "github"
     },
@@ -443,8 +440,8 @@
       ],
       "imdbRating": "6.0",
       "runtime": "106 мин",
-      "card": "cards/8f9c30afaae6af3da23a72d5efb027f24abd47d7f0ac02cb5c3e879af8f0b602.json",
-      "sha256": "8f9c30afaae6af3da23a72d5efb027f24abd47d7f0ac02cb5c3e879af8f0b602",
+      "card": "cards/56479352aa51b4c841cfa278f4e9c29cdf454b48d086e8d98d14659cae1fb4dc.json",
+      "sha256": "56479352aa51b4c841cfa278f4e9c29cdf454b48d086e8d98d14659cae1fb4dc",
       "localized": true,
       "provider": "github"
     },
@@ -523,8 +520,7 @@
       "description": "В октябре 1943 года заключённые лагеря Собибор во главе с лейтенантом Красной армии Александром Печерским поднимают восстание — единственное успешное восстание в нацистском лагере смерти.",
       "originalName": "Sobibor",
       "aliases": [
-        "Собибор",
-        "Sobibor"
+        "Собибор"
       ],
       "genres": [
         "Драма",
@@ -533,8 +529,8 @@
       ],
       "imdbRating": "6.4",
       "runtime": "110 мин",
-      "card": "cards/e4e412736ed2176fd999f6ee6184767367ef8649c17428d101b6d53fb16a78c2.json",
-      "sha256": "e4e412736ed2176fd999f6ee6184767367ef8649c17428d101b6d53fb16a78c2",
+      "card": "cards/111dc4ea433d45c5c68996c0956a6cc57b638520d8078a6f73c966ff98ffe7e6.json",
+      "sha256": "111dc4ea433d45c5c68996c0956a6cc57b638520d8078a6f73c966ff98ffe7e6",
       "localized": true,
       "provider": "github"
     },
