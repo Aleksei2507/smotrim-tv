@@ -1,0 +1,201 @@
+{
+  "id": "tt31038430",
+  "type": "series",
+  "poster": "https://images.metahub.space/poster/small/tt31038430/img",
+  "background": "https://images.metahub.space/background/medium/tt31038430/img",
+  "genres": [
+    "Драма",
+    "Детектив",
+    "Триллер"
+  ],
+  "runtime": "53 мин",
+  "imdbRating": "6.8",
+  "releaseInfo": "2025–",
+  "trailers": [
+    {
+      "source": "uZvZfqiAhdQ",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Жёны на охоте",
+  "description": "Софи О’Нил, бывшая политическая пиарщица, решает с мужем и сыном переехать из Бостона в тихий городок на востоке Техаса. Там она знакомится со светской львицей Марго Бэнкс, которая устраивает для местных женщин клуб, где можно выпить, пострелять по тарелочкам и обсудить всё на свете. Софи поддается обаянию Марго, но понимает, что дело неладно, когда на окраине леса находят труп девочки, а участницы клуба оказываются первыми в списке подозреваемых.",
+  "aliases": [
+    "Жёны на охоте",
+    "The Hunting Wives"
+  ],
+  "kpId": 8350499,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt31038430.json",
+    "https://www.kinopoisk.ru/film/8350499/"
+  ],
+  "year": "2025",
+  "imdbId": "tt31038430",
+  "ids": [
+    "tt31038430"
+  ],
+  "originalName": "The Hunting Wives",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-02T21:59:08Z",
+  "videos": [
+    {
+      "id": "tt31038430:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2025-07-21"
+    },
+    {
+      "id": "tt31038430:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2025-07-21"
+    },
+    {
+      "id": "tt31038430:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2025-07-21"
+    },
+    {
+      "id": "tt31038430:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2025-07-21"
+    },
+    {
+      "id": "tt31038430:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2025-07-21"
+    },
+    {
+      "id": "tt31038430:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2025-07-21"
+    },
+    {
+      "id": "tt31038430:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2025-07-21"
+    },
+    {
+      "id": "tt31038430:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2025-07-21"
+    },
+    {
+      "id": "tt31038430:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "id": "tt31038430:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "id": "tt31038430:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "id": "tt31038430:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "id": "tt31038430:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "id": "tt31038430:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "id": "tt31038430:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2026-11-26T11:00:00.000Z"
+    },
+    {
+      "id": "tt31038430:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-11-26T11:00:00.000Z"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Жены на охоте / Жены-охотницы / The Hunting Wives / Сезон: 1 / Серии: 1-8 из 8 (Шерил Дунье, Дженнифер Гетцингер, Мелани Мейрон, Джули Энн Робинсон) [2025, США, триллер, драма, детектив, WEB-DL 1080p] 2 x MVO (TVShows, LE-Production) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:5D023CC9C4CEC137DF9139FAFCACBD5445078C1A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 19252190904,
+      "size": "17.93 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Жены на охоте / Жены-охотницы / The Hunting Wives / Сезон: 1 / Серии: 1-8 из 8 (Шерил Дунье, Дженнифер Гетцингер, Мелани Мейрон, Джули Энн Робинсон) [2025, США, триллер, драма, детектив, WEB-DL 1080p] 2 x MVO (TVShows, LE-Production) + Original + Sub (Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-02T21:59:08Z"
+}

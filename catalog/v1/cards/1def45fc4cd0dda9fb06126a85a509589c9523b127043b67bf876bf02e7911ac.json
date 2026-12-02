@@ -1,0 +1,86 @@
+{
+  "id": "tt29611136",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt29611136/img",
+  "background": "https://images.metahub.space/background/medium/tt29611136/img",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Фэнтези"
+  ],
+  "runtime": "105 мин",
+  "imdbRating": "7.4",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "kA9NfV4pM_Q",
+      "type": "Trailer"
+    },
+    {
+      "source": "UVAki9SGrlg",
+      "type": "Trailer"
+    },
+    {
+      "source": "HP0BWBWn14I",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Плетёный муж",
+  "description": "Одинокая рыбачка, живущая на окраине небольшой прибрежной деревни, всю жизнь терпит насмешки от своих соседей. Однажды, устав от одиночества, она обращается к местному корзинщику и заказывает себе мужа, сплетённого из лозы. Её неожиданная привязанность к причудливому творению пробуждает ревность и угрожает порядкам деревни.",
+  "aliases": [
+    "Плетёный муж",
+    "Wicker"
+  ],
+  "kpId": 11095481,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt29611136.json",
+    "https://www.kinopoisk.ru/film/11095481/"
+  ],
+  "year": "2026",
+  "imdbId": "tt29611136",
+  "ids": [
+    "tt29611136"
+  ],
+  "originalName": "Wicker",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-02T21:59:08Z",
+  "sources": [
+    {
+      "title": "Плетёный муж / Wicker (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:ee638943347065b21c9d0c24053a29d7acf247bb&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 8536247500,
+      "size": "7.95 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плетёный муж / Wicker (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Плетёный муж / Wicker (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:5459c13e86cb2423fda877803343029861252166&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 12938588979,
+      "size": "12.05 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плетёный муж / Wicker (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Плетёный муж / Wicker (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:6f02cdcf9530b7f86e4e9f2141f2657fa5ceea73&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 5325759447,
+      "size": "4.96 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плетёный муж / Wicker (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-02T21:59:08Z"
+}

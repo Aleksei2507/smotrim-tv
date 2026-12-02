@@ -1,0 +1,111 @@
+{
+  "id": "tt12003946",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt12003946/img",
+  "background": "https://images.metahub.space/background/medium/tt12003946/img",
+  "genres": [
+    "Боевик",
+    "Комедия",
+    "Триллер"
+  ],
+  "runtime": "112 мин",
+  "imdbRating": "6.7",
+  "releaseInfo": "2022",
+  "trailers": [
+    {
+      "source": "a53e4HHnx_s",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Жестокая ночь",
+  "description": "В канун Рождества вооружённая группа захватывает в заложники состоятельную семью, ведь в сейфе находится большой куш — 300 миллионов долларов. Незадолго до этого захваченные в плен родители подарили 7-летней дочери рацию, по которой можно связаться с Сантой. И брутальный Санта не бросит девочку в беде.",
+  "aliases": [
+    "Жестокая ночь",
+    "Violent Night"
+  ],
+  "kpId": 4860756,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt12003946.json",
+    "https://www.kinopoisk.ru/film/4860756/"
+  ],
+  "year": "2022",
+  "imdbId": "tt12003946",
+  "ids": [
+    "tt12003946"
+  ],
+  "originalName": "Violent Night",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-02T21:59:08Z",
+  "sources": [
+    {
+      "title": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, боевик, комедия, криминал, WEB-DL 1080p] 2x MVO + Sub (Eng) + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:58C88A934D4DCDD2A4A195ED6C5ECF1B72AE337D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 7763153387,
+      "size": "7.23 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, боевик, комедия, криминал, WEB-DL 1080p] 2x MVO + Sub (Eng) + Original Eng"
+    },
+    {
+      "title": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, фэнтези, боевик, триллер, комедия, криминал, BDRip 1080p] Dub (Bravo Records Georgia) + MVO (Jaskier, TVShows) + VO (Михаил Яроцкий) + Dub (Ukr) + Original (Eng) + Sub (Rus, Eng, Ukr, Multi)",
+      "magnet": "magnet:?xt=urn:btih:9C4ED3AE859207CE758B7E3979409C9902811B4B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 17093969838,
+      "size": "15.92 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, фэнтези, боевик, триллер, комедия, криминал, BDRip 1080p] Dub (Bravo Records Georgia) + MVO (Jaskier, TVShows) + VO (Михаил Яроцкий) + Dub (Ukr) + Original (Eng) + Sub (Rus, Eng, Ukr, Multi)"
+    },
+    {
+      "title": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, боевик, комедия, криминал, WEB-DL 2160p, HDR10, HDR10+] Dub + 2x MVO + 2x Ukr + Original (Eng) + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:B0B566ECDB92A96C58D5F5FEDDA723729048DC7F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 22613002813,
+      "size": "21.06 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, боевик, комедия, криминал, WEB-DL 2160p, HDR10, HDR10+] Dub + 2x MVO + 2x Ukr + Original (Eng) + Sub (Rus, Ukr, Eng)"
+    },
+    {
+      "title": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, боевик, комедия, криминал, WEB-DL 2160p, SDR] Dub + 2x MVO + 2x Ukr + Original (Eng) + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:737EC5FC535D58D5B20117FBAB0F199E014C621D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 22655952486,
+      "size": "21.10 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, боевик, комедия, криминал, WEB-DL 2160p, SDR] Dub + 2x MVO + 2x Ukr + Original (Eng) + Sub (Rus, Ukr, Eng)"
+    },
+    {
+      "title": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, фэнтези, боевик, триллер, комедия, криминал, BDRip 720p] MVO (Jaskier) + MVO (TVShows) + VO (Михаил Яроцкий) + Sub Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:57E35DA6D0CDC2D455DE272DE9A84C8935A75667&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 5304284610,
+      "size": "4.94 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Жестокая ночь / Violent Night (Томми Виркола / Tommy Wirkola) [2022, США, Канада, фэнтези, боевик, триллер, комедия, криминал, BDRip 720p] MVO (Jaskier) + MVO (TVShows) + VO (Михаил Яроцкий) + Sub Eng + Original Eng"
+    },
+    {
+      "title": "Жестокая ночь / Violent Night (2022) WEB-DL [H.264/720p] [MVO]",
+      "magnet": "magnet:?xt=urn:btih:F53F6F76084A74BA57ACA973615CABF8511F902E",
+      "quality": "720p",
+      "source": "JacRed · nnmclub",
+      "bytes": 4778151116,
+      "size": "4.45 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Жестокая ночь / Violent Night (2022) WEB-DL [H.264/720p] [MVO]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-02T21:59:08Z"
+}

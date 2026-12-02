@@ -1,0 +1,263 @@
+{
+  "id": "tt31289994",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/16c2f4960152577238388a71f15e7d44fd22e9fdf62b7a3b2fda95564a1f71be.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4a15ad7bb9fc01928a2d6b201c5f24cd35ab2a3d173b223fd800a36f0a9987fe.jpg",
+  "genres": [
+    "Биография",
+    "Комедия",
+    "Криминал"
+  ],
+  "runtime": "51 мин",
+  "imdbRating": "7.3",
+  "releaseInfo": "2025–",
+  "trailers": [
+    {
+      "source": "cE9bq37W3Qo",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Подноготная",
+  "description": "Владелец книжного магазина в Талсе Ли Рэйбон с трудом сводит концы с концами, подрабатывает журналистом и расследует местную коррупцию. После самоубийства члена влиятельной семьи Уошбергов Ли начинает подозревать, что смерть была насильственной, и решает провести собственное расследование.",
+  "aliases": [
+    "Подноготная",
+    "The Lowdown"
+  ],
+  "kpId": 8042172,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt31289994.json",
+    "https://www.kinopoisk.ru/film/8042172/"
+  ],
+  "year": "2025",
+  "imdbId": "tt31289994",
+  "ids": [
+    "tt31289994"
+  ],
+  "originalName": "The Lowdown",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-02T22:01:18Z",
+  "videos": [
+    {
+      "id": "tt31289994:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2025-09-23"
+    },
+    {
+      "id": "tt31289994:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2025-09-23"
+    },
+    {
+      "id": "tt31289994:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2025-09-30"
+    },
+    {
+      "id": "tt31289994:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2025-10-07"
+    },
+    {
+      "id": "tt31289994:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2025-10-14"
+    },
+    {
+      "id": "tt31289994:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2025-10-21"
+    },
+    {
+      "id": "tt31289994:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2025-10-28"
+    },
+    {
+      "id": "tt31289994:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2025-11-04"
+    },
+    {
+      "id": "tt31289994:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-10-14"
+    },
+    {
+      "id": "tt31289994:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-10-14"
+    },
+    {
+      "id": "tt31289994:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-10-21"
+    },
+    {
+      "id": "tt31289994:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-10-28"
+    },
+    {
+      "id": "tt31289994:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-11-04"
+    },
+    {
+      "id": "tt31289994:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-11-11"
+    },
+    {
+      "id": "tt31289994:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2026-11-18"
+    },
+    {
+      "id": "tt31289994:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-12-25"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Подноготная / The Lowdown [S01] (2025) WEB-DL 1080p от Scarabey | P | Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:11ec29d9cfe098abfe2720ad9a5643dbd439e525&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 32588064358,
+      "size": "30.35 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Подноготная / The Lowdown [S01] (2025) WEB-DL 1080p от Scarabey | P | Red Head Sound"
+    },
+    {
+      "title": "Подноготная / The Lowdown (2025) WEB-DL [H.264/1080p] (сезон 1, серии 1-8 из 8) HDrezka, Red Head Sound, WStudio, TVShows, LE-Production (обновляемая)",
+      "magnet": "magnet:?xt=urn:btih:AB863E4B3B599C424A8552A6B682A7CAD03F79B1",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 32641751449,
+      "size": "30.40 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Подноготная / The Lowdown (2025) WEB-DL [H.264/1080p] (сезон 1, серии 1-8 из 8) HDrezka, Red Head Sound, WStudio, TVShows, LE-Production (обновляемая)"
+    },
+    {
+      "title": "Подноготная / The Lowdown / Сезон: 1 / Серии: 1-8 из 8 (Стерлин Харджо, Мэйкон Блэр, Данис Гуле) [2025, США, драма, биография, история, WEB-DL 1080p] 6 x MVO (HDrezka, Red Head Sound, LostFilm, WStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:07342EC7B184C47762798C8A33EF33CC494B8D87&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 36840081981,
+      "size": "34.31 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Подноготная / The Lowdown / Сезон: 1 / Серии: 1-8 из 8 (Стерлин Харджо, Мэйкон Блэр, Данис Гуле) [2025, США, драма, биография, история, WEB-DL 1080p] 6 x MVO (HDrezka, Red Head Sound, LostFilm, WStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Подноготная / The Lowdown / Сезон: 1 / Серии: 1-8 из 8 (Стерлин Харджо, Мэйкон Блэр, Данис Гуле) [2025, США, драма, биография, история, HDR10, HDR10+, Dolby Vision, WEB-DL 2160p, 4k] [Hybrid] 5 x MVO (HDrezka, Red Head Sound, WStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:515FB98B846A1E3F2772F3DF6E5B625F0061845D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 54256174366,
+      "size": "50.53 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Подноготная / The Lowdown / Сезон: 1 / Серии: 1-8 из 8 (Стерлин Харджо, Мэйкон Блэр, Данис Гуле) [2025, США, драма, биография, история, HDR10, HDR10+, Dolby Vision, WEB-DL 2160p, 4k] [Hybrid] 5 x MVO (HDrezka, Red Head Sound, WStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Подноготная / The Lowdown / Сезон: 2 / Серии: 1-8 из 8 (Стерлин Харджо, Мэйкон Блэр, Данис Гуле) [2026, США, драма, биография, история, WEB-DL 1080p] MVO (HDrezka, LostFilm, Red Head Sound) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:574C708D2D6F130839EE87C28EB74FB6CC974B73&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%D0%9F%D0%BE%D0%B4%D0%BD%D0%BE%D0%B3%D0%BE%D1%82%D0%BD%D0%B0%D1%8F%20%2F%20The%20Lowdown%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%202%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-8%20%D0%B8%D0%B7%208%20(%D0%A1%D1%82%D0%B5%D1%80%D0%BB%D0%B8%D0%BD%20%D0%A5%D0%B0%D1%80%D0%B4%D0%B6%D0%BE%2C%20%D0%9C%D1%8D%D0%B9%D0%BA%D0%BE%D0%BD%20%D0%91%D0%BB%D1%8D%D1%80%2C%20%D0%94%D0%B0%D0%BD%D0%B8%D1%81%20%D0%93%D1%83%D0%BB%D0%B5)%20%5B2026%2C%20%D0%A1%D0%A8%D0%90%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%B1%D0%B8%D0%BE%D0%B3%D1%80%D0%B0%D1%84%D0%B8%D1%8F%2C%20%D0%B8%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F%2C%20WEB-DL%201080p%5D%20",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 35079145390,
+      "size": "32.67 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Подноготная / The Lowdown / Сезон: 2 / Серии: 1-8 из 8 (Стерлин Харджо, Мэйкон Блэр, Данис Гуле) [2026, США, драма, биография, история, WEB-DL 1080p] MVO (HDrezka, LostFilm, Red Head Sound) + Original + Sub (Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-02T21:59:08Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt31289994/img",
+    "background": "https://images.metahub.space/background/medium/tt31289994/img"
+  }
+}

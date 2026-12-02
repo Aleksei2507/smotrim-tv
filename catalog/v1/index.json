@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796190455,
-  "updatedAt": "2026-12-02T05:45:04Z",
+  "revision": 1796248880,
+  "updatedAt": "2026-12-02T22:01:18Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,243 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt12003946",
+      "ids": [
+        "tt12003946"
+      ],
+      "imdbId": "tt12003946",
+      "name": "Жестокая ночь",
+      "type": "movie",
+      "year": "2022",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6f379ad6ab01fc348701c71c9f234cfc67057dc0418994a1a2e32d44a1d2203d.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7cb0d21cded070d96d0780cffe49ca29f05f5e751d098d8ab779f59ee355ad49.jpg",
+      "description": "В канун Рождества вооружённая группа захватывает в заложники состоятельную семью, ведь в сейфе находится большой куш — 300 миллионов долларов. Незадолго до этого захваченные в плен родители подарили 7-летней дочери рацию, по которой можно связаться с Сантой. И брутальный Санта не бросит девочку в…",
+      "originalName": "Violent Night",
+      "aliases": [
+        "Жестокая ночь",
+        "Violent Night"
+      ],
+      "genres": [
+        "Боевик",
+        "Комедия",
+        "Триллер"
+      ],
+      "imdbRating": "6.7",
+      "runtime": "112 мин",
+      "card": "cards/2867cb8037f6182388d913ad9446b8723a5b9b2f7a2689d8f8d751cd49d8e1f9.json",
+      "sha256": "2867cb8037f6182388d913ad9446b8723a5b9b2f7a2689d8f8d751cd49d8e1f9",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt13875494",
+      "ids": [
+        "tt13875494"
+      ],
+      "imdbId": "tt13875494",
+      "name": "Следопыт",
+      "type": "series",
+      "year": "2024",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fb13a4a9ce8cfa1a746e9a41d30b27b3585b052e3da3244b16ac4b13e13f885f.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/11989ca9966446a0c888db43509541460c34cc7d4f86c46c87c1d67ed17d2abb.jpg",
+      "description": "Колтер Шоу путешествует по стране на своем старом фургоне, чтобы помочь полиции и частным лицам раскрывать преступления и находить пропавших без вести людей, пока его последнее дело не меняет все.",
+      "originalName": "Tracker",
+      "aliases": [
+        "Следопыт",
+        "Tracker"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Драма"
+      ],
+      "imdbRating": "7.2",
+      "runtime": "42 мин",
+      "card": "cards/c894077ce4ca547f77fd16c2bcc05a3843ac32f42411006b5fef566552e456fe.json",
+      "sha256": "c894077ce4ca547f77fd16c2bcc05a3843ac32f42411006b5fef566552e456fe",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0212338",
+      "ids": [
+        "tt0212338"
+      ],
+      "imdbId": "tt0212338",
+      "name": "Знакомство с родителями",
+      "type": "movie",
+      "year": "2000",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/926e36ca395ef24c1a056f8c959ada728d4f8d0d02cf7e7b06051f503ae4b5f0.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/488184c7b210f9f9adf37f82fff8d260eae5db87a22d1cfc114f73f918ed86af.jpg",
+      "description": "Обладатель замечательной фамилии, санитар Грэг Трахер, отправляется за город, чтобы познакомиться с родителями своей девушки Пэм. Здесь Грэг собирается торжественно просить руки возлюбленной. Но, к несчастью, Грэг — парень невезучий, и любые благие начинания в его исполнении превращаются в сущий…",
+      "originalName": "Meet the Parents",
+      "aliases": [
+        "Знакомство с родителями",
+        "Meet the Parents"
+      ],
+      "genres": [
+        "Комедия",
+        "Мелодрама"
+      ],
+      "imdbRating": "7.0",
+      "runtime": "108 мин",
+      "card": "cards/64cd03fc095f00349b8728f7d29db3648591cdd8fbcc141ed784d20eb3c577e0.json",
+      "sha256": "64cd03fc095f00349b8728f7d29db3648591cdd8fbcc141ed784d20eb3c577e0",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt31289994",
+      "ids": [
+        "tt31289994"
+      ],
+      "imdbId": "tt31289994",
+      "name": "Подноготная",
+      "type": "series",
+      "year": "2025",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/16c2f4960152577238388a71f15e7d44fd22e9fdf62b7a3b2fda95564a1f71be.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4a15ad7bb9fc01928a2d6b201c5f24cd35ab2a3d173b223fd800a36f0a9987fe.jpg",
+      "description": "Владелец книжного магазина в Талсе Ли Рэйбон с трудом сводит концы с концами, подрабатывает журналистом и расследует местную коррупцию. После самоубийства члена влиятельной семьи Уошбергов Ли начинает подозревать, что смерть была насильственной, и решает провести собственное расследование.",
+      "originalName": "The Lowdown",
+      "aliases": [
+        "Подноготная",
+        "The Lowdown"
+      ],
+      "genres": [
+        "Биография",
+        "Комедия",
+        "Криминал"
+      ],
+      "imdbRating": "7.3",
+      "runtime": "51 мин",
+      "card": "cards/055994e555a74ad67fe7a8a44038eee1437475e376ae8dd578c30fab5b6c636e.json",
+      "sha256": "055994e555a74ad67fe7a8a44038eee1437475e376ae8dd578c30fab5b6c636e",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt31038430",
+      "ids": [
+        "tt31038430"
+      ],
+      "imdbId": "tt31038430",
+      "name": "Жёны на охоте",
+      "type": "series",
+      "year": "2025",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fa5be16cda4171cb92d936fce57a3ff1b606f6bd5b3c3f0633b98d68d702cdd4.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c40c62e859ae6f75c7b21aab6d67b4e030f4a4a5cdbc0bff02a27a2845288c85.jpg",
+      "description": "Софи О’Нил, бывшая политическая пиарщица, решает с мужем и сыном переехать из Бостона в тихий городок на востоке Техаса. Там она знакомится со светской львицей Марго Бэнкс, которая устраивает для местных женщин клуб, где можно выпить, пострелять по тарелочкам и обсудить всё на свете. Софи поддает…",
+      "originalName": "The Hunting Wives",
+      "aliases": [
+        "Жёны на охоте",
+        "The Hunting Wives"
+      ],
+      "genres": [
+        "Драма",
+        "Детектив",
+        "Триллер"
+      ],
+      "imdbRating": "6.8",
+      "runtime": "53 мин",
+      "card": "cards/d606b6c8718b1dd4cb57d8bb991036b74545fd6b1b7d76bbf5ff86030fe8c29c.json",
+      "sha256": "d606b6c8718b1dd4cb57d8bb991036b74545fd6b1b7d76bbf5ff86030fe8c29c",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt10166622",
+      "ids": [
+        "tt10166622"
+      ],
+      "imdbId": "tt10166622",
+      "name": "Выбывшая",
+      "type": "series",
+      "year": "2022",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3663a22d0db54552a98274638071101f3c19f5c556ecabb994a489850f5b7d89.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/b71ccd0b1c7fe52c3a756d56451de391f24e6a58c80e2bbd5170eda104225e84.jpg",
+      "description": "История попытки Элизабет Холмс произвести революцию в отрасли здравоохранения после того, как она бросила колледж и основала технологическую компанию Theranos.",
+      "originalName": "The Dropout",
+      "aliases": [
+        "Выбывшая",
+        "The Dropout"
+      ],
+      "genres": [
+        "Биография",
+        "Драма"
+      ],
+      "imdbRating": "7.5",
+      "runtime": "50 мин",
+      "card": "cards/f0d007fdaa2631961deea1eaa37d479c0125c0a497c861dc163ab90cb95e6adf.json",
+      "sha256": "f0d007fdaa2631961deea1eaa37d479c0125c0a497c861dc163ab90cb95e6adf",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt35410859",
+      "ids": [
+        "tt35410859"
+      ],
+      "imdbId": "tt35410859",
+      "name": "Фьорд",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4eff1dad47e94649f8afa798afd714698c65cb561ec2a40c1e590e4ff48cd781.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/22803bf2a5f0cc4b831b900041dc2381364c5098f3bc3f5a861968f7523feb89.jpg",
+      "description": "В глухую норвежскую деревню на берегу фьорда переезжает семья из Румынии. Они быстро находят общий язык с соседями, а дети обеих семей становятся лучшими друзьями. Но идиллия рушится, когда румынская девочка приходит в школу с синяками и по деревне начинают ползти тревожные слухи.",
+      "originalName": "Fjord",
+      "aliases": [
+        "Фьорд",
+        "Fjord"
+      ],
+      "genres": [
+        "Драма",
+        "Триллер"
+      ],
+      "imdbRating": "7.6",
+      "runtime": "147 мин",
+      "card": "cards/ff02b90a9f7e14aa5d93b2c69ccb9cb37b1d0089ec9a539c085444049974b3b0.json",
+      "sha256": "ff02b90a9f7e14aa5d93b2c69ccb9cb37b1d0089ec9a539c085444049974b3b0",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt29611136",
+      "ids": [
+        "tt29611136"
+      ],
+      "imdbId": "tt29611136",
+      "name": "Плетёный муж",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/108b6bdf37a245f26412a029d1e8abbc0eb410b1c62e5d76155f217a11cc1529.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/489f448f6670321dea55fc7805c4b6d0093e6befab5d6c44b7cd90f169cdca2c.jpg",
+      "description": "Одинокая рыбачка, живущая на окраине небольшой прибрежной деревни, всю жизнь терпит насмешки от своих соседей. Однажды, устав от одиночества, она обращается к местному корзинщику и заказывает себе мужа, сплетённого из лозы. Её неожиданная привязанность к причудливому творению пробуждает ревность…",
+      "originalName": "Wicker",
+      "aliases": [
+        "Плетёный муж",
+        "Wicker"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Фэнтези"
+      ],
+      "imdbRating": "7.4",
+      "runtime": "105 мин",
+      "card": "cards/7a05f4ea0335256ea8b34469229990a4a00a935221b1386663bfc6b2aa2bbb0b.json",
+      "sha256": "7a05f4ea0335256ea8b34469229990a4a00a935221b1386663bfc6b2aa2bbb0b",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt0120125",
       "ids": [
@@ -721,7 +958,6 @@
       "originalName": "Once Upon a Time in... Hollywood",
       "aliases": [
         "Однажды в… Голливуде",
-        "Once Upon a Time in... Hollywood",
         "Once Upon a Time in...  Hollywood"
       ],
       "genres": [
@@ -730,8 +966,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "162 мин",
-      "card": "cards/2c1ef051acb12f7cd0e559d2698ffe411061f45ee3568eaa6ad8eeba33eb75eb.json",
-      "sha256": "2c1ef051acb12f7cd0e559d2698ffe411061f45ee3568eaa6ad8eeba33eb75eb",
+      "card": "cards/7a6b5920028d1808726d5d0adc227699366ba84375bacbf4a2e04802f04d87e8.json",
+      "sha256": "7a6b5920028d1808726d5d0adc227699366ba84375bacbf4a2e04802f04d87e8",
       "localized": true,
       "provider": "github"
     },
@@ -760,8 +996,8 @@
       ],
       "imdbRating": "7.3",
       "runtime": "150 мин",
-      "card": "cards/57811f41d67c5773ba4b2209801adba9ffcf161044611a6feab75dab66db9071.json",
-      "sha256": "57811f41d67c5773ba4b2209801adba9ffcf161044611a6feab75dab66db9071",
+      "card": "cards/31f99d5680e9896317afec91072c271de0a682d307b2f98e700273e4c263fa5e.json",
+      "sha256": "31f99d5680e9896317afec91072c271de0a682d307b2f98e700273e4c263fa5e",
       "localized": true,
       "provider": "github"
     },
@@ -950,16 +1186,15 @@
       "description": "Экзистенциальная драма по мотивам русской прозы XIX века, в частности, «Преступления и наказания» Ф. М. Достоевского. Режиссер переводит в зрительный ряд атмосферу романа, не касаясь его интриги. Герой в сомнамбулическом состоянии бродит по безмолвному Петербургу…",
       "originalName": "Whispering Pages",
       "aliases": [
-        "Тихие страницы",
-        "Whispering Pages"
+        "Тихие страницы"
       ],
       "genres": [
         "Драма"
       ],
       "imdbRating": "6.9",
       "runtime": "77 мин",
-      "card": "cards/0ec9d477bf60a989225d2ac87c2d90e0051dde3101d88ee626ecfa9951763106.json",
-      "sha256": "0ec9d477bf60a989225d2ac87c2d90e0051dde3101d88ee626ecfa9951763106",
+      "card": "cards/7a3e0215d3121c8b2bdd5b50afc2bbde210a30cf12435c850ea60ac467ce4478.json",
+      "sha256": "7a3e0215d3121c8b2bdd5b50afc2bbde210a30cf12435c850ea60ac467ce4478",
       "localized": true,
       "provider": "github"
     },
@@ -978,8 +1213,7 @@
       "description": "Вчерашняя ленинградская школьница Маша Яблочкина после лютой блокадной зимы 1941-1942 года приходит на железнодорожные курсы в надежде выжить и набраться сил. Оттуда девушку отправляют на строительство Шлиссельбургской магистрали, соединяющей город с Большой землей и находящейся в прямой видимост…",
       "originalName": "Convoy 48",
       "aliases": [
-        "Коридор бессмертия",
-        "Convoy 48"
+        "Коридор бессмертия"
       ],
       "genres": [
         "Драма",
@@ -987,8 +1221,8 @@
       ],
       "imdbRating": "5.6",
       "runtime": "140 мин",
-      "card": "cards/fc290cda9bf472198abb79ac33f7f04a51c4f6eeb9481e6af6baaf6239bfd127.json",
-      "sha256": "fc290cda9bf472198abb79ac33f7f04a51c4f6eeb9481e6af6baaf6239bfd127",
+      "card": "cards/0388de3c28633bae74cc3a5f9344c5080d57a90335c937948428118d628a5de7.json",
+      "sha256": "0388de3c28633bae74cc3a5f9344c5080d57a90335c937948428118d628a5de7",
       "localized": true,
       "provider": "github"
     },
@@ -1166,8 +1400,8 @@
       ],
       "imdbRating": "8.0",
       "runtime": "144 мин",
-      "card": "cards/e8bb075751b01d49e722f19206004fde892ba72379b38ce0d3bf7c7775dc0f15.json",
-      "sha256": "e8bb075751b01d49e722f19206004fde892ba72379b38ce0d3bf7c7775dc0f15",
+      "card": "cards/0742417803dc65678cd45f0782ca1a4f378b214a92a326a18ab32d24f0d074f9.json",
+      "sha256": "0742417803dc65678cd45f0782ca1a4f378b214a92a326a18ab32d24f0d074f9",
       "localized": true,
       "provider": "github"
     },
@@ -1225,8 +1459,8 @@
       ],
       "imdbRating": "8.1",
       "runtime": "119 мин",
-      "card": "cards/b0e09f6f1fb565e55abf4f55f7f89a1b5faed9442893dbb80ad54456cc413edf.json",
-      "sha256": "b0e09f6f1fb565e55abf4f55f7f89a1b5faed9442893dbb80ad54456cc413edf",
+      "card": "cards/17d7132845bd7b0605bd92b69bd9b79e5cb77c04c4bb6dcfd07471a258543220.json",
+      "sha256": "17d7132845bd7b0605bd92b69bd9b79e5cb77c04c4bb6dcfd07471a258543220",
       "localized": true,
       "provider": "github"
     },
