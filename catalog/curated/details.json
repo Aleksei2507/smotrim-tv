@@ -351,6 +351,15 @@
         "description": "",
         "released": "2026-11-26",
         "source": "https://api.tvmaze.com/shows/94659/episodes"
+      },
+      {
+        "id": "tt31531192:4:10",
+        "season": 4,
+        "episode": 10,
+        "title": "Выпуск 10",
+        "description": "",
+        "released": "2026-12-03",
+        "source": "https://api.tvmaze.com/shows/94659/episodes"
       }
     ],
     "episodeSources": [
@@ -1032,6 +1041,15 @@
         "title": "Выпуск 14",
         "description": "",
         "released": "2026-11-25",
+        "source": "https://api.tvmaze.com/shows/63532/episodes"
+      },
+      {
+        "id": "tt31520694:4:15",
+        "season": 4,
+        "episode": 15,
+        "title": "Выпуск 15",
+        "description": "",
+        "released": "2026-12-02",
         "source": "https://api.tvmaze.com/shows/63532/episodes"
       }
     ],
