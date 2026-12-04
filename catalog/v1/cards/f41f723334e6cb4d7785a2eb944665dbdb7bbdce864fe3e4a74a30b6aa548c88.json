@@ -1,0 +1,97 @@
+{
+  "id": "tt2709692",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt2709692/img",
+  "background": "https://images.metahub.space/background/medium/tt2709692/img",
+  "genres": [
+    "Мультфильм",
+    "Комедия",
+    "Семейный"
+  ],
+  "runtime": "85 мин",
+  "imdbRating": "6.4",
+  "releaseInfo": "2018",
+  "trailers": [
+    {
+      "source": "_UOh0UX3alI",
+      "type": "Trailer"
+    },
+    {
+      "source": "L8LWUyUy7jM",
+      "type": "Trailer"
+    },
+    {
+      "source": "vjnqABgxfO0",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Гринч",
+  "description": "Любой бы на месте Гринча позеленел и взбесился. Как порядочный интроверт он живёт в тёмной пещере на самой вершине горы подальше ото всех, но эти «все» готовят грандиознейшее празднование нового года. Они шумят, всё украшают и дико бесят. Кто бы отказал себе в удовольствии испортить праздник? Гринч решает украсть Новый год.",
+  "aliases": [
+    "Гринч",
+    "The Grinch"
+  ],
+  "kpId": 738499,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt2709692.json",
+    "https://www.kinopoisk.ru/film/738499/"
+  ],
+  "year": "2018",
+  "imdbId": "tt2709692",
+  "ids": [
+    "tt2709692"
+  ],
+  "originalName": "The Grinch",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-04T01:25:10Z",
+  "sources": [
+    {
+      "title": "Гринч / The Grinch (Ярроу Чейни, Скотт Моужер / Yarrow Cheney, Scott Mosier) [2018, Китай, США, Франция, Япония, Мультфильм, фэнтези, комедия, семейный, WEB-DL 1080p] [Локализованный видеоряд] 2x Dub + 2x MVO + Sub (Rus, Укр, Eng) + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:CC6570209A1D99AF18206D99820D8BC650DFD5BB&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 6163278069,
+      "size": "5.74 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Гринч / The Grinch (Ярроу Чейни, Скотт Моужер / Yarrow Cheney, Scott Mosier) [2018, Китай, США, Франция, Япония, Мультфильм, фэнтези, комедия, семейный, WEB-DL 1080p] [Локализованный видеоряд] 2x Dub + 2x MVO + Sub (Rus, Укр, Eng) + Original Eng"
+    },
+    {
+      "title": "Гринч / The Grinch (Ярроу Чейни / Yarrow Cheney, Скотт Моужер / Scott Mosier) [2018, США, мультфильм, фэнтези, комедия, семейный, BDRip 1080p] Dub (Rus, Ukr) + MVO + Original (Eng) + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:0F5B59B98EFA428976F0305D089EDFD41CE922CC&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 9062380994,
+      "size": "8.44 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Гринч / The Grinch (Ярроу Чейни / Yarrow Cheney, Скотт Моужер / Scott Mosier) [2018, США, мультфильм, фэнтези, комедия, семейный, BDRip 1080p] Dub (Rus, Ukr) + MVO + Original (Eng) + Sub (Rus, Ukr, Eng)"
+    },
+    {
+      "title": "Гринч / The Grinch (Ярроу Чейни / Yarrow Cheney, Скотт Моужер / Scott Mosier) [2018, США, мультфильм, фэнтези, комедия, семейный, UHD BDRemux 2160p, HDR10, Dolby Vision] Dub + MVO + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:3E8B5E786E463EF54F0972B317C285DDBE2DFC45&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 47620449894,
+      "size": "44.35 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Гринч / The Grinch (Ярроу Чейни / Yarrow Cheney, Скотт Моужер / Scott Mosier) [2018, США, мультфильм, фэнтези, комедия, семейный, UHD BDRemux 2160p, HDR10, Dolby Vision] Dub + MVO + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Гринч / The Grinch (Ярроу Чейни / Yarrow Cheney, Скотт Моужер / Scott Mosier) [2018, США, мультфильм, фэнтези, комедия, семейный, BDRip 720p] Dub (Rus) + MVO (Rus) + Dub (Ukr) + Original (Eng) + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:61D9845FA8603BC8BF0F16AFAE93D847F61B590A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 3704409292,
+      "size": "3.45 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Гринч / The Grinch (Ярроу Чейни / Yarrow Cheney, Скотт Моужер / Scott Mosier) [2018, США, мультфильм, фэнтези, комедия, семейный, BDRip 720p] Dub (Rus) + MVO (Rus) + Dub (Ukr) + Original (Eng) + Sub (Rus, Ukr, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-04T01:25:10Z"
+}

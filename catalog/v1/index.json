@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796281751,
-  "updatedAt": "2026-12-03T07:07:04Z",
+  "revision": 1796347601,
+  "updatedAt": "2026-12-04T01:26:40Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,36 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt2709692",
+      "ids": [
+        "tt2709692"
+      ],
+      "imdbId": "tt2709692",
+      "name": "Гринч",
+      "type": "movie",
+      "year": "2018",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7fc2022ea1162ee910dda1835d23cee90aa85fc50138d4a054222afa65915a56.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/05ab6efef8f888f6183cdea22b1e78373215e14398e2b3f21694cf7433cf1795.jpg",
+      "description": "Любой бы на месте Гринча позеленел и взбесился. Как порядочный интроверт он живёт в тёмной пещере на самой вершине горы подальше ото всех, но эти «все» готовят грандиознейшее празднование нового года. Они шумят, всё украшают и дико бесят. Кто бы отказал себе в удовольствии испортить праздник? Гри…",
+      "originalName": "The Grinch",
+      "aliases": [
+        "Гринч",
+        "The Grinch"
+      ],
+      "genres": [
+        "Мультфильм",
+        "Комедия",
+        "Семейный"
+      ],
+      "imdbRating": "6.4",
+      "runtime": "85 мин",
+      "card": "cards/03c2e1d15a1af9b4524b27d0ea8a8cb786ba212618f9b1ffe87bc8f37683bd93.json",
+      "sha256": "03c2e1d15a1af9b4524b27d0ea8a8cb786ba212618f9b1ffe87bc8f37683bd93",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt12003946",
       "ids": [
@@ -35,8 +65,8 @@
       ],
       "imdbRating": "6.7",
       "runtime": "112 мин",
-      "card": "cards/2867cb8037f6182388d913ad9446b8723a5b9b2f7a2689d8f8d751cd49d8e1f9.json",
-      "sha256": "2867cb8037f6182388d913ad9446b8723a5b9b2f7a2689d8f8d751cd49d8e1f9",
+      "card": "cards/c79801750f99fba5beda4123151775452908b46d6efb95127f6c36f6f3c478d0.json",
+      "sha256": "c79801750f99fba5beda4123151775452908b46d6efb95127f6c36f6f3c478d0",
       "localized": true,
       "provider": "github"
     },
@@ -65,8 +95,8 @@
       ],
       "imdbRating": "7.2",
       "runtime": "42 мин",
-      "card": "cards/2d30b2bb8e4236040aa2ad1dcd253d094eca81b6c6d733f1714a08e728739966.json",
-      "sha256": "2d30b2bb8e4236040aa2ad1dcd253d094eca81b6c6d733f1714a08e728739966",
+      "card": "cards/7b7d717eb01e084ebf7e777bdc605e0a01e5e5da5d2a141917c3a072d4d58cfa.json",
+      "sha256": "7b7d717eb01e084ebf7e777bdc605e0a01e5e5da5d2a141917c3a072d4d58cfa",
       "localized": true,
       "provider": "github"
     },
@@ -94,8 +124,8 @@
       ],
       "imdbRating": "7.0",
       "runtime": "108 мин",
-      "card": "cards/64cd03fc095f00349b8728f7d29db3648591cdd8fbcc141ed784d20eb3c577e0.json",
-      "sha256": "64cd03fc095f00349b8728f7d29db3648591cdd8fbcc141ed784d20eb3c577e0",
+      "card": "cards/546507bb0ab1d00ff928c29e31265c486b6d25973144f06897ea0d48f878a678.json",
+      "sha256": "546507bb0ab1d00ff928c29e31265c486b6d25973144f06897ea0d48f878a678",
       "localized": true,
       "provider": "github"
     },
@@ -124,8 +154,8 @@
       ],
       "imdbRating": "7.3",
       "runtime": "51 мин",
-      "card": "cards/055994e555a74ad67fe7a8a44038eee1437475e376ae8dd578c30fab5b6c636e.json",
-      "sha256": "055994e555a74ad67fe7a8a44038eee1437475e376ae8dd578c30fab5b6c636e",
+      "card": "cards/b794e2a54f12552b7adb8aabf6330db6ed0c74238b62fcf472e1a5084f6239a0.json",
+      "sha256": "b794e2a54f12552b7adb8aabf6330db6ed0c74238b62fcf472e1a5084f6239a0",
       "localized": true,
       "provider": "github"
     },
@@ -154,8 +184,8 @@
       ],
       "imdbRating": "6.8",
       "runtime": "53 мин",
-      "card": "cards/d606b6c8718b1dd4cb57d8bb991036b74545fd6b1b7d76bbf5ff86030fe8c29c.json",
-      "sha256": "d606b6c8718b1dd4cb57d8bb991036b74545fd6b1b7d76bbf5ff86030fe8c29c",
+      "card": "cards/bd9edc96c420a6d7b3b42517fd13f6f9a1572a47cc659d2384673dd71568294c.json",
+      "sha256": "bd9edc96c420a6d7b3b42517fd13f6f9a1572a47cc659d2384673dd71568294c",
       "localized": true,
       "provider": "github"
     },
@@ -183,8 +213,8 @@
       ],
       "imdbRating": "7.5",
       "runtime": "50 мин",
-      "card": "cards/f0d007fdaa2631961deea1eaa37d479c0125c0a497c861dc163ab90cb95e6adf.json",
-      "sha256": "f0d007fdaa2631961deea1eaa37d479c0125c0a497c861dc163ab90cb95e6adf",
+      "card": "cards/da13ca7d0c751771e14b4d410c52ddb080f8b0b347704f22f628552d093d314f.json",
+      "sha256": "da13ca7d0c751771e14b4d410c52ddb080f8b0b347704f22f628552d093d314f",
       "localized": true,
       "provider": "github"
     },

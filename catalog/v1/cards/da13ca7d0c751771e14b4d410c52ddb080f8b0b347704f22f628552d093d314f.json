@@ -1,0 +1,150 @@
+{
+  "id": "tt10166622",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3663a22d0db54552a98274638071101f3c19f5c556ecabb994a489850f5b7d89.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/b71ccd0b1c7fe52c3a756d56451de391f24e6a58c80e2bbd5170eda104225e84.jpg",
+  "genres": [
+    "Биография",
+    "Драма"
+  ],
+  "runtime": "50 мин",
+  "imdbRating": "7.5",
+  "releaseInfo": "2022",
+  "trailers": [
+    {
+      "source": "W7rlZLw9m10",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Выбывшая",
+  "description": "История попытки Элизабет Холмс произвести революцию в отрасли здравоохранения после того, как она бросила колледж и основала технологическую компанию Theranos.",
+  "aliases": [
+    "Выбывшая",
+    "The Dropout"
+  ],
+  "kpId": 1263786,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/1263786/"
+  ],
+  "year": "2022",
+  "imdbId": "tt10166622",
+  "ids": [
+    "tt10166622"
+  ],
+  "originalName": "The Dropout",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-04T01:25:10Z",
+  "videos": [
+    {
+      "id": "tt10166622:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2022-03-03"
+    },
+    {
+      "id": "tt10166622:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2022-03-03"
+    },
+    {
+      "id": "tt10166622:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2022-03-03"
+    },
+    {
+      "id": "tt10166622:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2022-03-10"
+    },
+    {
+      "id": "tt10166622:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2022-03-17"
+    },
+    {
+      "id": "tt10166622:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2022-03-24"
+    },
+    {
+      "id": "tt10166622:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2022-03-31"
+    },
+    {
+      "id": "tt10166622:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2022-04-07"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Выбывшая / The Dropout / Сезон: 1 / Серии: 1-8 из 8 (Майкл Шоуолтер, Франческа Грегорини, Эрика Уотсон) [2022, США, Драма, биография, WEB-DL 1080p] MVO (Jaskier) + Original + Sub (Eng, Spa, Por, Chi)",
+      "magnet": "magnet:?xt=urn:btih:C590EFBEE7740010D8EA0FFFB755875677DAA69D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 19295140577,
+      "size": "17.97 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Выбывшая / The Dropout / Сезон: 1 / Серии: 1-8 из 8 (Майкл Шоуолтер, Франческа Грегорини, Эрика Уотсон) [2022, США, Драма, биография, WEB-DL 1080p] MVO (Jaskier) + Original + Sub (Eng, Spa, Por, Chi)"
+    },
+    {
+      "title": "Выбывшая / The Dropout / Сезон: 1 / Серии: 1-8 из 8 (Майкл Шоуолтер, Франческа Грегорини, Эрика Уотсон) [2022, США, Драма, биография, WEB-DL 2160p, 4K] MVO (Jaskier) + Original Eng + Sub (Eng, Spa)",
+      "magnet": "magnet:?xt=urn:btih:4E2EE5083A8B731F18384E20F4BDA28BA4E1BB38&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 48457968517,
+      "size": "45.13 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Выбывшая / The Dropout / Сезон: 1 / Серии: 1-8 из 8 (Майкл Шоуолтер, Франческа Грегорини, Эрика Уотсон) [2022, США, Драма, биография, WEB-DL 2160p, 4K] MVO (Jaskier) + Original Eng + Sub (Eng, Spa)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-02T21:59:08Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt10166622/img",
+    "background": "https://images.metahub.space/background/medium/tt10166622/img"
+  }
+}
