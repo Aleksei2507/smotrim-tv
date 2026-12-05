@@ -1,0 +1,87 @@
+{
+  "id": "tt0319343",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/57ae7395bca0525a20badf3d43fd53c4bbe2d6ad2a7f8e924ca9fba21dfba167.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4c37b4ceb485d3c8bec9a2dedfb00014d428a71e827a46ecbbcd2b8aabc206e6.jpg",
+  "genres": [
+    "Приключения",
+    "Комедия",
+    "Семейный"
+  ],
+  "runtime": "97 мин",
+  "imdbRating": "7.1",
+  "releaseInfo": "2003",
+  "trailers": [
+    {
+      "source": "14o38xfHlXc",
+      "type": "Trailer"
+    },
+    {
+      "source": "BMlmu18gIDM",
+      "type": "Trailer"
+    },
+    {
+      "source": "W4NIrWgRfrA",
+      "type": "Trailer"
+    },
+    {
+      "source": "LMPyILBePfI",
+      "type": "Trailer"
+    },
+    {
+      "source": "GA8EcNisRvA",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Эльф",
+  "description": "Много лет назад игривый малыш спрятался в мешке Санта-Клауса и отправился на далёкий Северный полюс. Очутившись среди эльфов, бедный мальчуган был усыновлён одним из них, получил имя Бадди, и теперь, спустя годы, он пытается утвердиться в сложном мире волшебных пигмеев. Одна проблема — слишком уж он высок и заметен, чтобы стать настоящим эльфом.",
+  "aliases": [
+    "Эльф",
+    "Elf"
+  ],
+  "kpId": 7222,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0319343.json",
+    "https://www.kinopoisk.ru/film/7222/"
+  ],
+  "year": "2003",
+  "imdbId": "tt0319343",
+  "ids": [
+    "tt0319343"
+  ],
+  "originalName": "Elf",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-05T08:21:52Z",
+  "sources": [
+    {
+      "title": "Эльф / Elf (Джон Фавро / Jon Favreau) [2003, США, Германия, фэнтези, комедия, семейный, UHD BDRemux 2160p, HDR10, HDR10+, Dolby Vision] [Hybrid] Dub + MVO + AVO + Ukr + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:9352F231B463CCDBE5EEE6250327FA2C8F9B5BE0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 58808839700,
+      "size": "54.77 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эльф / Elf (Джон Фавро / Jon Favreau) [2003, США, Германия, фэнтези, комедия, семейный, UHD BDRemux 2160p, HDR10, HDR10+, Dolby Vision] [Hybrid] Dub + MVO + AVO + Ukr + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Эльф / Elf (Джон Фавро / Jon Favreau) [2003, США, Германия, фэнтези, комедия, семейный, BDRip 720p] Dub + MVO + Ukr + Original (eng) + Sub (rus, eng)",
+      "magnet": "magnet:?xt=urn:btih:8C6F59877D26CAB82FED2B3A0CD6287FD84E729A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 6506875453,
+      "size": "6.06 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эльф / Elf (Джон Фавро / Jon Favreau) [2003, США, Германия, фэнтези, комедия, семейный, BDRip 720p] Dub + MVO + Ukr + Original (eng) + Sub (rus, eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-05T08:20:44Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0319343/img",
+    "background": "https://images.metahub.space/background/medium/tt0319343/img"
+  }
+}

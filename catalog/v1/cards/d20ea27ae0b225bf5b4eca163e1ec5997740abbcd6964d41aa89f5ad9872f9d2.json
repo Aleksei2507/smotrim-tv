@@ -1,0 +1,98 @@
+{
+  "id": "tt0097958",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt0097958/img",
+  "background": "https://images.metahub.space/background/medium/tt0097958/img",
+  "genres": [
+    "Комедия"
+  ],
+  "runtime": "97 мин",
+  "imdbRating": "7.5",
+  "releaseInfo": "1989",
+  "trailers": [
+    {
+      "source": "tLVd4ipC5Lc",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Рождественские каникулы",
+  "description": "Семья Гризволдов готовится к Рождеству. Кларк с семейством отправляется в лес в поисках настоящей ёлки для праздника. Это Рождество Кларк планирует провести в старомодном семейном стиле и приглашает на праздник своих родителей и родителей жены. Однако наличие под одной крышей множества ворчливых стариков, создаёт некоторое неудобство Гризволдам, но Кларк, тем не менее, продолжает сохранять позитивный настрой. Он намеревается сделать свой дом самым красивым в этот праздник и не без проблем украшает его 25 000 лампочек. В момент, когда всё семейство любуется иллюминацией, Гризволды обнаруживают у себя новых гостей. Без приглашения к ним приезжает кузен Эдди с женой, детьми и собакой.",
+  "aliases": [
+    "Рождественские каникулы",
+    "National Lampoon's Christmas Vacation"
+  ],
+  "kpId": 10074,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0097958.json",
+    "https://www.kinopoisk.ru/film/10074/"
+  ],
+  "year": "1989",
+  "imdbId": "tt0097958",
+  "ids": [
+    "tt0097958"
+  ],
+  "originalName": "National Lampoon's Christmas Vacation",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-05T08:20:44Z",
+  "sources": [
+    {
+      "title": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, Комедия, BDRip 1080p] Dub+MVO+AVO+Original+Sub",
+      "magnet": "magnet:?xt=urn:btih:185659F34A05DFEB4DE0A871C3072EE9BDE139E1&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 8815420375,
+      "size": "8.21 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, Комедия, BDRip 1080p] Dub+MVO+AVO+Original+Sub"
+    },
+    {
+      "title": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, комедия, BDRemux 1080p] Dub + MVO + AVO (Карповский) + UKR (1+1) + ENG + Sub",
+      "magnet": "magnet:?xt=urn:btih:7582A240FBE4268AE3B8550FE99BC13BCB96BE79&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 15279346155,
+      "size": "14.23 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, комедия, BDRemux 1080p] Dub + MVO + AVO (Карповский) + UKR (1+1) + ENG + Sub"
+    },
+    {
+      "title": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, США, комедия, UHD BDRemux 2160p, HDR10, HDR10+, Dolby Vision] [Hybrid] Dub + 2x MVO + DVO + AVO + Ukr + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:3E0B5EBDEC6ADE56F6ECD2A684FD797C224B7144&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 58100170096,
+      "size": "54.11 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, США, комедия, UHD BDRemux 2160p, HDR10, HDR10+, Dolby Vision] [Hybrid] Dub + 2x MVO + DVO + AVO + Ukr + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, США, комедия, WEB-DL 2160p, SDR] Dub + 3x MVO + DVO + AVO + 3x Ukr + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:52ADC5B64BE53BE5F5A85C2DC87F6C338779E317&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 20572893347,
+      "size": "19.16 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, США, комедия, WEB-DL 2160p, SDR] Dub + 3x MVO + DVO + AVO + 3x Ukr + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, Комедия, BDRip 720p] Dub+MVO+AVO+Original+Sub",
+      "magnet": "magnet:?xt=urn:btih:6F4B65F4D1486497FD882B36466E15E201D7A31A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 5121748500,
+      "size": "4.77 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рождественские каникулы / National Lampoon's Christmas Vacation (Джеримайя С. Чечик / Jeremiah S. Chechik) [1989, Комедия, BDRip 720p] Dub+MVO+AVO+Original+Sub"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-05T08:20:44Z"
+}

@@ -1,0 +1,95 @@
+{
+  "id": "tt35410859",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4eff1dad47e94649f8afa798afd714698c65cb561ec2a40c1e590e4ff48cd781.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/22803bf2a5f0cc4b831b900041dc2381364c5098f3bc3f5a861968f7523feb89.jpg",
+  "genres": [
+    "Драма",
+    "Триллер"
+  ],
+  "runtime": "147 мин",
+  "imdbRating": "7.6",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "frg59VOungA",
+      "type": "Trailer"
+    },
+    {
+      "source": "0gdRZZVoinM",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Фьорд",
+  "description": "В глухую норвежскую деревню на берегу фьорда переезжает семья из Румынии. Они быстро находят общий язык с соседями, а дети обеих семей становятся лучшими друзьями. Но идиллия рушится, когда румынская девочка приходит в школу с синяками и по деревне начинают ползти тревожные слухи.",
+  "aliases": [
+    "Фьорд",
+    "Fjord"
+  ],
+  "kpId": 7029820,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/7029820/"
+  ],
+  "year": "2026",
+  "imdbId": "tt35410859",
+  "ids": [
+    "tt35410859"
+  ],
+  "originalName": "Fjord",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-05T08:20:44Z",
+  "sources": [
+    {
+      "title": "Фьорд / Fjord (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:93c6ce0fff7f49dd340fc9413021e3eb58087a8a&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 11285026570,
+      "size": "10.51 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Фьорд / Fjord (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Фьорд / Fjord (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:6e109e3d974afd421af585f10541c85550125e36&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 17620103331,
+      "size": "16.41 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Фьорд / Fjord (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Фьорд / Fjord (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:042c815eaaedf5502078d0c843653817cce751d8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 17555678822,
+      "size": "16.35 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Фьорд / Fjord (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Фьорд / Fjord (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:9983b2f3b4d6d6e077f17eb176f6b19c59359771&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 6098853560,
+      "size": "5.68 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Фьорд / Fjord (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-02T21:59:08Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt35410859/img",
+    "background": "https://images.metahub.space/background/medium/tt35410859/img"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "tt0314331",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a3da4203489a57dcf315824889f2f2088d5d4bff9e32928bc2ab876ee7160f11.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6281f07bc1127ba5f7c30990c193d968be01965f32892c88a75a2361693dfc33.jpg",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Мелодрама"
+  ],
+  "runtime": "135 мин",
+  "imdbRating": "7.5",
+  "releaseInfo": "2003",
+  "trailers": [
+    {
+      "source": "r3mJrSA1x5s",
+      "type": "Trailer"
+    },
+    {
+      "source": "H9Z3_ifFheQ",
+      "type": "Trailer"
+    },
+    {
+      "source": "PP3g0WzGdQY",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Реальная любовь",
+  "description": "Любовь поистине правит всеми вокруг — от премьер-министра, влюбившегося в сотрудницу своего аппарата, до писателя, сбежавшего на юг Франции, чтобы склеить свое разбитое сердце.",
+  "aliases": [
+    "Реальная любовь",
+    "Love Actually"
+  ],
+  "kpId": 6144,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0314331.json",
+    "https://www.kinopoisk.ru/film/6144/"
+  ],
+  "year": "2003",
+  "imdbId": "tt0314331",
+  "ids": [
+    "tt0314331"
+  ],
+  "originalName": "Love Actually",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-05T08:21:52Z",
+  "sources": [
+    {
+      "title": "Реальная любовь / Love Actually (Ричард Кертис / Richard Curtis) [2003, Великобритания, США, Франция, комедия, мелодрама, драма, Blu-ray disc 1080p] [RUS]",
+      "magnet": "magnet:?xt=urn:btih:9F0351BE5976AA8C56E37C38002CD3A83EC92C25&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 41156524113,
+      "size": "38.33 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Реальная любовь / Love Actually (Ричард Кертис / Richard Curtis) [2003, Великобритания, США, Франция, комедия, мелодрама, драма, Blu-ray disc 1080p] [RUS]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-05T08:20:44Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0314331/img",
+    "background": "https://images.metahub.space/background/medium/tt0314331/img"
+  }
+}

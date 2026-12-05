@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796432236,
-  "updatedAt": "2026-12-05T00:54:51Z",
+  "revision": 1796458913,
+  "updatedAt": "2026-12-05T08:21:52Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,183 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt32213169",
+      "ids": [
+        "tt32213169"
+      ],
+      "imdbId": "tt32213169",
+      "name": "Путь воина-пацана",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1af1171fa1476c9e0a9f0e7b164398e65a38307f9e76d82251866d09bec59513.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c0d89ed1d3d3498a42dcd716f16e1fad3d2ba1f9c5159605c47ed32af200004a.jpg",
+      "description": "Джейк — раненый «морской котик» — проводит лето со своей сестрой Сарой и её 11-летним сыном Марком. Племянник сталкивается с травлей в школе, и Джейк решает помочь ему: с помощью техник и принципов военной подготовки он не только учит Марка давать отпор обидчикам, но и помогает развить силу воли…",
+      "originalName": "Way of the Warrior Kid",
+      "aliases": [
+        "Путь воина-пацана",
+        "Way of the Warrior Kid"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Комедия"
+      ],
+      "imdbRating": "",
+      "runtime": "107 мин",
+      "card": "cards/444b1ebd90952e9ee9d141aa82aae34fc225f07f17348d8ddeb2b9f0504545e0.json",
+      "sha256": "444b1ebd90952e9ee9d141aa82aae34fc225f07f17348d8ddeb2b9f0504545e0",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0097958",
+      "ids": [
+        "tt0097958"
+      ],
+      "imdbId": "tt0097958",
+      "name": "Рождественские каникулы",
+      "type": "movie",
+      "year": "1989",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/719fddeb743b128b3edb8c8956f64a1b8119c93d2b11d076c9c7aac58f93acfe.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/42cdc5765dd1b997d7ebb58e66bd30384919169e242cb77a037aa9bd41ed271a.jpg",
+      "description": "Семья Гризволдов готовится к Рождеству. Кларк с семейством отправляется в лес в поисках настоящей ёлки для праздника. Это Рождество Кларк планирует провести в старомодном семейном стиле и приглашает на праздник своих родителей и родителей жены. Однако наличие под одной крышей множества ворчливых…",
+      "originalName": "National Lampoon's Christmas Vacation",
+      "aliases": [
+        "Рождественские каникулы",
+        "National Lampoon's Christmas Vacation"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "imdbRating": "7.5",
+      "runtime": "97 мин",
+      "card": "cards/f6ac6b6f8a7f1b8885066f0a29e53208be303055ad82150b692b9e61504b6455.json",
+      "sha256": "f6ac6b6f8a7f1b8885066f0a29e53208be303055ad82150b692b9e61504b6455",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0319343",
+      "ids": [
+        "tt0319343"
+      ],
+      "imdbId": "tt0319343",
+      "name": "Эльф",
+      "type": "movie",
+      "year": "2003",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/57ae7395bca0525a20badf3d43fd53c4bbe2d6ad2a7f8e924ca9fba21dfba167.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4c37b4ceb485d3c8bec9a2dedfb00014d428a71e827a46ecbbcd2b8aabc206e6.jpg",
+      "description": "Много лет назад игривый малыш спрятался в мешке Санта-Клауса и отправился на далёкий Северный полюс. Очутившись среди эльфов, бедный мальчуган был усыновлён одним из них, получил имя Бадди, и теперь, спустя годы, он пытается утвердиться в сложном мире волшебных пигмеев. Одна проблема — слишком уж…",
+      "originalName": "Elf",
+      "aliases": [
+        "Эльф",
+        "Elf"
+      ],
+      "genres": [
+        "Приключения",
+        "Комедия",
+        "Семейный"
+      ],
+      "imdbRating": "7.1",
+      "runtime": "97 мин",
+      "card": "cards/a90aeeeee0206c9eddbe62577d064b3e8b31285e469b1f3e7e0771c1c65c1e1b.json",
+      "sha256": "a90aeeeee0206c9eddbe62577d064b3e8b31285e469b1f3e7e0771c1c65c1e1b",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0314331",
+      "ids": [
+        "tt0314331"
+      ],
+      "imdbId": "tt0314331",
+      "name": "Реальная любовь",
+      "type": "movie",
+      "year": "2003",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a3da4203489a57dcf315824889f2f2088d5d4bff9e32928bc2ab876ee7160f11.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6281f07bc1127ba5f7c30990c193d968be01965f32892c88a75a2361693dfc33.jpg",
+      "description": "Любовь поистине правит всеми вокруг — от премьер-министра, влюбившегося в сотрудницу своего аппарата, до писателя, сбежавшего на юг Франции, чтобы склеить свое разбитое сердце.",
+      "originalName": "Love Actually",
+      "aliases": [
+        "Реальная любовь",
+        "Love Actually"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Мелодрама"
+      ],
+      "imdbRating": "7.5",
+      "runtime": "135 мин",
+      "card": "cards/d5c67c16135fca8884f9d39bbe4e8a52ca79e5c6de8c0bf01ffcf8238c651127.json",
+      "sha256": "d5c67c16135fca8884f9d39bbe4e8a52ca79e5c6de8c0bf01ffcf8238c651127",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt11218290",
+      "ids": [
+        "tt11218290"
+      ],
+      "imdbId": "tt11218290",
+      "name": "Дорогуша",
+      "type": "series",
+      "year": "2024",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3ff269787a7eba5e0784c957a5e2a7ddf677d24b2cdecbd926c58fbc9b373002.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/829daf09f409b0d3826a5a0baaf80312c3d1e2cf4ee170fb70baf1a686ef8b86.jpg",
+      "description": "Офисная тихоня слетает с катушек и начинает убивать.",
+      "originalName": "Sweetpea",
+      "aliases": [
+        "Дорогуша",
+        "Sweetpea"
+      ],
+      "genres": [
+        "Комедия",
+        "Криминал",
+        "Драма"
+      ],
+      "imdbRating": "7.2",
+      "runtime": "45 мин",
+      "card": "cards/af34e965f8f1bc3b855f9e88aca779878819d8dd9199dde9cc607b1e7734e434.json",
+      "sha256": "af34e965f8f1bc3b855f9e88aca779878819d8dd9199dde9cc607b1e7734e434",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0093748",
+      "ids": [
+        "tt0093748"
+      ],
+      "imdbId": "tt0093748",
+      "name": "Самолетом, поездом, машиной",
+      "type": "movie",
+      "year": "1987",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c06e25f1e7f59d28bc203e4ec77e9dcd69deb3d50280481dc41a639cf6424905.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8c96befb52bcb33b197e59651888e829eebae33e609cc0c0dd8f761d8c24e706.jpg",
+      "description": "Все, что было нужно преуспевающему «рекламщику» Нилу Пэйджу, так это успеть домой ко Дню Благодарения. Ведь это так просто: купить билет на самолет, совершить комфортабельный полет до родного Чикаго и уже вечером сесть за праздничный стол со всей своей семьей.\n\nНо случилось так, что это оказалось…",
+      "originalName": "Planes, Trains & Automobiles",
+      "aliases": [
+        "Самолетом, поездом, машиной",
+        "Planes, Trains & Automobiles"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма"
+      ],
+      "imdbRating": "7.6",
+      "runtime": "92 мин",
+      "card": "cards/3079b5636040cce8465669cec41920ab45e21d3b3adf9fa5731ef8f7c1b715d8.json",
+      "sha256": "3079b5636040cce8465669cec41920ab45e21d3b3adf9fa5731ef8f7c1b715d8",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt2709692",
       "ids": [
@@ -35,8 +212,8 @@
       ],
       "imdbRating": "6.4",
       "runtime": "85 мин",
-      "card": "cards/03c2e1d15a1af9b4524b27d0ea8a8cb786ba212618f9b1ffe87bc8f37683bd93.json",
-      "sha256": "03c2e1d15a1af9b4524b27d0ea8a8cb786ba212618f9b1ffe87bc8f37683bd93",
+      "card": "cards/b6f96adc06c33234509194609a48584aa561b7a05b2245408f70138778c823c3.json",
+      "sha256": "b6f96adc06c33234509194609a48584aa561b7a05b2245408f70138778c823c3",
       "localized": true,
       "provider": "github"
     },
@@ -242,8 +419,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "147 мин",
-      "card": "cards/ff02b90a9f7e14aa5d93b2c69ccb9cb37b1d0089ec9a539c085444049974b3b0.json",
-      "sha256": "ff02b90a9f7e14aa5d93b2c69ccb9cb37b1d0089ec9a539c085444049974b3b0",
+      "card": "cards/33fd7a6902070244bdabf67fc13ebb6034f46f820b89af64f6f38fdc298facd6.json",
+      "sha256": "33fd7a6902070244bdabf67fc13ebb6034f46f820b89af64f6f38fdc298facd6",
       "localized": true,
       "provider": "github"
     },
@@ -272,8 +449,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "105 мин",
-      "card": "cards/7a05f4ea0335256ea8b34469229990a4a00a935221b1386663bfc6b2aa2bbb0b.json",
-      "sha256": "7a05f4ea0335256ea8b34469229990a4a00a935221b1386663bfc6b2aa2bbb0b",
+      "card": "cards/7ea6eebede956ec957aa7152d1babd8362e54c48c81cb383a312f782c55a652b.json",
+      "sha256": "7ea6eebede956ec957aa7152d1babd8362e54c48c81cb383a312f782c55a652b",
       "localized": true,
       "provider": "github"
     },
@@ -6093,8 +6270,8 @@
       ],
       "imdbRating": "7.7",
       "runtime": "48 мин",
-      "card": "cards/31e7c9a5a67f2761ac1bbd9f3f26b125211f15d250bfee7d9dd24fc6778bed2d.json",
-      "sha256": "31e7c9a5a67f2761ac1bbd9f3f26b125211f15d250bfee7d9dd24fc6778bed2d",
+      "card": "cards/2c504495000fb4293912bfb7d1cb3f70d621ff66e4ac50f61e48fd6c7e40df4c.json",
+      "sha256": "2c504495000fb4293912bfb7d1cb3f70d621ff66e4ac50f61e48fd6c7e40df4c",
       "localized": true,
       "provider": "github"
     },
@@ -6123,8 +6300,8 @@
       ],
       "imdbRating": "8.6",
       "runtime": "65 мин",
-      "card": "cards/57ecd414a8adf751c2b142c90a7c39ce6dd2e17a2c5b7ed4986ba3857c639d1f.json",
-      "sha256": "57ecd414a8adf751c2b142c90a7c39ce6dd2e17a2c5b7ed4986ba3857c639d1f",
+      "card": "cards/9919a5515429b885c196943fdb4df286f30b3eb963cf98308ca82eeaa04dffc8.json",
+      "sha256": "9919a5515429b885c196943fdb4df286f30b3eb963cf98308ca82eeaa04dffc8",
       "localized": true,
       "provider": "github"
     },
@@ -6153,8 +6330,8 @@
       ],
       "imdbRating": "8.1",
       "runtime": "45 мин",
-      "card": "cards/3c5e3d3f304d4d78ff924d94c766f6fd7b8b2388fd6bea8ab12aa26b75b67ace.json",
-      "sha256": "3c5e3d3f304d4d78ff924d94c766f6fd7b8b2388fd6bea8ab12aa26b75b67ace",
+      "card": "cards/3dd07c6a085ca1338b4a121413e9f66ca97cc82a76cd80bb61a7992381f443b7.json",
+      "sha256": "3dd07c6a085ca1338b4a121413e9f66ca97cc82a76cd80bb61a7992381f443b7",
       "localized": true,
       "provider": "github"
     },
