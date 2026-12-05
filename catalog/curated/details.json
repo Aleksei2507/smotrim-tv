@@ -1728,6 +1728,15 @@
         "description": "",
         "released": "2026-11-28",
         "source": "https://api.tvmaze.com/shows/74556/episodes"
+      },
+      {
+        "id": "tt31712367:3:5",
+        "season": 3,
+        "episode": 5,
+        "title": "Выпуск 5. Дуэль",
+        "description": "",
+        "released": "2026-12-05",
+        "source": "https://api.tvmaze.com/shows/74556/episodes"
       }
     ],
     "episodeFeeds": [
