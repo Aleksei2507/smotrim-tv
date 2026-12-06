@@ -142,6 +142,8 @@ class Kinopoisk:
         out=copy.deepcopy(fallback) if fallback else {'id':imdb,'type':self.kind(raw),'name':raw.get('nameOriginal') or raw.get('nameRu') or '',
             'releaseInfo':str(raw.get('year') or ''),'genres':[g['genre'].capitalize() for g in raw.get('genres',[])],
             'imdbRating':raw.get('ratingImdb'),'poster':raw.get('posterUrl') or raw.get('posterUrlPreview') or ''}
+        if build.imdb_rating(out.get('imdbRating')) is None and build.imdb_rating(raw.get('ratingImdb')) is not None:
+            out['imdbRating']=raw['ratingImdb']
         if not str(out.get('poster','')).startswith('https://'):raise Rejected('no poster')
         if self.kind(raw)=='series':
             episodes={(e.get('season'),e.get('episode')):e for e in out.get('videos',[])}
@@ -310,7 +312,9 @@ def run(directory,state_file,provider,max_candidates=24,max_new=8,refresh_limit=
         if len(report['added'])>=max_new or len(cards)>=1200:break
         imdb=candidate['id'];state['attempts'][imdb]=epoch
         try:
-            meta=provider.metadata(imdb,candidate.get('type'));seed=provider.localized(imdb,meta['type'],candidate.get('qid'))
+            meta=provider.metadata(imdb,candidate.get('type'))
+            if not build.in_selection(meta,editorial):raise Rejected('IMDb rating missing or below '+str(build.MIN_MOVIE_RATING))
+            seed=provider.localized(imdb,meta['type'],candidate.get('qid'))
             rows=provider.torrents(seed,meta)
             details=getattr(provider,'episode_details',lambda *_:{})(imdb,meta['type'])
             card=build.make_card(seed,meta,rows,details,stamp)
@@ -328,9 +332,14 @@ def run(directory,state_file,provider,max_candidates=24,max_new=8,refresh_limit=
     for position in order:
         old=cards[position];state['refresh'][old['id']]=epoch
         try:
-            try:meta=provider.metadata(old['id'],old['type']) if old['type']=='series' else old
+            try:meta=provider.metadata(old['id'],old['type']) if old['type']=='series' or old['id'] not in editorial else old
             except (Unavailable,Rejected):meta=old
             base=copy.deepcopy(old)
+            if old['type']=='movie' and old['id'] not in editorial and build.imdb_rating(meta.get('imdbRating')) is not None:
+                base['imdbRating']=meta['imdbRating']
+                if not build.in_selection(base,editorial):
+                    cards[position]=base
+                    continue
             localized=getattr(provider,'enrichment',lambda *_:None)(old['id'],old['type'])
             if localized and old['id'] not in editorial:
                 base.update(localized);base.pop('metadataLicense',None)
@@ -346,6 +355,8 @@ def run(directory,state_file,provider,max_candidates=24,max_new=8,refresh_limit=
             validate_one(fresh,index)
             if fresh is not old:cards[position]=fresh;report['refreshed'].append({'id':old['id'],'name':old['name']})
         except (Unavailable,Rejected,KeyError,ValueError,TypeError,AssertionError):report['warnings'].append('Source refresh unavailable: '+old['id'])
+    report['removed']=[{'id':card['id'],'name':card['name']} for card in cards if not build.in_selection(card,editorial)]
+    cards=[card for card in cards if build.in_selection(card,editorial)]
     changed=publish_cards(directory,index,cards,stamp)
     # Keep the retry ledger bounded and free of any user information.
     state['attempts']={k:v for k,v in sorted(state['attempts'].items(),key=lambda kv:-kv[1])[:2000] if epoch-v<90*86400}

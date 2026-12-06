@@ -11,10 +11,24 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'catalog'
 ID = re.compile(r'(?:tt\d{5,12}|kp:\d{1,9}|tmdb:(?:movie|series):\d{1,9})\Z')
+MIN_MOVIE_RATING = 6.5
 SUMMARY_FIELDS = ('id','ids','imdbId','name','type','kind','year','origin','poster','background','description','originalName','aliases','genres','imdbRating','runtime')
 
 def encoded(value):
     return (json.dumps(value, ensure_ascii=False, indent=2) + '\n').encode('utf-8')
+
+def imdb_rating(value):
+    try:
+        rating = float(str(value).strip().replace(',', '.'))
+    except ValueError:
+        return None
+    return rating if 1 <= rating <= 10 else None
+
+def in_selection(item, editorial_ids):
+    if item['type'] != 'movie' or item['id'] in editorial_ids:
+        return True
+    rating = imdb_rating(item.get('imdbRating'))
+    return rating is not None and rating >= MIN_MOVIE_RATING
 
 def newest_first(items, previous):
     """Prepend additions; metadata/episode refreshes keep the established order."""
@@ -221,7 +235,7 @@ def build(raw_directory, revision):
         index['items'].append(summary(card))
         print(seed['name']+': '+str(len(card['sources']))+' variants, '+str(len(episodes))+' episodes')
     editorial_ids={r['id'] for r in index['items']}
-    index['items'].extend(r for r in previous['items'] if r['id'] not in editorial_ids)
+    index['items'].extend(r for r in previous['items'] if r['id'] not in editorial_ids and in_selection(r, editorial_ids))
     index['items'] = newest_first(index['items'], previous['items'])
     (output/'index.json').write_bytes(encoded(index))
     check(output)

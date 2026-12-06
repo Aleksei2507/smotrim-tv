@@ -18,7 +18,7 @@ def seed(imdb='tt1111111',kind='movie'):
     return {'id':imdb,'type':kind,'name':'Тестовый фильм','description':'Русское описание.','origin':'other','aliases':['Test Film']}
 
 def meta(imdb='tt1111111',kind='movie'):
-    return {'id':imdb,'type':kind,'name':'Test Film','releaseInfo':'2025','poster':'https://example.com/poster.jpg','videos':[{'season':1,'episode':1,'name':'Pilot'}]}
+    return {'id':imdb,'type':kind,'name':'Test Film','releaseInfo':'2025','imdbRating':'7.0','poster':'https://example.com/poster.jpg','videos':[{'season':1,'episode':1,'name':'Pilot'}]}
 
 def torrent(kind='movie',suffix='a'):
     return {'title':'Тестовый фильм (2025) '+('S01E01 ' if kind=='series' else '')+'RUS 1080p',
@@ -46,6 +46,50 @@ class AutomaticCatalogTest(unittest.TestCase):
     def run_catalog(self,provider,**kwargs):
         with contextlib.redirect_stdout(io.StringIO()):return a.run(self.directory,self.state,provider,now=NOW,**kwargs)
     def current(self):return json.loads((self.directory/'index.json').read_text())
+    def test_only_automatic_movies_need_a_valid_rating(self):
+        film=meta()
+        for value in (None,'','N/A','6.49',float('nan'),11,True):
+            with self.subTest(value=value):
+                item={**film,'imdbRating':value}
+                self.assertFalse(b.in_selection(item,set()))
+                self.assertTrue(b.in_selection(item,{film['id']}))
+                self.assertTrue(b.in_selection({**item,'type':'series'},set()))
+        for value in (6.5,'6.5','6,5',10):
+            self.assertTrue(b.in_selection({**film,'imdbRating':value},set()))
+
+    def test_low_rated_candidate_skips_torrent_lookup_and_can_qualify_later(self):
+        provider=Fake()
+        with patch.object(provider,'metadata',return_value={**meta('tt2222222'),'imdbRating':'2.7'}), patch.object(provider,'torrents') as lookup:
+            result=self.run_catalog(provider,refresh_limit=0)
+            lookup.assert_not_called()
+        self.assertFalse(result['changed'])
+        self.assertEqual(self.current(),self.index)
+        with patch.object(provider,'metadata',return_value={**meta('tt2222222'),'imdbRating':'6.5'}):
+            result=a.run(self.directory,self.state,provider,refresh_limit=0,now=NOW+a.dt.timedelta(days=4))
+        self.assertEqual([r['id'] for r in result['added']],['tt2222222'])
+
+    def test_selection_cleanup_and_later_rating_changes(self):
+        provider=Fake();provider.items=[]
+        manual=card('tt2222222');manual.pop('imdbRating')
+        show=card('tt3333333','series');show['imdbRating']='3.0'
+        low=card('tt4444444');low['imdbRating']='2.7'
+        missing=card('tt5555555');missing.pop('imdbRating')
+        curated=self.directory.parent/'curated';curated.mkdir()
+        (curated/'titles.json').write_text(json.dumps({'items':[seed(manual['id'])]}))
+        a.publish_cards(self.directory,self.index,[card(),manual,show,low,missing],STAMP)
+        result=self.run_catalog(provider,refresh_limit=0)
+        self.assertEqual({r['id'] for r in result['removed']},{low['id'],missing['id']})
+        before=self.current()
+        self.assertEqual({r['id'] for r in before['items']},{'tt1111111',manual['id'],show['id']})
+        self.assertFalse(self.run_catalog(provider,refresh_limit=0)['changed'])
+        def metadata(imdb,kind):
+            return {**meta(imdb,kind),'imdbRating':None}
+        with patch.object(provider,'metadata',side_effect=metadata):
+            self.run_catalog(provider,refresh_limit=3)
+        self.assertEqual(next(r['imdbRating'] for r in self.current()['items'] if r['id']=='tt1111111'),'7.0')
+        with patch.object(provider,'metadata',side_effect=lambda imdb,kind:{**meta(imdb,kind),'imdbRating':'6.4'}):
+            self.run_catalog(provider,refresh_limit=3)
+        self.assertEqual({r['id'] for r in self.current()['items']},{manual['id'],show['id']})
     def test_new_titles_lead_and_refresh_does_not_move_old_titles(self):
         first=self.current()['items'][0]['id']
         provider=Fake();provider.items[0]['id']='tt2222222'
@@ -147,6 +191,8 @@ class AutomaticCatalogTest(unittest.TestCase):
         with contextlib.redirect_stdout(io.StringIO()):b.check(self.directory)
 
     def test_editorial_rebuild_preserves_automatic_cards(self):
+        low=card('tt4444444');low['imdbRating']='6.4'
+        a.publish_cards(self.directory,self.index,[card(),low],STAMP)
         raw=self.root/'raw';raw.mkdir()
         (raw/'tt2222222.json').write_text(json.dumps({'metadata':meta('tt2222222'),'search':{'items':[torrent()]}}))
         curated=self.directory.parent/'curated';curated.mkdir()
@@ -181,6 +227,15 @@ class KinopoiskTest(unittest.TestCase):
         kp=self.client();kp.get=lambda _: {'items':[dict(self.raw(),imdbId='tt9999999')]}
         self.assertIsNone(kp.film('tt2222222','series'))
         self.assertIsNone(self.client().film('tt2222222','movie'))
+
+    def test_fill_missing_imdb_rating_from_same_film(self):
+        kp=self.client();raw={**self.raw(),'type':'FILM','ratingKinopoisk':8.9,'ratingImdb':6.5}
+        fallback=meta('tt2222222');fallback.pop('imdbRating')
+        with patch.object(kp,'film',return_value=raw):
+            self.assertEqual(kp.metadata('tt2222222','movie',fallback)['imdbRating'],6.5)
+        raw.pop('ratingImdb')
+        with patch.object(kp,'film',return_value=raw):
+            self.assertIsNone(kp.metadata('tt2222222','movie',fallback).get('imdbRating'))
     def test_no_key_means_no_requests(self):
         with patch.object(a,'get_json') as request:
             kp=a.Kinopoisk('');self.assertIsNone(kp.film('tt2222222'));self.assertEqual(kp.collection('POPULAR_SERIES'),[])

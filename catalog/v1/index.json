@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796563725,
-  "updatedAt": "2026-12-06T13:23:43Z",
+  "revision": 1796574150,
+  "updatedAt": "2026-12-06T16:22:30Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,186 +10,6 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
-    {
-      "id": "tt1728245",
-      "ids": [
-        "tt1728245"
-      ],
-      "imdbId": "tt1728245",
-      "name": "Ржевский против Наполеона",
-      "type": "movie",
-      "year": "2012",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/41664f8abb25c59b1e725ade0e7c270e2882d63e942706fbeeb7fed5ce09bd68.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6a3739dee119fdfb17b12ad045d2ffd988679b534d9a3e8c84d30dd90c34d621.jpg",
-      "description": "Чтобы развеять скуку, Наполеон Бонапарт затеял мировую войну. Не пропуская ни одной юбки, он оказывается со своей армией у ворот Первопрестольной. Русские полководцы решают внедрить к нему неприступную красавицу, чтобы отвлечь узурпатора от захватнической деятельности. Только какая настоящая женщ…",
-      "originalName": "Corporal vs. Napoleon",
-      "aliases": [
-        "Ржевский против Наполеона",
-        "Corporal vs. Napoleon"
-      ],
-      "genres": [
-        "Комедия"
-      ],
-      "imdbRating": "2.7",
-      "runtime": "95 мин",
-      "card": "cards/39cb9a29f5a93dfafcd4637ed42f6828b7adc2b8cade0c44c3b3f1c96469765a.json",
-      "sha256": "39cb9a29f5a93dfafcd4637ed42f6828b7adc2b8cade0c44c3b3f1c96469765a",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt1502417",
-      "ids": [
-        "tt1502417"
-      ],
-      "imdbId": "tt1502417",
-      "name": "Белый лебедь",
-      "type": "movie",
-      "year": "2013",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0f492d5488dd17dbad54010b90904c37b02c3ff8f8fb85629caceb107cd04931.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/53d48269cad59c6d52268c3c9dfb25a96befb1adf9b11deffa989efb61fc40c8.jpg",
-      "description": "фильм России и США 2013 года",
-      "originalName": "Assassins Run",
-      "aliases": [
-        "Белый лебедь",
-        "Assassins Run",
-        "Белый лебедь (фильм)",
-        "Shadows of the White Nights",
-        "White Swan"
-      ],
-      "genres": [
-        "Боевик",
-        "Криминал",
-        "Триллер"
-      ],
-      "imdbRating": "4.2",
-      "runtime": "88 мин",
-      "card": "cards/07a687891504a50f71623beeca27fd000621318f792e22c3b08ff7a057dc7b05.json",
-      "sha256": "07a687891504a50f71623beeca27fd000621318f792e22c3b08ff7a057dc7b05",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt26505281",
-      "ids": [
-        "tt26505281"
-      ],
-      "imdbId": "tt26505281",
-      "name": "Воздух",
-      "type": "movie",
-      "year": "2023",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/88ff83ed21af1006b955b0973f286bf7d02afed0ff0d09acbce4fcc4b8b7d3b9.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ff83bca74fd5fe7d4ab0f49c097beda081658047f62f0cffee3ebe7b9c0bf45c.jpg",
-      "description": "Великая Отечественная война. В СССР идут тяжелые бои, немецкая армия наступает. В смешанный авиационный полк прибывает подразделение летчиц. Все они — юные, необстрелянные и сперва не совсем понимают, что такое война. Девушкам приходится трудно в мужском мире, но они день за днем в череде воздушн…",
-      "originalName": "Air",
-      "aliases": [
-        "Воздух",
-        "Air"
-      ],
-      "genres": [
-        "Военный",
-        "Драма",
-        "История"
-      ],
-      "imdbRating": "5.2",
-      "runtime": "151 мин",
-      "card": "cards/6cd28598287cb66ba348930b8c775cae53263d3626e0fcf87220e11460d55975.json",
-      "sha256": "6cd28598287cb66ba348930b8c775cae53263d3626e0fcf87220e11460d55975",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt1510274",
-      "ids": [
-        "tt1510274"
-      ],
-      "imdbId": "tt1510274",
-      "name": "Любовь в большом городе 2",
-      "type": "movie",
-      "year": "2010",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/75e760da83e3dee0be0fd231f420762692f41cf7d797111c3c5ac9d8d0e68c01.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2bab085f82afe9bc395ea02e45bcce50b9e9fd875040501fe1e162b0b95b7452.jpg",
-      "description": "Игорь приглашает Сауну и Артема с возлюбленными на ранчо к отцу. Ребята смогут отдохнуть, а Игорь наконец-то познакомит Настю с будущим свёкром. Друзья пакуют чемоданы.\n\nВ самолете они знакомятся с парочкой американцев, которые рассказывают им о неком монастыре на окраине города, где будут жить н…",
-      "originalName": "Lyubov v bolshom gorode 2",
-      "aliases": [
-        "Любовь в большом городе 2",
-        "Lyubov v bolshom gorode 2"
-      ],
-      "genres": [
-        "Комедия",
-        "Фэнтези"
-      ],
-      "imdbRating": "5.6",
-      "runtime": "93 мин",
-      "card": "cards/bb90840911c6b61c69815d282988f4bc543b537a932150fd6ae6f23629b8c94e.json",
-      "sha256": "bb90840911c6b61c69815d282988f4bc543b537a932150fd6ae6f23629b8c94e",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt28535715",
-      "ids": [
-        "tt28535715"
-      ],
-      "imdbId": "tt28535715",
-      "name": "Кит: Во тьме глубин",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f5a29f57bd1124642a494159bea0d0c03f1a56e229ed86cc87460dac868039fa.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fd7a9be29ed1cfddc5658ab171400a11ead181da6ed63b4a0925685ed9fb5e38.jpg",
-      "description": "Калифорния. Молодой аквалангист Джей Гардинер погружается в океан в поисках останков своего отца. Парень оказывается не в том месте, не в то время, и его утягивает за собой гигантский кальмар, которого проглатывает кашалот. Теперь у Джея есть час, чтобы выбраться из кита, пока у него не закончилс…",
-      "originalName": "Whalefall",
-      "aliases": [
-        "Кит: Во тьме глубин",
-        "Whalefall"
-      ],
-      "genres": [
-        "Приключения",
-        "Драма",
-        "Ужасы"
-      ],
-      "imdbRating": "",
-      "runtime": "106 мин",
-      "card": "cards/0748edc447c3bd56b71c712e2ca1f82e88f02bff05544c8f6bfaedd80f44edee.json",
-      "sha256": "0748edc447c3bd56b71c712e2ca1f82e88f02bff05544c8f6bfaedd80f44edee",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt3266724",
-      "ids": [
-        "tt3266724"
-      ],
-      "imdbId": "tt3266724",
-      "name": "Черная роза",
-      "type": "movie",
-      "year": "2014",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/771cbbe3653ce50384b76c2e5f617f4414b25707bda726507dc3a2014a0c9f12.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7488d5a2b1d0f54f4be15e2cc32c9e2dbfaf3633a8196e646a053f832de66ce8.jpg",
-      "description": "Майор московской полиции отправляется в Лос-Анджелес для помощи местным стражам порядка в расследовании серии убийств русских эмигрантов. Вместе с американской напарницей российский полицейский начинает погоню за новым Джеком Потрошителем.",
-      "originalName": "Black Rose",
-      "aliases": [
-        "Черная роза",
-        "Black Rose"
-      ],
-      "genres": [
-        "Боевик",
-        "Криминал",
-        "Драма"
-      ],
-      "imdbRating": "2.8",
-      "runtime": "83 мин",
-      "card": "cards/5d6992479c53a88c592bf087c58dcffb9ae6e585a1045f7faaf01b522a180c81.json",
-      "sha256": "5d6992479c53a88c592bf087c58dcffb9ae6e585a1045f7faaf01b522a180c81",
-      "localized": true,
-      "provider": "github"
-    },
     {
       "id": "tt3264102",
       "ids": [
@@ -217,66 +37,6 @@
       "runtime": "85 мин",
       "card": "cards/e509a2b449b9a6e861e77d770ded9deee3a034b3eb63e01070dba219b2e5f3ee.json",
       "sha256": "e509a2b449b9a6e861e77d770ded9deee3a034b3eb63e01070dba219b2e5f3ee",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt2261331",
-      "ids": [
-        "tt2261331"
-      ],
-      "imdbId": "tt2261331",
-      "name": "Чёрное море",
-      "type": "movie",
-      "year": "2014",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/683c122f29a500b211cd87daaaa79352e66c31768c67f05759d907cc206fe279.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ee0eef6269fa87346ae7591ae3bfdf1a6464935f5de6ecf8c6954c0dc2decc20.jpg",
-      "description": "К уволенному капитану подводной лодки обращается таинственный наниматель с предложением возглавить экспедицию по поиску затонувшей у берегов Чёрного моря субмарины, предположительно загруженной золотом. Желая подзаработать на этом деле и отомстить бывшему работодателю, капитан собирает команду из…",
-      "originalName": "Black Sea",
-      "aliases": [
-        "Чёрное море",
-        "Black Sea"
-      ],
-      "genres": [
-        "Приключения",
-        "Драма",
-        "Триллер"
-      ],
-      "imdbRating": "6.4",
-      "runtime": "115 мин",
-      "card": "cards/951f00ea6b184adbf53fd13804058bafd9fdb98a2fe5d57133d37a6d017c27d3.json",
-      "sha256": "951f00ea6b184adbf53fd13804058bafd9fdb98a2fe5d57133d37a6d017c27d3",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt32213169",
-      "ids": [
-        "tt32213169"
-      ],
-      "imdbId": "tt32213169",
-      "name": "Путь воина-пацана",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1af1171fa1476c9e0a9f0e7b164398e65a38307f9e76d82251866d09bec59513.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c0d89ed1d3d3498a42dcd716f16e1fad3d2ba1f9c5159605c47ed32af200004a.jpg",
-      "description": "Джейк — раненый «морской котик» — проводит лето со своей сестрой Сарой и её 11-летним сыном Марком. Племянник сталкивается с травлей в школе, и Джейк решает помочь ему: с помощью техник и принципов военной подготовки он не только учит Марка давать отпор обидчикам, но и помогает развить силу воли…",
-      "originalName": "Way of the Warrior Kid",
-      "aliases": [
-        "Путь воина-пацана",
-        "Way of the Warrior Kid"
-      ],
-      "genres": [
-        "Боевик",
-        "Приключения",
-        "Комедия"
-      ],
-      "imdbRating": "",
-      "runtime": "107 мин",
-      "card": "cards/1bec3fba9ee37dd23ff37336b88d64e79667185040396512b22514233375e122.json",
-      "sha256": "1bec3fba9ee37dd23ff37336b88d64e79667185040396512b22514233375e122",
       "localized": true,
       "provider": "github"
     },
@@ -424,36 +184,6 @@
       "runtime": "92 мин",
       "card": "cards/32ee265ae81dccfaef33a16afd686589b95ea1b6c0d88ae5d992b5e54791864f.json",
       "sha256": "32ee265ae81dccfaef33a16afd686589b95ea1b6c0d88ae5d992b5e54791864f",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt2709692",
-      "ids": [
-        "tt2709692"
-      ],
-      "imdbId": "tt2709692",
-      "name": "Гринч",
-      "type": "movie",
-      "year": "2018",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7fc2022ea1162ee910dda1835d23cee90aa85fc50138d4a054222afa65915a56.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/05ab6efef8f888f6183cdea22b1e78373215e14398e2b3f21694cf7433cf1795.jpg",
-      "description": "Любой бы на месте Гринча позеленел и взбесился. Как порядочный интроверт он живёт в тёмной пещере на самой вершине горы подальше ото всех, но эти «все» готовят грандиознейшее празднование нового года. Они шумят, всё украшают и дико бесят. Кто бы отказал себе в удовольствии испортить праздник? Гри…",
-      "originalName": "The Grinch",
-      "aliases": [
-        "Гринч",
-        "The Grinch"
-      ],
-      "genres": [
-        "Мультфильм",
-        "Комедия",
-        "Семейный"
-      ],
-      "imdbRating": "6.4",
-      "runtime": "85 мин",
-      "card": "cards/b6f96adc06c33234509194609a48584aa561b7a05b2245408f70138778c823c3.json",
-      "sha256": "b6f96adc06c33234509194609a48584aa561b7a05b2245408f70138778c823c3",
       "localized": true,
       "provider": "github"
     },
@@ -724,37 +454,6 @@
       "provider": "github"
     },
     {
-      "id": "tt32880884",
-      "ids": [
-        "tt32880884"
-      ],
-      "imdbId": "tt32880884",
-      "name": "Девятая планета",
-      "type": "movie",
-      "year": "2026",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/aaf3463629339946d20a12f814abdd37ca098a01e320abfcc6032a0049841f27.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/01cd830f6a6b472dd1b9d69ee75d83439c04a99ecaef3f554d8a85b5f71985bd.jpg",
-      "description": "фильм Николая Рыбникова",
-      "originalName": "The Ultimate Planet",
-      "aliases": [
-        "Девятая планета",
-        "The Ultimate Planet",
-        "Devyataya planeta"
-      ],
-      "genres": [
-        "Драма",
-        "Боевик",
-        "Приключения"
-      ],
-      "imdbRating": "4.8",
-      "runtime": "106 мин",
-      "card": "cards/006ec74a37bbc0aaf0a702a7785c721fb2e3c029fb0f37e0e00cd3874076a388.json",
-      "sha256": "006ec74a37bbc0aaf0a702a7785c721fb2e3c029fb0f37e0e00cd3874076a388",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt0995747",
       "ids": [
         "tt0995747"
@@ -813,204 +512,6 @@
       "provider": "github"
     },
     {
-      "id": "tt37535840",
-      "ids": [
-        "tt37535840"
-      ],
-      "imdbId": "tt37535840",
-      "name": "Ёлки 12",
-      "type": "movie",
-      "year": "2025",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7e7d0e32ca0392931796db665958ccef23268b671cb218bf399534dd3ea20c47.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/18517584b779a62b051a99214025b366f36947becd003aac727e9ffb49165e12.jpg",
-      "description": "В канун Нового года девятилетний Ваня из Кирова, узнав о расставании родителей, отправляется в Великий Устюг, чтобы попросить Деда Мороза о чуде.",
-      "originalName": "Yolki 12",
-      "aliases": [
-        "Ёлки 12"
-      ],
-      "genres": [
-        "Комедия",
-        "Приключения"
-      ],
-      "imdbRating": "3.6",
-      "runtime": "85 мин",
-      "card": "cards/1c81af991a2e40014c2d8429e61f219ca4497c5686fbc55b85d31ac947ddb9c3.json",
-      "sha256": "1c81af991a2e40014c2d8429e61f219ca4497c5686fbc55b85d31ac947ddb9c3",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt32462790",
-      "ids": [
-        "tt32462790"
-      ],
-      "imdbId": "tt32462790",
-      "name": "Ёлки 11",
-      "type": "movie",
-      "year": "2024",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/36997a8588360d86d415f66359535ca68a57aa9ef5ae862617349483ee3086fc.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/dfe965deb0fb358e3f9c174ec84863e0bf3dfaefaed4562c88c7404eb6baa6aa.jpg",
-      "description": "Судьбы многих людей из разных уголков страны переплетутся самым неожиданным образом, чтобы поздравить одинокую учительницу Валентину Михайловну. Всем им предстоит осознать нечто важное и сделать правильный выбор, чтобы вступить в Новый год с новыми надеждами.",
-      "originalName": "Yolki 11",
-      "aliases": [
-        "Ёлки 11"
-      ],
-      "genres": [
-        "Комедия"
-      ],
-      "imdbRating": "4.2",
-      "runtime": "96 мин",
-      "card": "cards/a33a96990555cbae983c25244a450cde7a3568c32c6584ca31907114c45f8d40.json",
-      "sha256": "a33a96990555cbae983c25244a450cde7a3568c32c6584ca31907114c45f8d40",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt28115289",
-      "ids": [
-        "tt28115289"
-      ],
-      "imdbId": "tt28115289",
-      "name": "Ёлки 10",
-      "type": "movie",
-      "year": "2023",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2e3f34c7b63bd03c907177317ed8dfdcb3c9f0906ce949bf8790e45c0a7c07e4.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2e27694f2b409c20f881dcd684e80e63150a0881fd25b97cb289a0d6d9bf8786.jpg",
-      "description": "В новогоднюю ночь всегда есть место чуду, даже если ты вдруг перестал в него верить. Геннадич, коротающий свой век в доме престарелых под Санкт-Петербургом, обретёт свою настоящую семью. Начинающей блогерше Ларисе из Тюмени предстоит узнать, на что ради близких готов её супруг. Марине из Татарста…",
-      "originalName": "Yolki  10",
-      "aliases": [
-        "Ёлки 10"
-      ],
-      "genres": [
-        "Комедия"
-      ],
-      "imdbRating": "3.2",
-      "runtime": "90 мин",
-      "card": "cards/38f6102479380dcaf5c22b019c9c47330b88b75d78335d06712b0acb6f82f21a.json",
-      "sha256": "38f6102479380dcaf5c22b019c9c47330b88b75d78335d06712b0acb6f82f21a",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt22059202",
-      "ids": [
-        "tt22059202"
-      ],
-      "imdbId": "tt22059202",
-      "name": "Ёлки 9",
-      "type": "movie",
-      "year": "2022",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6320580cc0238f1ad6dc86e3de7aaecf808139183b9ffa171d40d00e3bdf495c.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/de94770033f80c984c45712bd1dbba8233dccdb2bf0977c22d733d1c8922fada.jpg",
-      "description": "За считанные часы до праздника все с замиранием сердца надеются на чудо. Вся деревня Глухарево готовится с размахом встречать зарубежную кинозвезду. В Тюмени домохозяйке и будущей блогерше необходимо выиграть пари с мужем. В Екатеринбурге влюбленный ролевик разрывается между семейным счастьем и э…",
-      "originalName": "Yolki 9",
-      "aliases": [
-        "Ёлки 9"
-      ],
-      "genres": [
-        "Комедия",
-        "Драма",
-        "Семейный"
-      ],
-      "imdbRating": "3.5",
-      "runtime": "94 мин",
-      "card": "cards/a2713f2f2e75aa34d407b1762f03b28072954ac68c108309ce0f9f4f5a505478.json",
-      "sha256": "a2713f2f2e75aa34d407b1762f03b28072954ac68c108309ce0f9f4f5a505478",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt9615680",
-      "ids": [
-        "tt9615680"
-      ],
-      "imdbId": "tt9615680",
-      "name": "Ёлки последние",
-      "type": "movie",
-      "year": "2018",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/32a4688d73a676de5d09d2654a20e178e7b2972c4a8502fa9ec92ffed298757d.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6a3be419135fceca9a47fa943d8ecc3b3916d8267df4787067eb8a9af8a8f69d.jpg",
-      "description": "«Ёлки Последние» станут самыми трогательными, добрыми и волшебными из всех, потому что любимые герои будут прощаться со зрителями. В киноальманах войдет пять новогодних историй. В новелле «Сосны» миллениал поможет своему брутальному отчиму дяде Юре сделать предложение руки и сердца. В «Братьях» н…",
-      "originalName": "Yolki 7",
-      "aliases": [
-        "Ёлки последние"
-      ],
-      "genres": [
-        "Комедия",
-        "Драма",
-        "Семейный"
-      ],
-      "imdbRating": "4.2",
-      "runtime": "96 мин",
-      "card": "cards/39ae22f1cea2de1ca0b26537c0873e6b9007fe0ea4d99811c02b90c8f90d6d0c.json",
-      "sha256": "39ae22f1cea2de1ca0b26537c0873e6b9007fe0ea4d99811c02b90c8f90d6d0c",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt6907804",
-      "ids": [
-        "tt6907804"
-      ],
-      "imdbId": "tt6907804",
-      "name": "Ёлки новые",
-      "type": "movie",
-      "year": "2017",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/23f050320a8c17168b36f37413d62a06eed6194528567d10f14fd850f0758e07.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c9aa2030cbb1b64f134ae935a3b3b8bf2814aef25fcab51ede56d9e0ccb1715d.jpg",
-      "description": "В декабре 2017 будет жарко! Дружба Жени и Бори едва не сгорит в огне семейного скандала; глубоко беременная Снегурочка отправится в Одиссею по нижегородским семьям; отчаянная Галя из Новосибирска пойдет на все, чтобы провести ночь с любимым врачом; экстремальный поход в лес за елкой станет провер…",
-      "originalName": "Yolki novye",
-      "aliases": [
-        "Ёлки новые"
-      ],
-      "genres": [
-        "Комедия",
-        "Драма",
-        "Семейный"
-      ],
-      "imdbRating": "4.2",
-      "runtime": "85 мин",
-      "card": "cards/7224bf73e657e36e17bf51320404309d25e40931c5d9cd7f049535c3be266540.json",
-      "sha256": "7224bf73e657e36e17bf51320404309d25e40931c5d9cd7f049535c3be266540",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt14141754",
-      "ids": [
-        "tt14141754"
-      ],
-      "imdbId": "tt14141754",
-      "name": "Пара из будущего",
-      "type": "movie",
-      "year": "2021",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1478be7d0e3007fa8ba473d2ee008f62378e8e6d54697cc7ba937973cade6c4d.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/471266944d43618a43e0a8224b3ca0ed5be1b4085de472c7f80a1f95cc8206f2.jpg",
-      "description": "2040 год. Евгений и Александра уже 20 лет в браке, их отношения похожи на высохший урюк. Развестись у них тоже не получается, поскольку расторжение брака — очень дорогая процедура. Но судьба дает им шанс: Евгений и Александра попадают в прошлое, в тот самый день 20 лет назад, когда влюбленный Жен…",
-      "originalName": "Couple from the Future",
-      "aliases": [
-        "Пара из будущего"
-      ],
-      "genres": [
-        "Комедия",
-        "Драма",
-        "Мелодрама"
-      ],
-      "imdbRating": "6.3",
-      "runtime": "104 мин",
-      "card": "cards/a047cdc42c414534d35ca05d0b390e779d2d5108328c53c106a9046f405180d4.json",
-      "sha256": "a047cdc42c414534d35ca05d0b390e779d2d5108328c53c106a9046f405180d4",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt1101026",
       "ids": [
         "tt1101026"
@@ -1036,96 +537,6 @@
       "runtime": "123 мин",
       "card": "cards/c9dea74e6d34a892faf869ed9432138ef9dda9c50083f5945c17c72178de0200.json",
       "sha256": "c9dea74e6d34a892faf869ed9432138ef9dda9c50083f5945c17c72178de0200",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt5242684",
-      "ids": [
-        "tt5242684"
-      ],
-      "imdbId": "tt5242684",
-      "name": "Танцы насмерть",
-      "type": "movie",
-      "year": "2017",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/d8f77df36670abf5044f2888331cc916b6b45ede81cc393ad5667e3cfbf1cf80.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/41e6cb6328118ad9d9b6e4a0330d7d4e87ffaeee7ec9608560a24d81ced1f66a.jpg",
-      "description": "российский фантастический фильм 2017 года режиссёра Андрея Волгина",
-      "originalName": "Dance to Death",
-      "aliases": [
-        "Танцы насмерть",
-        "Dance to Death",
-        "Tantsy nasmert"
-      ],
-      "genres": [
-        "Боевик",
-        "Драма",
-        "Фантастика"
-      ],
-      "imdbRating": "2.8",
-      "runtime": "90 мин",
-      "card": "cards/9fb0b1ced9ef823e6fb70b40ed93855049c2eb402d96b8cd345ad000eb317f5f.json",
-      "sha256": "9fb0b1ced9ef823e6fb70b40ed93855049c2eb402d96b8cd345ad000eb317f5f",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt4075322",
-      "ids": [
-        "tt4075322"
-      ],
-      "imdbId": "tt4075322",
-      "name": "Савва. Сердце воина",
-      "type": "movie",
-      "year": "2015",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8eb9fadde155d581a86865481528821b3fa755ff668a146d8700447b39010b8e.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c871f3573f57e165c9d801f39b16befe8ab8633ef37482bf0f5a38097370e3ee.jpg",
-      "description": "История о мальчике Савве десяти лет, который живёт в маленькой лесной деревне. Когда-то деревню от врагов защищали благородные белые волки. Но однажды волки исчезли и на деревню напала банда свирепых Гиен. Савве удаётся сбежать в лес, где он знакомится с  Ангой - последним белым волком. \n\nАнга ра…",
-      "originalName": "A Warrior's Tail",
-      "aliases": [
-        "Савва. Сердце воина"
-      ],
-      "genres": [
-        "Мультфильм",
-        "Приключения",
-        "Фэнтези"
-      ],
-      "imdbRating": "4.4",
-      "runtime": "85 мин",
-      "card": "cards/e3dfe3997f9e605f6944e441df0c04b033c091bcfae5055a8a193c92edf17601.json",
-      "sha256": "e3dfe3997f9e605f6944e441df0c04b033c091bcfae5055a8a193c92edf17601",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt32393988",
-      "ids": [
-        "tt32393988"
-      ],
-      "imdbId": "tt32393988",
-      "name": "Астрал 6: Они уже здесь",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4b346465cb2070bbeabc853f67fd86213ee73f640e7750bc6c3126933c1a3227.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/b2fe2a6907f945d35da8ca1788635b992ce5e461577ba114366ed8b89f5bd810.jpg",
-      "description": "В детстве Джемма стала свидетелем жуткой смерти матери, которая уже долгое время была не в себе. 20 лет спустя она работает стоматологом, живёт в том же доме и воспитывает дочь-младшеклассницу. Внезапно женщину начинают мучать реалистичные страшные сны и преследовать троица жутких стариков. Когда…",
-      "originalName": "Insidious: Out of the Further",
-      "aliases": [
-        "Астрал 6: Они уже здесь",
-        "Insidious: Out of the Further"
-      ],
-      "genres": [
-        "Ужасы",
-        "Детектив",
-        "Триллер"
-      ],
-      "imdbRating": "6.0",
-      "runtime": "106 мин",
-      "card": "cards/56479352aa51b4c841cfa278f4e9c29cdf454b48d086e8d98d14659cae1fb4dc.json",
-      "sha256": "56479352aa51b4c841cfa278f4e9c29cdf454b48d086e8d98d14659cae1fb4dc",
       "localized": true,
       "provider": "github"
     },
@@ -1190,62 +601,6 @@
       "provider": "github"
     },
     {
-      "id": "tt6324614",
-      "ids": [
-        "tt6324614"
-      ],
-      "imdbId": "tt6324614",
-      "name": "Собибор",
-      "type": "movie",
-      "year": "2018",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4fff528f2e6cab95d78035174c688880bcac4720a7a70b8d0d754d7644c9023c.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6c8b724a494dd4ea295a66ea46d68a09d0638049165ad45c5447f587066b68ad.jpg",
-      "description": "В октябре 1943 года заключённые лагеря Собибор во главе с лейтенантом Красной армии Александром Печерским поднимают восстание — единственное успешное восстание в нацистском лагере смерти.",
-      "originalName": "Sobibor",
-      "aliases": [
-        "Собибор"
-      ],
-      "genres": [
-        "Драма",
-        "История",
-        "Триллер"
-      ],
-      "imdbRating": "6.4",
-      "runtime": "110 мин",
-      "card": "cards/111dc4ea433d45c5c68996c0956a6cc57b638520d8078a6f73c966ff98ffe7e6.json",
-      "sha256": "111dc4ea433d45c5c68996c0956a6cc57b638520d8078a6f73c966ff98ffe7e6",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt0312378",
-      "ids": [
-        "tt0312378"
-      ],
-      "imdbId": "tt0312378",
-      "name": "Ариэль",
-      "type": "movie",
-      "year": "1992",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7ca3592fed72188fccb87f1b29b324c247caa3bbac4a77140c20dbe5a8446f6f.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7ca3592fed72188fccb87f1b29b324c247caa3bbac4a77140c20dbe5a8446f6f.jpg",
-      "description": "За высокими стенами старого индийского монастыря некие дельцы организовали закрытую школу оккультных наук. Самый способный ученик — юноша Ариэль — обладающий способностями к левитации, однажды решает бежать из неволи. Но на него начинается охота...",
-      "originalName": "Ariel",
-      "aliases": [
-        "Ариэль"
-      ],
-      "genres": [
-        "Фантастика"
-      ],
-      "imdbRating": "5.0",
-      "runtime": "80 мин",
-      "card": "cards/ddaabe764e45db3c433d942e5d308f304663e02b5e74d86ed5639d792cfaa5ec.json",
-      "sha256": "ddaabe764e45db3c433d942e5d308f304663e02b5e74d86ed5639d792cfaa5ec",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt1437357",
       "ids": [
         "tt1437357"
@@ -1299,64 +654,6 @@
       "runtime": "77 мин",
       "card": "cards/489f1648d5ce4ef804967e07e54156a392e009e90ed91ced5293f1b5739d37ff.json",
       "sha256": "489f1648d5ce4ef804967e07e54156a392e009e90ed91ced5293f1b5739d37ff",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt27775514",
-      "ids": [
-        "tt27775514"
-      ],
-      "imdbId": "tt27775514",
-      "name": "Баба Яга спасает мир",
-      "type": "movie",
-      "year": "2023",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1fd064901e253b64ba58a5dbb49ad42a0b4e7cdf57b8dc2e809b0917c40f6207.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cd094bfce3125adad8fa6d815190d4ce63826327a0b7444d8fed817d7dc8535d.jpg",
-      "description": "Любопытный школьник Сенька каким-то чудом попадает в сказочный древний лес. Он скрыт от людских глаз мощным заклятием Бабы Яги, призванным защитить людей и весь мир от дремлющих там темных сил. В лесу явно творится что-то неладное. Тревожные сигналы возвещают, что заклятие больше не действует, и…",
-      "originalName": "Baba Yaga Saves The World",
-      "aliases": [
-        "Баба Яга спасает мир"
-      ],
-      "genres": [
-        "Комедия",
-        "Семейный",
-        "Приключения"
-      ],
-      "imdbRating": "4.7",
-      "runtime": "90 мин",
-      "card": "cards/c86b5b73f6d58d31fac8844fdf1f8c4863f311209ed35d7c6dab5e81c5902d7e.json",
-      "sha256": "c86b5b73f6d58d31fac8844fdf1f8c4863f311209ed35d7c6dab5e81c5902d7e",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt30225556",
-      "ids": [
-        "tt30225556"
-      ],
-      "imdbId": "tt30225556",
-      "name": "Каждый мечтает о собаке",
-      "type": "movie",
-      "year": "2024",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cf0f30282176672a29af95357fccc52c5ea0322613360f3bbd624ec78c283642.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/eda6590a558eca09e7efd5dcb3866d0cf8a1496d0793feca3ec201647054ad43.jpg",
-      "description": "российский детский фильм 2024 года",
-      "originalName": "Everyone Dreams of a Dog",
-      "aliases": [
-        "Каждый мечтает о собаке",
-        "Everyone Dreams of a Dog"
-      ],
-      "genres": [
-        "Семейный",
-        "Приключения"
-      ],
-      "imdbRating": "4.8",
-      "runtime": "89 мин",
-      "card": "cards/c64fe0af640faac9d261e9ddbf28441b1253779974f8a0fda825c6de4f5df713.json",
-      "sha256": "c64fe0af640faac9d261e9ddbf28441b1253779974f8a0fda825c6de4f5df713",
       "localized": true,
       "provider": "github"
     },
@@ -1449,35 +746,6 @@
       "provider": "github"
     },
     {
-      "id": "tt2386588",
-      "ids": [
-        "tt2386588"
-      ],
-      "imdbId": "tt2386588",
-      "name": "Мешок без дна",
-      "type": "movie",
-      "year": "2017",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/5ef01222551b69f9fcee743395b2ea0d81d8cade35971ecb9c7f625d5fbdd806.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cd1c5699cbea62dd9d03cd4eb45882840e5c79680ed84e9f6945fb7014c55e4c.jpg",
-      "description": "Времена правления императора Александра II. Чтобы отвлечь великого князя от меланхолии и алкоголизма, новая фрейлина-чтица рассказывает ему сказку, которая происходит в XIII веке и повествует о загадочном убийстве царевича в лесу. Участники истории и свидетели этого преступления рассказывают разн…",
-      "originalName": "Meshok bez dna",
-      "aliases": [
-        "Мешок без дна"
-      ],
-      "genres": [
-        "Драма",
-        "История",
-        "Детектив"
-      ],
-      "imdbRating": "6.2",
-      "runtime": "107 мин",
-      "card": "cards/f7a4d21083a1e77faaf43bce1baa0fafcb0b37b3d80e611f72589bc378899e04.json",
-      "sha256": "f7a4d21083a1e77faaf43bce1baa0fafcb0b37b3d80e611f72589bc378899e04",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt0207639",
       "ids": [
         "tt0207639"
@@ -1502,34 +770,6 @@
       "runtime": "20 мин",
       "card": "cards/cf6cc7e91f73dd8f0688522379645d68ec6da5a1b477c2fda4332a976330b6bf.json",
       "sha256": "cf6cc7e91f73dd8f0688522379645d68ec6da5a1b477c2fda4332a976330b6bf",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt1699202",
-      "ids": [
-        "tt1699202"
-      ],
-      "imdbId": "tt1699202",
-      "name": "4 дня в мае",
-      "type": "movie",
-      "year": "2011",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/5f9f147ae99f3cc6d21ad80f1b7e56ce80d066960e8d0d92ff0c125eae40352b.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4d3f4bc4b8e6f28b65ef7f67690a74a900528ac5838ab8ab6a7d5863e6668f01.jpg",
-      "description": "Группу русских солдат отправляют в Северную Германию в конце Второй мировой войны, где они занимают детский дом в непосредственной близости от большой немецкой части. Несмотря на все разногласия здесь формируется дружба между немецким сиротой и бездетным советским капитаном.",
-      "originalName": "4 Days in May",
-      "aliases": [
-        "4 дня в мае"
-      ],
-      "genres": [
-        "Драма",
-        "Военный"
-      ],
-      "imdbRating": "6.4",
-      "runtime": "94 мин",
-      "card": "cards/0b66214fe7f08e4d75983f0bf86879ce4172608220817e467485d478fff30c2a.json",
-      "sha256": "0b66214fe7f08e4d75983f0bf86879ce4172608220817e467485d478fff30c2a",
       "localized": true,
       "provider": "github"
     },
@@ -1560,34 +800,6 @@
       "runtime": "158 мин",
       "card": "cards/dc9f945947c5fcc582aa2bd0a663d37347721aa3f9f69746ad3036e84509a6b9.json",
       "sha256": "dc9f945947c5fcc582aa2bd0a663d37347721aa3f9f69746ad3036e84509a6b9",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt7623230",
-      "ids": [
-        "tt7623230"
-      ],
-      "imdbId": "tt7623230",
-      "name": "Любовь в городе ангелов",
-      "type": "movie",
-      "year": "2017",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4c49021e3f451aa7ce5605057c920b0dc82f32388a9f6d4c372f4c219a822251.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/66ef11492ced77322000178311ec9b1891a60c74ae6b97bef14845e949e3a2fa.jpg",
-      "description": "В Лос Анджелесе, в самом романтичном городе в мире, встретились два самых неромантичных человека - она на первом свидании выбросила его букет в помойку, а он поил ее самым невкусным кофе в городе. Она пришла на второе свидание в одном нижнем белье, а он обманул ее, так и не решившись безрассудно…",
-      "originalName": "Lyubov v Gorode Angelov",
-      "aliases": [
-        "Любовь в городе ангелов"
-      ],
-      "genres": [
-        "Комедия",
-        "Мелодрама"
-      ],
-      "imdbRating": "5.4",
-      "runtime": "90 мин",
-      "card": "cards/16615480118508d06412fbf7e41a42016f18a7baabb8d3118a685b41a020cfe5.json",
-      "sha256": "16615480118508d06412fbf7e41a42016f18a7baabb8d3118a685b41a020cfe5",
       "localized": true,
       "provider": "github"
     },
@@ -1642,34 +854,6 @@
       "runtime": "77 мин",
       "card": "cards/7a3e0215d3121c8b2bdd5b50afc2bbde210a30cf12435c850ea60ac467ce4478.json",
       "sha256": "7a3e0215d3121c8b2bdd5b50afc2bbde210a30cf12435c850ea60ac467ce4478",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt9876160",
-      "ids": [
-        "tt9876160"
-      ],
-      "imdbId": "tt9876160",
-      "name": "Коридор бессмертия",
-      "type": "movie",
-      "year": "2019",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3a085e1be214c8b6a28d1973ee1743a59f7d4b0424e145f4b79cad579db9c2d0.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/10cc7da3fd9e30f8c8ebcc4c5f8c9563bdb8f02eb8ffb149a01b7ce55adf4bcd.jpg",
-      "description": "Вчерашняя ленинградская школьница Маша Яблочкина после лютой блокадной зимы 1941-1942 года приходит на железнодорожные курсы в надежде выжить и набраться сил. Оттуда девушку отправляют на строительство Шлиссельбургской магистрали, соединяющей город с Большой землей и находящейся в прямой видимост…",
-      "originalName": "Convoy 48",
-      "aliases": [
-        "Коридор бессмертия"
-      ],
-      "genres": [
-        "Драма",
-        "Военный"
-      ],
-      "imdbRating": "5.6",
-      "runtime": "140 мин",
-      "card": "cards/0388de3c28633bae74cc3a5f9344c5080d57a90335c937948428118d628a5de7.json",
-      "sha256": "0388de3c28633bae74cc3a5f9344c5080d57a90335c937948428118d628a5de7",
       "localized": true,
       "provider": "github"
     },
@@ -2025,125 +1209,6 @@
       "provider": "github"
     },
     {
-      "id": "tt37849978",
-      "ids": [
-        "tt37849978"
-      ],
-      "imdbId": "tt37849978",
-      "name": "Дополнительное время",
-      "type": "movie",
-      "year": "2026",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/343ef2cb9c3cdd637c0603dc30d74863358fecbb3b9a00a30b6e961c66d22c23.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e4451eb5125e8610bf9d26b180b6d8fa2ee2c19d5fc3111f80fc0f89963528df.jpg",
-      "description": "Сводные братья Женька и Тёма недолюбливают друг друга, несмотря на игру в одной хоккейной команде и жизнь под одной крышей. Профессор Максим Муромцев, он же отец Тёмы, работает над машиной времени. Оказавшись в его лаборатории, ребята случайно переносятся в 1999 год, где встречают 12-летнего Вади…",
-      "originalName": "Extra Time",
-      "aliases": [
-        "Дополнительное время"
-      ],
-      "genres": [
-        "Семейный",
-        "Приключения"
-      ],
-      "imdbRating": "4.5",
-      "runtime": "92 мин",
-      "card": "cards/b2060170651eddb869c6216dc03057c45bba3a87262a95cf7167898eaae9c5bc.json",
-      "sha256": "b2060170651eddb869c6216dc03057c45bba3a87262a95cf7167898eaae9c5bc",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt14129116",
-      "ids": [
-        "tt14129116"
-      ],
-      "imdbId": "tt14129116",
-      "name": "Последнее убийство мистера Рипли",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4410046f6940ecb1cf1a3fdebcb21077069b3e2546ff739b5a1ad38503add208.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/43e096bca7cfe7b6deb2ae4936ed55365e78db8ee1b1907b650da9c9dcb782fc.jpg",
-      "description": "фильм Антона Корбейна (2026)",
-      "originalName": "A Talent for Murder",
-      "aliases": [
-        "Последнее убийство мистера Рипли",
-        "A Talent for Murder",
-        "Талант к убийству",
-        "Switzerland"
-      ],
-      "genres": [
-        "Биография",
-        "Криминал",
-        "Драма"
-      ],
-      "imdbRating": "",
-      "runtime": "106 мин",
-      "card": "cards/d3ec3a094d2302ffbf98eefb973376924ebf832ba6aed24b15190234e8874bf8.json",
-      "sha256": "d3ec3a094d2302ffbf98eefb973376924ebf832ba6aed24b15190234e8874bf8",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt35856037",
-      "ids": [
-        "tt35856037"
-      ],
-      "imdbId": "tt35856037",
-      "name": "Твоя мать, твоя мать, твоя мать",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fc5686fb641387d8276dcf8083afabf015c13fa0c02576b5c33f9c6afd1040ab.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8c2f922aaf4803d6ada6e1b4fc6ee822e46f9c3dd67deea4eec4cbb8612a8e62.jpg",
-      "description": "После смерти жены Латиф, наёмный убийца-мусульманин, остаётся с тремя детьми: дочерью-подростком, десятилетним сыном и дочерью-младенцем, которая отказывается переходить на детские смеси. Пока мужчина по всему городу ищет грудное молоко, от его постоянного заказчика Майка поступает новое задание…",
-      "originalName": "Your Mother Your Mother Your Mother",
-      "aliases": [
-        "Твоя мать, твоя мать, твоя мать",
-        "Your Mother Your Mother Your Mother"
-      ],
-      "genres": [
-        "Боевик",
-        "Криминал",
-        "Драма"
-      ],
-      "imdbRating": "",
-      "runtime": "112 мин",
-      "card": "cards/07c9a81646f3b6c2e184101c56e77834a894b5bdc5dfea3a450c6019c3e26065.json",
-      "sha256": "07c9a81646f3b6c2e184101c56e77834a894b5bdc5dfea3a450c6019c3e26065",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt15547806",
-      "ids": [
-        "tt15547806"
-      ],
-      "imdbId": "tt15547806",
-      "name": "Финник",
-      "type": "movie",
-      "year": "2022",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/65f0e441989528b052477ef5b757d276e11c8a07953ae60b5035fcaf41518ca0.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ba760c8fd7e89c4df97e1ac6d147834d9754fde26bf58cc7434ab0bfc0fe6993.jpg",
-      "description": "Мало кто знает, но в каждом доме живет… свой домовой! Это забавное мохнатое существо тайно обитает в мире людей и хранит домашний очаг. Домовой Финник — добрый, озорной, но немного вредный. Он любит подшутить над жильцами своего дома, поэтому ни одна семья не задерживается в его владениях надолго…",
-      "originalName": "Finnick",
-      "aliases": [
-        "Финник"
-      ],
-      "genres": [
-        "Мультфильм",
-        "Приключения",
-        "Комедия"
-      ],
-      "imdbRating": "5.8",
-      "runtime": "85 мин",
-      "card": "cards/83dcbb2f52b18b79a6184b8bd2607e4400dd5b100f5faff1418d24e9a0919f38.json",
-      "sha256": "83dcbb2f52b18b79a6184b8bd2607e4400dd5b100f5faff1418d24e9a0919f38",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt0110719",
       "ids": [
         "tt0110719"
@@ -2169,92 +1234,6 @@
       "runtime": "112 мин",
       "card": "cards/462eab52a04957c8c8c97765be0b07ed5ee6c3686ccc090081718fa236762f03.json",
       "sha256": "462eab52a04957c8c8c97765be0b07ed5ee6c3686ccc090081718fa236762f03",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt2522082",
-      "ids": [
-        "tt2522082"
-      ],
-      "imdbId": "tt2522082",
-      "name": "В ожидании моря",
-      "type": "movie",
-      "year": "2012",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/132dc3e651b28aaa9f7c748d3fb54bc98cee32546ed2c18bc305b119edc79fb3.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/5cce866a75590d7bbafa8d2c671ac0d4f230099e30e158318ec72430a8ee4060.jpg",
-      "description": "Фильм об ушедшем море, о рыбаках, которые остались без воды. Марат, капитан рыболовецкого судна, попадает в тюрьму на десять лет. А когда он возвращается домой - аула уже нет, нет и моря, только голая степь.",
-      "originalName": "Waiting for the Sea",
-      "aliases": [
-        "В ожидании моря"
-      ],
-      "genres": [
-        "Драма",
-        "Фэнтези"
-      ],
-      "imdbRating": "6.4",
-      "runtime": "109 мин",
-      "card": "cards/74d9619dc20074b88ccd7ec94c5d71b4d57ed01205d73e927857e360dc66f2ee.json",
-      "sha256": "74d9619dc20074b88ccd7ec94c5d71b4d57ed01205d73e927857e360dc66f2ee",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt1569364",
-      "ids": [
-        "tt1569364"
-      ],
-      "imdbId": "tt1569364",
-      "name": "Чёрная Молния",
-      "type": "movie",
-      "year": "2009",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ea28e4cbce1c2c95cbb60310cd09ca752e0ae40cbc560ba8cdfe9c965a79c30c.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6ba3bd54ddd0e4192b257e14abcfc5d51d1ebc75cfae6dca50276349a74d2400.jpg",
-      "description": "Двадцатилетний Дима Майков получает в подарок от отца старенький автомобиль ГАЗ-21 «Волга» и внезапно обнаруживает, что его машина летает, как настоящий истребитель. Дима  активно включается в бизнес по доставке цветов, проносясь над столичными пробками и наслаждаясь полётами, пока однажды беда н…",
-      "originalName": "Black Lightning",
-      "aliases": [
-        "Чёрная Молния"
-      ],
-      "genres": [
-        "Боевик",
-        "Фантастика",
-        "Триллер"
-      ],
-      "imdbRating": "5.7",
-      "runtime": "102 мин",
-      "card": "cards/20d7e17eafa2d996ada6fa4c09ee8b6eb90e3b19830b4727301d7e3febb8998d.json",
-      "sha256": "20d7e17eafa2d996ada6fa4c09ee8b6eb90e3b19830b4727301d7e3febb8998d",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt6218010",
-      "ids": [
-        "tt6218010"
-      ],
-      "imdbId": "tt6218010",
-      "name": "Тайна печати дракона",
-      "type": "movie",
-      "year": "2019",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/39fe28eee72612178877af837120d1b17e27a5e68390a29c9d7502fe1926ebfb.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1599e1e85c65a127db678b9ea167a1e3c74cd7084b727dcc31287efcbc4f59ff.jpg",
-      "description": "Английский путешественник Джонатан Грин получает от Петра I заказ на изготовление карт Дальнего Востока России. Ему вновь предстоит долгий путь, полный невероятных приключений, который приведет его в Китай. Картограф столкнется с массой головокружительных открытий, неожиданных встреч с диковинным…",
-      "originalName": "Iron Mask",
-      "aliases": [
-        "Тайна печати дракона"
-      ],
-      "genres": [
-        "Боевик",
-        "Приключения",
-        "Фэнтези"
-      ],
-      "imdbRating": "4.8",
-      "runtime": "121 мин",
-      "card": "cards/6cfea5052dfea9715a90bd4158af9aadd2b3a0ad53dbe64f6fd2ef317026fd1b.json",
-      "sha256": "6cfea5052dfea9715a90bd4158af9aadd2b3a0ad53dbe64f6fd2ef317026fd1b",
       "localized": true,
       "provider": "github"
     },
@@ -2316,34 +1295,6 @@
       "runtime": "180 мин",
       "card": "cards/c338217aa8418aa51c10a156f4e920d5c2f2cff6df80859205d6139f1bf532a9.json",
       "sha256": "c338217aa8418aa51c10a156f4e920d5c2f2cff6df80859205d6139f1bf532a9",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt11390180",
-      "ids": [
-        "tt11390180"
-      ],
-      "imdbId": "tt11390180",
-      "name": "Конёк-Горбунок",
-      "type": "movie",
-      "year": "2021",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a99b2cba7bcf2577fae55674897fc8c8a04e8c4c10e30a20f9c4a165d8ea29b0.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/def737705a3db1d91764a8408645aadb232ccf4ff60bf21d8194625d7226df60.jpg",
-      "description": "Иван — не царевич, не богатырь, не красавец, а старшие братья и вовсе его дураком считают. Но всё меняется, когда у Ивана появляется друг и верный помощник — Конёк-Горбунок. Пусть он ростом невелик, зато умный и смелый. С таким другом никакой враг не страшен. Ну, почти никакой. С таким помощником…",
-      "originalName": "Upon the Magic Roads",
-      "aliases": [
-        "Конёк-Горбунок"
-      ],
-      "genres": [
-        "Приключения",
-        "Фэнтези"
-      ],
-      "imdbRating": "5.7",
-      "runtime": "100 мин",
-      "card": "cards/82007dfcf6f4f6b422043b4343c1cfaa14aff10a8942e1e8e1d20f53af9379c7.json",
-      "sha256": "82007dfcf6f4f6b422043b4343c1cfaa14aff10a8942e1e8e1d20f53af9379c7",
       "localized": true,
       "provider": "github"
     },
@@ -2519,34 +1470,6 @@
       "runtime": "33 мин",
       "card": "cards/226f4a22b596aa3cb18386e8b09619b2a4dd02f434b42213d0dbe504d5cf6628.json",
       "sha256": "226f4a22b596aa3cb18386e8b09619b2a4dd02f434b42213d0dbe504d5cf6628",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt36586020",
-      "ids": [
-        "tt36586020"
-      ],
-      "imdbId": "tt36586020",
-      "name": "Чужая мама",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/70f09746e17d8a81b824286ca2adfb8beaec5a38ecfbf2c12718c3d29129cfd4.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e8c8fa76d0a24c373f31f65488480c859444f9defb84e2a664b9de0309b2d780.jpg",
-      "description": "8-летняя Бела замечает проблемы в отношениях между её родителями. Ей начинает являться странная сущность, которая на первый взгляд выглядит как мать девочки и пытается добиться любви и доверия. Чужая мама просит Белу впустить себя в её сердце, но с каждым отказом поведение существа становится всё…",
-      "originalName": "Other Mommy",
-      "aliases": [
-        "Чужая мама",
-        "Other Mommy"
-      ],
-      "genres": [
-        "Ужасы"
-      ],
-      "imdbRating": "",
-      "runtime": "93 мин",
-      "card": "cards/f8a4d692d106143af2b2b1c60d0f2fbf657d601ab9472f6b76019916d154bde5.json",
-      "sha256": "f8a4d692d106143af2b2b1c60d0f2fbf657d601ab9472f6b76019916d154bde5",
       "localized": true,
       "provider": "github"
     },
@@ -2844,65 +1767,6 @@
       "provider": "github"
     },
     {
-      "id": "tt33714084",
-      "ids": [
-        "tt33714084"
-      ],
-      "imdbId": "tt33714084",
-      "name": "Напоминание о нём",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8ec6a256d23977d202a2bb27e78646a93fbcb9af3a267b34007a283184911958.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fc2a0ad40b4f6247005f33dc5abf09c84bca2af2b4e3038d3eed42809ff1ae7a.jpg",
-      "description": "Кенна Роуэн после семи лет заключения возвращается в родной город, чтобы наладить отношения со своей дочерью Диэм. Однако близкие препятствуют ей в этом.",
-      "originalName": "Reminders of Him",
-      "aliases": [
-        "Напоминание о нём",
-        "Reminders of Him"
-      ],
-      "genres": [
-        "Драма",
-        "Мелодрама"
-      ],
-      "imdbRating": "6.3",
-      "runtime": "114 мин",
-      "card": "cards/504e1207bf2b84c0b94e86e9220e8a62b1950af217a72f70d89bf263542074f6.json",
-      "sha256": "504e1207bf2b84c0b94e86e9220e8a62b1950af217a72f70d89bf263542074f6",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt12747748",
-      "ids": [
-        "tt12747748"
-      ],
-      "imdbId": "tt12747748",
-      "name": "Оставь мир позади",
-      "type": "movie",
-      "year": "2023",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9c4f20b8bc76d0cf46ae4e7f1c17a3bd810d68a0a29b21b6fc63417a5993d300.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/36ebb87509cbd9ad7a0fd182aa4580e405fce82f6ee93f14431b8bc107de0ee8.jpg",
-      "description": "Семья из четырёх человек снимает на выходные шикарный дом с бассейном на побережье недалеко от Нью-Йорка. Расслабленный отдых омрачают некоторые странности: прямо в пляж врезается здоровенный танкер, отключается мобильная связь и интернет, не работает телевидение, а посреди ночи на пороге появляе…",
-      "originalName": "Leave the World Behind",
-      "aliases": [
-        "Оставь мир позади",
-        "Leave the World Behind"
-      ],
-      "genres": [
-        "Драма",
-        "Детектив",
-        "Триллер"
-      ],
-      "imdbRating": "6.4",
-      "runtime": "140 мин",
-      "card": "cards/95ffde994c309505a07dcce61971e1bb96f33bff79825c0b0453df2169970403.json",
-      "sha256": "95ffde994c309505a07dcce61971e1bb96f33bff79825c0b0453df2169970403",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt17543592",
       "ids": [
         "tt17543592"
@@ -3137,36 +2001,6 @@
       "runtime": "107 мин",
       "card": "cards/12e6022ed0c4c1ffc909724381ca153b3727d404ab6009922bf0e3b68502c10d.json",
       "sha256": "12e6022ed0c4c1ffc909724381ca153b3727d404ab6009922bf0e3b68502c10d",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt15314262",
-      "ids": [
-        "tt15314262"
-      ],
-      "imdbId": "tt15314262",
-      "name": "Пчеловод",
-      "type": "movie",
-      "year": "2024",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/51c67cc3499759cb180b35bace022ef39af0d8a57d8ae62ee5e1ac15b2c1924d.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/72a5dd89f2d3581398c5f5339640e83a1ef78e6ecae8efecdba885bf7a96976c.jpg",
-      "description": "Адам Клэй живет в тихом пригороде, занимается разведением пчёл и не распространяется о своей прошлой жизни. Он дружит с пожилой соседкой миссис Паркер, у которой арендует сарай. Однажды миссис Паркер становится жертвой кибермошенников, которые похищают деньги со всех её счетов. Не в силах вынести…",
-      "originalName": "The Beekeeper",
-      "aliases": [
-        "Пчеловод",
-        "The Beekeeper"
-      ],
-      "genres": [
-        "Боевик",
-        "Криминал",
-        "Триллер"
-      ],
-      "imdbRating": "6.3",
-      "runtime": "106 мин",
-      "card": "cards/74050c74d4ebf83352c9d092ed2276d63e99fceca5d0c5b31d48e33b82487b04.json",
-      "sha256": "74050c74d4ebf83352c9d092ed2276d63e99fceca5d0c5b31d48e33b82487b04",
       "localized": true,
       "provider": "github"
     },
@@ -3655,36 +2489,6 @@
       "provider": "github"
     },
     {
-      "id": "tt35538033",
-      "ids": [
-        "tt35538033"
-      ],
-      "imdbId": "tt35538033",
-      "name": "Обитель зла",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/94ee05081474a3e3db8496684693a7155ee7bcc26cb5aea3b1683b4c07ce2505.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0aabcb051c8e6d90de1781a9c57267384f940502cbe1a60a14a6b8fa706c30a9.jpg",
-      "description": "Медицинский курьер закончил смену и уже собирался домой к своей девушке, как вдруг подворачивается ещё один срочный заказ с двойной оплатой. Он везёт посылку в соседний Раккун-Сити и на лесной заснеженной дороге сбивает внезапно выскочившую под колёса женщину. Так начинается самая жуткая ночь в ж…",
-      "originalName": "Resident Evil",
-      "aliases": [
-        "Обитель зла",
-        "Resident Evil"
-      ],
-      "genres": [
-        "Боевик",
-        "Ужасы",
-        "Фантастика"
-      ],
-      "imdbRating": "",
-      "runtime": "94 мин",
-      "card": "cards/02c82fe0e89ddc6163633ddaf5099002a14119dc50e4654985281ae22cb7e779.json",
-      "sha256": "02c82fe0e89ddc6163633ddaf5099002a14119dc50e4654985281ae22cb7e779",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt0077651",
       "ids": [
         "tt0077651"
@@ -3740,36 +2544,6 @@
       "runtime": "52 мин",
       "card": "cards/64a5bda5bd8062ac6a199ad962f4cc8c410b7ee834bf1bcdd5c4230ea422e300.json",
       "sha256": "64a5bda5bd8062ac6a199ad962f4cc8c410b7ee834bf1bcdd5c4230ea422e300",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt32261958",
-      "ids": [
-        "tt32261958"
-      ],
-      "imdbId": "tt32261958",
-      "name": "Тайный дневник Верити",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/524548ef93c502945e2da4f017f46b8d90db3d82aa5f93923f5c03640ba4a89a.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f704c8bbf7e95f3d97c4bc178ea4e135bddaff0a88f4aae5daff4f67a75b48c5.jpg",
-      "description": "Нуждающаяся в работе писательница Лоуэн Эшли получает предложение от Джереми Кроуфорда — ей нужно дописать романы его жены. Жена Джереми — автор популярной серии романов Верити Кроуфорд, и из-за загадочного несчастного случая она не может закончить произведения. Работа принимает неожиданный оборо…",
-      "originalName": "Verity",
-      "aliases": [
-        "Тайный дневник Верити",
-        "Verity"
-      ],
-      "genres": [
-        "Криминал",
-        "Драма",
-        "Детектив"
-      ],
-      "imdbRating": "",
-      "runtime": "117 мин",
-      "card": "cards/671c408e9adf80100a8ef8e865ffee0881197e4aff63e34c51b023878f7eb28c.json",
-      "sha256": "671c408e9adf80100a8ef8e865ffee0881197e4aff63e34c51b023878f7eb28c",
       "localized": true,
       "provider": "github"
     },
@@ -3920,36 +2694,6 @@
       "runtime": "97 мин",
       "card": "cards/a7c208adc1360400ef49e2f814008d2b4ea2092d091d479234f526147a202a6a.json",
       "sha256": "a7c208adc1360400ef49e2f814008d2b4ea2092d091d479234f526147a202a6a",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt32273171",
-      "ids": [
-        "tt32273171"
-      ],
-      "imdbId": "tt32273171",
-      "name": "Смерть Робин Гуда",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/34bd648db9ee6219a28162be1b32bb607fdece7f170520a8467d170e37c79b4c.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/113f8c3c34b8b4659b8d9664cb5c6831cb399b7b9c378a94da4c7ad0635deac6.jpg",
-      "description": "1247 год. Постаревший преступник и убийца Робин Гуд живёт отшельником, не имея своего дома, и на него охотятся родственники убитых им людей. Однажды, пытаясь помочь старому другу Маленькому Джону, а ныне Эдварду, одолеть очередных врагов из прошлого и спасти семью, Робин получает серьёзное ранени…",
-      "originalName": "The Death of Robin Hood",
-      "aliases": [
-        "Смерть Робин Гуда",
-        "The Death of Robin Hood"
-      ],
-      "genres": [
-        "Боевик",
-        "Приключения",
-        "Драма"
-      ],
-      "imdbRating": "6.0",
-      "runtime": "123 мин",
-      "card": "cards/93e152e7a0d5ce4ece84154eba87b62be272e79ed23601a78b959aac91e9d7a3.json",
-      "sha256": "93e152e7a0d5ce4ece84154eba87b62be272e79ed23601a78b959aac91e9d7a3",
       "localized": true,
       "provider": "github"
     },
@@ -4258,36 +3002,6 @@
       "provider": "github"
     },
     {
-      "id": "tt23736870",
-      "ids": [
-        "tt23736870"
-      ],
-      "imdbId": "tt23736870",
-      "name": "Пальма 2",
-      "type": "movie",
-      "year": "2025",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f7445a31b657a29dcc496eaaca0d25d6e8d76db84674b13b78e666e36961e02c.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e7e1e46e8421bd1eed4e208ddfa924a96db83d96925392a403be9051022e958e.jpg",
-      "description": "предстоящий фильм Александра Домогарова-младшего",
-      "originalName": "A Dog Named Palma 2",
-      "aliases": [
-        "Пальма 2",
-        "A Dog Named Palma 2",
-        "Palma 2"
-      ],
-      "genres": [
-        "Драма",
-        "Семейный"
-      ],
-      "imdbRating": "6.0",
-      "runtime": "127 мин",
-      "card": "cards/d88b83a01eda0357b8a06de72ee849842ac3be045de0bc765274d1c0b7fe32c1.json",
-      "sha256": "d88b83a01eda0357b8a06de72ee849842ac3be045de0bc765274d1c0b7fe32c1",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt6262770",
       "ids": [
         "tt6262770"
@@ -4314,33 +3028,6 @@
       "runtime": "126 мин",
       "card": "cards/c836116ef335ba674f7b45cd63bdf93d68f96797a66b2eab815c4d296fed67a4.json",
       "sha256": "c836116ef335ba674f7b45cd63bdf93d68f96797a66b2eab815c4d296fed67a4",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt22444780",
-      "ids": [
-        "tt22444780"
-      ],
-      "imdbId": "tt22444780",
-      "name": "Эскортница",
-      "type": "movie",
-      "year": "2023",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/32bf8a2f0b9b55978217eb3cb4724c0a5dac23efd7c41dcd63ca9add63c6523f.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/824546dff007b90bbabdd80ec67afafeef25677f4e5658675268062cfbc5e989.jpg",
-      "description": "Кристина — организатор выставок современного искусства, на деле же она организует развлечения для богатых клиентов в самых экзотических местах. На нее работают десятки элитных девушек со всего мира. Когда-то в прошлом Кристина тоже работала хостес на подобных вечеринках, но, будучи очень амбициоз…",
-      "originalName": "Escort Girl",
-      "aliases": [
-        "Эскортница"
-      ],
-      "genres": [
-        "Мелодрама"
-      ],
-      "imdbRating": "3.7",
-      "runtime": "90 мин",
-      "card": "cards/c5d28abf39394e4a6dc3699f8166907f8f6aa81f7ccec678bed5b0aa2831cf0f.json",
-      "sha256": "c5d28abf39394e4a6dc3699f8166907f8f6aa81f7ccec678bed5b0aa2831cf0f",
       "localized": true,
       "provider": "github"
     },
@@ -4429,36 +3116,6 @@
       "runtime": "98 мин",
       "card": "cards/57b6e0b35ece2d51d5dcdbb4f8246a507bffa6edf3de80d3c662ef3ce29b561a.json",
       "sha256": "57b6e0b35ece2d51d5dcdbb4f8246a507bffa6edf3de80d3c662ef3ce29b561a",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt29261344",
-      "ids": [
-        "tt29261344"
-      ],
-      "imdbId": "tt29261344",
-      "name": "Красный шелк",
-      "type": "movie",
-      "year": "2025",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4f39692e02ae956b9cf81c9a75923abd654ee5ae6cde638b3bc97906bd2e59a2.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1e5b39653ba2c57e719b51add43cb6825a3bde1c252bb127ec3440a41af0fac9.jpg",
-      "description": "1927 год. Транссибирский экспресс. Через всю Россию перевозят секретные документы, которые определят будущее СССР и Китая. Под видом обычных пассажиров скрываются иностранные разведчики и настоящие головорезы, готовые на всё ради документов. Молодому красноармейцу и бывшему царскому агенту приход…",
-      "originalName": "Red Silk",
-      "aliases": [
-        "Красный шелк"
-      ],
-      "genres": [
-        "Боевик",
-        "Приключения",
-        "Детектив",
-        "Военный"
-      ],
-      "imdbRating": "6.0",
-      "runtime": "145 мин",
-      "card": "cards/7aa86591e408ebb21586cb609011307687026a8d88c02b15a9b8ae1876946c10.json",
-      "sha256": "7aa86591e408ebb21586cb609011307687026a8d88c02b15a9b8ae1876946c10",
       "localized": true,
       "provider": "github"
     },
@@ -4680,36 +3337,6 @@
       "provider": "github"
     },
     {
-      "id": "tt36983905",
-      "ids": [
-        "tt36983905"
-      ],
-      "imdbId": "tt36983905",
-      "name": "Восставший",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/dce76523f264e0069cd3cc332c492c28213904df7723e109232aafc640b2a7dd.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0964cb2d0da7214ccae820926ce5e271b29372b0a2d0eecd3efc81db8da90385.jpg",
-      "description": "1381 год, Англия охвачена беспорядками. Во главе восставших оказывается обычный крестьянин Уот Тайлер, чья семья погибла во время эпидемии чумы. Он никогда не мечтал стать лидером, но именно ему предстоит изменить ход истории.",
-      "originalName": "The Uprising",
-      "aliases": [
-        "Восставший",
-        "The Uprising"
-      ],
-      "genres": [
-        "Боевик",
-        "Драма",
-        "История"
-      ],
-      "imdbRating": "",
-      "runtime": "128 мин",
-      "card": "cards/7f32346d003609ae39ed055a050e6db8f3c5ae01e64eccd3b59878e2a8358316.json",
-      "sha256": "7f32346d003609ae39ed055a050e6db8f3c5ae01e64eccd3b59878e2a8358316",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt0238883",
       "ids": [
         "tt0238883"
@@ -4735,35 +3362,6 @@
       "runtime": "122 мин",
       "card": "cards/6b273eb52c6ffb9d3573abbd1f030336baa532f4645937f58ed9570bf5425250.json",
       "sha256": "6b273eb52c6ffb9d3573abbd1f030336baa532f4645937f58ed9570bf5425250",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt22526100",
-      "ids": [
-        "tt22526100"
-      ],
-      "imdbId": "tt22526100",
-      "name": "Гипотеза любви",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fdc48276b8503ce21514857d5aaf5de719e111a6500be0e10fd244ec7c0b0011.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/afe032dd03acaec986e408131559be4ba1d6b7a1fa6f72944eb2466316ef0f55.jpg",
-      "description": "фильм Клэр Скэнлон (2026)",
-      "originalName": "The Love Hypothesis",
-      "aliases": [
-        "Гипотеза любви",
-        "The Love Hypothesis"
-      ],
-      "genres": [
-        "Комедия",
-        "Мелодрама"
-      ],
-      "imdbRating": "",
-      "runtime": "112 мин",
-      "card": "cards/14a70dce0012b2f3fce06236171fd576978c7a6efc80b1d0456e161765372f77.json",
-      "sha256": "14a70dce0012b2f3fce06236171fd576978c7a6efc80b1d0456e161765372f77",
       "localized": true,
       "provider": "github"
     },
@@ -4915,36 +3513,6 @@
       "provider": "github"
     },
     {
-      "id": "tt31192372",
-      "ids": [
-        "tt31192372"
-      ],
-      "imdbId": "tt31192372",
-      "name": "Вышка 2",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8004488728a767049b7d79ea843c63f39b2d53166486b3dc0e40636d0a7b210d.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2e0d0aa6ae91d938caf5bd2a4f4d138b51ffc3f663d5cb62cb105215e3cb4a4c.jpg",
-      "description": "После трагической гибели на вышке B67 видео Шайло разлетелись по сети, а сама она стала легендой среди экстремалов. Однако ее сестра Джакс так и не смогла смириться с утратой. Она находит список самых экстремальных мест на планете, которые Шайло мечтала покорить, и решает пройти его до конца. Сле…",
-      "originalName": "Fall 2: Deadpoint",
-      "aliases": [
-        "Вышка 2",
-        "Fall 2: Deadpoint"
-      ],
-      "genres": [
-        "Приключения",
-        "Драма",
-        "Триллер"
-      ],
-      "imdbRating": "5.7",
-      "runtime": "98 мин",
-      "card": "cards/aa305c754a0036686b6936213af7792d21778441feabe481e27d38fb62adf3cc.json",
-      "sha256": "aa305c754a0036686b6936213af7792d21778441feabe481e27d38fb62adf3cc",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt13210838",
       "ids": [
         "tt13210838"
@@ -5034,35 +3602,6 @@
       "provider": "github"
     },
     {
-      "id": "tt1366687",
-      "ids": [
-        "tt1366687"
-      ],
-      "imdbId": "tt1366687",
-      "name": "Любовь в большом городе",
-      "type": "movie",
-      "year": "2009",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a837c0c764f11f9bb0310afccce939aa3e688b0668cd7e2d79d2807d6a02d2a1.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a837c0c764f11f9bb0310afccce939aa3e688b0668cd7e2d79d2807d6a02d2a1.jpg",
-      "description": "Действие фильма происходит в одном из самых романтичных мегаполисов мира – Нью-Йорке. Три друга Артем, Игорь и Оле, настоящий «русский» финн, в народе «Сауна» работают на чужбине, а в свободное от работы время  отрываются, «как взрослые»: ходят в сауну, в стриптиз-бары, крутят короткие и ни к чем…",
-      "originalName": "No Love in the City",
-      "aliases": [
-        "Любовь в большом городе"
-      ],
-      "genres": [
-        "Комедия",
-        "Фэнтези",
-        "Мелодрама"
-      ],
-      "imdbRating": "5.8",
-      "runtime": "88 мин",
-      "card": "cards/17d319dfdbf7eeb65db8f17d82a7df7ea4debe7aac1c7cca4b1e11531ad75702.json",
-      "sha256": "17d319dfdbf7eeb65db8f17d82a7df7ea4debe7aac1c7cca4b1e11531ad75702",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt6966692",
       "ids": [
         "tt6966692"
@@ -5089,35 +3628,6 @@
       "runtime": "130 мин",
       "card": "cards/02b99679fac04228fa68c73ed7f6fb522e438dd5255285d3d1c8ce8c666a3ec2.json",
       "sha256": "02b99679fac04228fa68c73ed7f6fb522e438dd5255285d3d1c8ce8c666a3ec2",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt37601032",
-      "ids": [
-        "tt37601032"
-      ],
-      "imdbId": "tt37601032",
-      "name": "Последний богатырь. Колобок",
-      "type": "movie",
-      "year": "2026",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e5825e8863dd17adda005141eb8b9f861172bf7b5a48af0c58397827fdcfbfb2.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/99e7c64d950868a6bafbce7174480ccbb2af8226aac25203bedce5b96052406c.jpg",
-      "description": "История Колобка: с какой коварной целью его испекли, как ему удалось сбежать, как он скитался и попал в банду разбойников, а потом поневоле стал напарником неудачливого пекаря Тихона и необычной девушки Лады.",
-      "originalName": "The Last Warrior: Kolobok",
-      "aliases": [
-        "Последний богатырь. Колобок"
-      ],
-      "genres": [
-        "Комедия",
-        "Приключения",
-        "Семейный"
-      ],
-      "imdbRating": "1.7",
-      "runtime": "109 мин",
-      "card": "cards/9007644b97fc17484bdb6f4c163b18bbc2515ef70283428c23aea9dba47e0b18.json",
-      "sha256": "9007644b97fc17484bdb6f4c163b18bbc2515ef70283428c23aea9dba47e0b18",
       "localized": true,
       "provider": "github"
     },
@@ -5422,35 +3932,6 @@
       "provider": "github"
     },
     {
-      "id": "tt1966566",
-      "ids": [
-        "tt1966566"
-      ],
-      "imdbId": "tt1966566",
-      "name": "Сталинград",
-      "type": "movie",
-      "year": "2013",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/79d0ec1c54286bbc2dbc7b7902b049f1576f0551d1cdec985d5cdf7e96bb9e65.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e53ea7d9e1278675f4b21da619363fd06f9db2fa5979b9383dcb955601c8665b.jpg",
-      "description": "1942-й год. Сталинград. Советские войска планируют контрнаступление на немецкие части, занявшие правый берег Волги. Наступление сорвано. Лишь разведчикам под командованием капитана Громова удается перебраться на другой берег и закрепиться в одном из домов. Им дан приказ удержать его любой ценой.…",
-      "originalName": "Stalingrad",
-      "aliases": [
-        "Сталинград"
-      ],
-      "genres": [
-        "Боевик",
-        "Драма",
-        "Военный"
-      ],
-      "imdbRating": "5.7",
-      "runtime": "131 мин",
-      "card": "cards/9b0af2d67f2d09ab1cd55002e552072903b2ac9dd31ef9ba2c3c08cffca90fb2.json",
-      "sha256": "9b0af2d67f2d09ab1cd55002e552072903b2ac9dd31ef9ba2c3c08cffca90fb2",
-      "localized": true,
-      "provider": "github"
-    },
-    {
       "id": "tt11540908",
       "ids": [
         "tt11540908"
@@ -5476,65 +3957,6 @@
       "runtime": "52 мин",
       "card": "cards/aad81d83b5bc3d910b1279c0d94ab8a486879637059d3e9e7bd59e0f2043b87e.json",
       "sha256": "aad81d83b5bc3d910b1279c0d94ab8a486879637059d3e9e7bd59e0f2043b87e",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt12057168",
-      "ids": [
-        "tt12057168"
-      ],
-      "imdbId": "tt12057168",
-      "name": "Приворот. Черное венчание",
-      "type": "movie",
-      "year": "2021",
-      "origin": "ru",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/091b3095df69b43b1740f8ac8dc1f38aee607b43aea904985f107a5851f16c4e.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/93d773985eb0c67f2e62117d833b682961602617182f2842213d5919f60aca88.jpg",
-      "description": "Женю бросает мужчина, которого она любит больше жизни. Не в силах смириться девушка решается на отчаянный шаг: цыганка рассказывает ей, как провести ритуал черного венчания и сделать приворот на любовь. И Кирилл возвращается! Им еще никогда не было так хорошо вместе, влюбленные не могут оторватьс…",
-      "originalName": "Dark Spell",
-      "aliases": [
-        "Приворот. Черное венчание"
-      ],
-      "genres": [
-        "Драма",
-        "Фэнтези",
-        "Ужасы"
-      ],
-      "imdbRating": "4.7",
-      "runtime": "93 мин",
-      "card": "cards/0b9223c7c703273bcd7d52b854fd1fa06d2a2f3935881cbd369217843809b831.json",
-      "sha256": "0b9223c7c703273bcd7d52b854fd1fa06d2a2f3935881cbd369217843809b831",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt6933238",
-      "ids": [
-        "tt6933238"
-      ],
-      "imdbId": "tt6933238",
-      "name": "Унабомбер",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/5613dc39be59abb8365d031fb256076e7f03e86098f3ca9af775661d17312cc0.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a735c0fc63f22cd443da6e70c10bfcb0bf35c607ed514244782542a194d025dd.jpg",
-      "description": "1995 год. ФБР больше 15 лет тщетно пытается поймать террориста по прозвищу Унабомбер, который рассылает по почте взрывные устройства, из-за чего погибли 3 человека и десятки получили ранения. Агент Джоэнн Миллер пытается найти зацепки и вычислить преступника, исследуя опубликованный в прессе мани…",
-      "originalName": "Unabomber",
-      "aliases": [
-        "Унабомбер",
-        "Unabomber"
-      ],
-      "genres": [
-        "Биография",
-        "Криминал",
-        "Драма"
-      ],
-      "imdbRating": "6.2",
-      "runtime": "101 мин",
-      "card": "cards/8cae23725fef62b2158cadd7d81672eb41db606d5eaf2475cc9fda0726fd894a.json",
-      "sha256": "8cae23725fef62b2158cadd7d81672eb41db606d5eaf2475cc9fda0726fd894a",
       "localized": true,
       "provider": "github"
     },
@@ -5565,36 +3987,6 @@
       "runtime": "41 мин",
       "card": "cards/15b152f0f3c884e477d3a668d61324bb541cfab271d2276de3d409184a870313.json",
       "sha256": "15b152f0f3c884e477d3a668d61324bb541cfab271d2276de3d409184a870313",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt15047880",
-      "ids": [
-        "tt15047880"
-      ],
-      "imdbId": "tt15047880",
-      "name": "День разоблачения",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4ca922e06e9bb51cbb0ebf1a4112a37bc6200359e00677ad295a080cc97f9a6b.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/5d234190136d3263b5f8b372df0efa1e575257f9c5d6ad8b25629a7aae727d6a.jpg",
-      "description": "Бывший сотрудник секретной правительственной организации Дэниэл Келлнер вместе со своей девушкой бежит от бывших работодателей. Он украл некие секретные материалы и считает, что их содержимое должно быть обнародовано. Тем временем Маргарет Фэйрчайлд, обычная ведущая прогноза погоды на канзасском…",
-      "originalName": "Disclosure Day",
-      "aliases": [
-        "День разоблачения",
-        "Disclosure Day"
-      ],
-      "genres": [
-        "Боевик",
-        "Детектив",
-        "Фантастика"
-      ],
-      "imdbRating": "6.4",
-      "runtime": "146 мин",
-      "card": "cards/4ee53346c93d287f5aceb95dc458ad8464b74896afef59416fe2b1af2fb38070.json",
-      "sha256": "4ee53346c93d287f5aceb95dc458ad8464b74896afef59416fe2b1af2fb38070",
       "localized": true,
       "provider": "github"
     },
