@@ -1,0 +1,58 @@
+{
+  "id": "tt1502417",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt1502417/img",
+  "background": "https://images.metahub.space/background/medium/tt1502417/img",
+  "genres": [
+    "Боевик",
+    "Криминал",
+    "Триллер"
+  ],
+  "runtime": "88 мин",
+  "imdbRating": "4.2",
+  "releaseInfo": "2013",
+  "trailers": [
+    {
+      "source": "iSUIyWutSc4",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Белый лебедь",
+  "description": "фильм России и США 2013 года",
+  "origin": "ru",
+  "aliases": [
+    "Белый лебедь",
+    "Assassins Run",
+    "Белый лебедь (фильм)",
+    "Shadows of the White Nights",
+    "White Swan"
+  ],
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt1502417.json",
+    "https://www.wikidata.org/wiki/Q61100589"
+  ],
+  "metadataLicense": "CC0 (Wikidata labels and descriptions)",
+  "imdbId": "tt1502417",
+  "ids": [
+    "tt1502417"
+  ],
+  "originalName": "Assassins Run",
+  "year": "2013",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-06T08:03:54Z",
+  "sources": [
+    {
+      "title": "Белый лебедь / Assassins Run / 2013 / ПД / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:037797D7C0B4DA7C0833D5D433D273BB07D39639",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 2319282339,
+      "size": "2.16 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Белый лебедь / Assassins Run / 2013 / ПД / WEB-DL (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-06T08:03:54Z"
+}

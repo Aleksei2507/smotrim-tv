@@ -1,0 +1,331 @@
+{
+  "id": "tt11218290",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3ff269787a7eba5e0784c957a5e2a7ddf677d24b2cdecbd926c58fbc9b373002.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/829daf09f409b0d3826a5a0baaf80312c3d1e2cf4ee170fb70baf1a686ef8b86.jpg",
+  "genres": [
+    "Комедия",
+    "Криминал",
+    "Драма"
+  ],
+  "runtime": "45 мин",
+  "imdbRating": "7.2",
+  "releaseInfo": "2024–",
+  "trailers": [
+    {
+      "source": "7-Zb6aYhAsk",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Дорогуша",
+  "description": "Офисная тихоня слетает с катушек и начинает убивать.",
+  "aliases": [
+    "Дорогуша",
+    "Sweetpea"
+  ],
+  "kpId": 6303281,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/6303281/"
+  ],
+  "year": "2024",
+  "imdbId": "tt11218290",
+  "ids": [
+    "tt11218290"
+  ],
+  "originalName": "Sweetpea",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-06T08:03:54Z",
+  "videos": [
+    {
+      "id": "tt11218290:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-10-10"
+    },
+    {
+      "id": "tt11218290:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-10-10"
+    },
+    {
+      "id": "tt11218290:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-10-10"
+    },
+    {
+      "id": "tt11218290:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-10-10"
+    },
+    {
+      "id": "tt11218290:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-10-10"
+    },
+    {
+      "id": "tt11218290:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2024-10-10"
+    },
+    {
+      "id": "tt11218290:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt11218290:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-03T21:00:00.000Z"
+    },
+    {
+      "id": "tt11218290:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-12-10T21:00:00.000Z"
+    },
+    {
+      "id": "tt11218290:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-12-17T21:00:00.000Z"
+    },
+    {
+      "id": "tt11218290:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-12-24T21:00:00.000Z"
+    },
+    {
+      "id": "tt11218290:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-12-31T21:00:00.000Z"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Дорогуша / Sweetpea [1 сезон] (2024) WEB-DLRip 1080p | P, L | HDRezka Studio, Red Head Sound, RuDub",
+      "magnet": "magnet:?xt=urn:btih:1eb0ff96bfe07f2e32fad76ebde495809b5027af&dn=Sweetpea.S01.1080p&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 18124761989,
+      "size": "16.88 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Sweetpea [1 сезон] (2024) WEB-DLRip 1080p | P, L | HDRezka Studio, Red Head Sound, RuDub"
+    },
+    {
+      "title": "Дорогуша / Sweetpea [01x01-04 из 06] (2024) WEB-DL 1080p | Кубик в кубе",
+      "magnet": "magnet:?xt=urn:btih:20be6c8ea97829d9406696627e0cd0d17b05461b&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 12004433592,
+      "size": "11.18 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 4,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Sweetpea [01x01-04 из 06] (2024) WEB-DL 1080p | Кубик в кубе"
+    },
+    {
+      "title": "Дорогуша / Sweetpea / Сезон: 1 / Серии: 1-6 из 6 (Элла Джонс) [2024, Великобритания, драма, комедия, WEB-DL 1080p] 3 x MVO (HDrezka Studio, LostFilm, TVShows) + DVO (Кубик в Кубе) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:C43CA58745BF727F99CBEA29F96459D81DCFBC87&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D1%83%D1%88%D0%B0%20%2F%20Sweetpea%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-6%20%D0%B8%D0%B7%206%20(%D0%AD%D0%BB%D0%BB%D0%B0%20%D0%94%D0%B6%D0%BE%D0%BD%D1%81)%20%5B2024%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%2C%20WEB-DL%201080p%5D%203%20x%20MVO%20(HDrezka%20Studio%2C%20LostFilm%2C%20",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 20014547599,
+      "size": "18.64 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Sweetpea / Сезон: 1 / Серии: 1-6 из 6 (Элла Джонс) [2024, Великобритания, драма, комедия, WEB-DL 1080p] 3 x MVO (HDrezka Studio, LostFilm, TVShows) + DVO (Кубик в Кубе) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Дорогуша / Sweetpea (2024) WEB-DLRip [H.264/1080p] (сезон 1, серии 1-6 из 6) RuDub",
+      "magnet": "magnet:?xt=urn:btih:A020211407D0A1BDB1602661DF1F715C2593C618",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 16965120819,
+      "size": "15.80 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Sweetpea (2024) WEB-DLRip [H.264/1080p] (сезон 1, серии 1-6 из 6) RuDub"
+    },
+    {
+      "title": "Дорогуша / Sweetpea / Сезон: 1 / Серии: 1-6 из 6 (Элла Джонс) [2024, Великобритания, Драма, комедия, HLG, WEB-DL 2160p, 4k] 3 x MVO (HDRezka Studio, TVShows, LostFilm) + DVO (Кубик в Кубе) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:4DFABB8EDAF3706F52B3E3D8DC0CA91E43539803&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D1%83%D1%88%D0%B0%20%2F%20Sweetpea%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-6%20%D0%B8%D0%B7%206%20(%D0%AD%D0%BB%D0%BB%D0%B0%20%D0%94%D0%B6%D0%BE%D0%BD%D1%81)%20%5B2024%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%2C%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%2C%20HLG%2C%20WEB-DL%202160p%2C%204k%5D%203%20x%20MVO%20(HDRezka%20Studio%2C%20T",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 33618856509,
+      "size": "31.31 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Sweetpea / Сезон: 1 / Серии: 1-6 из 6 (Элла Джонс) [2024, Великобритания, Драма, комедия, HLG, WEB-DL 2160p, 4k] 3 x MVO (HDRezka Studio, TVShows, LostFilm) + DVO (Кубик в Кубе) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Дорогуша / Sweetpea [1 сезон] (2024) WEB-DLRip 720p | P, L | HDRezka Studio, Red Head Sound, RuDub",
+      "magnet": "magnet:?xt=urn:btih:493de39d1295f4d5512d66abba641f42113d5121&dn=Sweetpea.S01.720p.sbor&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "720p",
+      "source": "JacRed · megapeer",
+      "bytes": 10415295692,
+      "size": "9.70 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Sweetpea [1 сезон] (2024) WEB-DLRip 720p | P, L | HDRezka Studio, Red Head Sound, RuDub"
+    },
+    {
+      "title": "Дорогуша (1 сезон: 1-6 серии из 6) / Sweetpea / 2024 / ПМ (HDRezka, Red Head Sound, RuDub) / WEB-DLRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:99E164BA9B2F0F40BDC50057281FD697DDDAB668",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 10415295692,
+      "size": "9.70 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша (1 сезон: 1-6 серии из 6) / Sweetpea / 2024 / ПМ (HDRezka, Red Head Sound, RuDub) / WEB-DLRip (720p)"
+    },
+    {
+      "title": "Дорогуша (1 сезон: 1-6 серии из 6) / Sweetpea / 2024 / ПД (Кубик в Кубе), СТ / WEB-DLRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:B87BD0DB78346BFC342A3E41A87EBD30C5434117",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 8997956485,
+      "size": "8.38 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша (1 сезон: 1-6 серии из 6) / Sweetpea / 2024 / ПД (Кубик в Кубе), СТ / WEB-DLRip (720p)"
+    },
+    {
+      "title": "Дорогуша / Sweetpea [S02] (2026) WEB-DL 1080p | P | Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:94b524a90fcfcab29a78c9324fd4f5d04eba7810&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 18028125224,
+      "size": "16.79 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Sweetpea [S02] (2026) WEB-DL 1080p | P | Red Head Sound"
+    },
+    {
+      "title": "Дорогуша / Душка / Sweetpea (2026) WEB-DL [H.264/1080p] (сезон 2, серии 1-6 из 6) LostFilm, HDRezka (обновляемая)",
+      "magnet": "magnet:?xt=urn:btih:4C3A72845D9B05F198BBD81D8BCF131FAB50907B",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 18683107737,
+      "size": "17.40 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Душка / Sweetpea (2026) WEB-DL [H.264/1080p] (сезон 2, серии 1-6 из 6) LostFilm, HDRezka (обновляемая)"
+    },
+    {
+      "title": "Дорогуша (2 сезон: 1-6 серии из 6) / Sweetpea / 2026 / ПМ (HDrezka Studio, LostFilm), СТ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:B77E1E534FA8AC2A828E593170A04AFB7F4042C2",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 18446884536,
+      "size": "17.18 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша (2 сезон: 1-6 серии из 6) / Sweetpea / 2026 / ПМ (HDrezka Studio, LostFilm), СТ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Дорогуша / Sweetpea / Сезон: 2 / Серии: 1-6 из 6 (Элла Джонс, Коки Гидройч) [2026, Великобритания, драма, комедия, HLG, WEB-DL 2160p, 4k] MVO (HDRezka Studio, LostFilm, TVShows, Red Head Sound) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:944758A193A23B5C3073CF64D21ECA42A17313E1&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D1%83%D1%88%D0%B0%20%2F%20Sweetpea%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%202%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-6%20%D0%B8%D0%B7%206%20(%D0%AD%D0%BB%D0%BB%D0%B0%20%D0%94%D0%B6%D0%BE%D0%BD%D1%81%2C%20%D0%9A%D0%BE%D0%BA%D0%B8%20%D0%93%D0%B8%D0%B4%D1%80%D0%BE%D0%B9%D1%87)%20%5B2026%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%2C%20HLG%2C%20WEB-DL%202160p%2C%204k%5D%20MVO%20(HDRezka",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 34488587386,
+      "size": "32.12 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Дорогуша / Sweetpea / Сезон: 2 / Серии: 1-6 из 6 (Элла Джонс, Коки Гидройч) [2026, Великобритания, драма, комедия, HLG, WEB-DL 2160p, 4k] MVO (HDRezka Studio, LostFilm, TVShows, Red Head Sound) + Original + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-06T08:03:54Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt11218290/img",
+    "background": "https://images.metahub.space/background/medium/tt11218290/img"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "id": "tt2261331",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt2261331/img",
+  "background": "https://images.metahub.space/background/medium/tt2261331/img",
+  "genres": [
+    "Приключения",
+    "Драма",
+    "Триллер"
+  ],
+  "runtime": "115 мин",
+  "imdbRating": "6.4",
+  "releaseInfo": "2015",
+  "trailers": [
+    {
+      "source": "Urrve_J9F_g",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Чёрное море",
+  "description": "К уволенному капитану подводной лодки обращается таинственный наниматель с предложением возглавить экспедицию по поиску затонувшей у берегов Чёрного моря субмарины, предположительно загруженной золотом. Желая подзаработать на этом деле и отомстить бывшему работодателю, капитан собирает команду из русских и английских моряков и отправляется в плавание, но вскоре понимает, в какое рискованное предприятие ввязался.",
+  "aliases": [
+    "Чёрное море",
+    "Black Sea"
+  ],
+  "kpId": 669910,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt2261331.json",
+    "https://www.kinopoisk.ru/film/669910/"
+  ],
+  "year": "2014",
+  "imdbId": "tt2261331",
+  "ids": [
+    "tt2261331"
+  ],
+  "originalName": "Black Sea",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-06T08:03:54Z",
+  "sources": [
+    {
+      "title": "Черное море / Black Sea (Кевин МакДональд / Kevin Macdonald) [2014, США, Великобритания, Россия, триллер, приключения, WEB-DL 1080p] [Open Matte] MVO + Sub (Rus, Eng) + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:80828FB8AD8406A26221A3560B1A64C457FE271F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 6485400616,
+      "size": "6.04 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Черное море / Black Sea (Кевин МакДональд / Kevin Macdonald) [2014, США, Великобритания, Россия, триллер, приключения, WEB-DL 1080p] [Open Matte] MVO + Sub (Rus, Eng) + Original Eng"
+    },
+    {
+      "title": "Черное море / Black Sea (Кевин МакДональд / Kevin Macdonald) [2014, Великобритания, США, Россия, триллер, приключения, BDRip 1080p] MVO + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:5B1FB2B2DB1CACB5EE4FFA590579CA0A97E33C2C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 13142599925,
+      "size": "12.24 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Черное море / Black Sea (Кевин МакДональд / Kevin Macdonald) [2014, Великобритания, США, Россия, триллер, приключения, BDRip 1080p] MVO + Sub Rus, Eng + Original Eng"
+    },
+    {
+      "title": "Чёрное море / Black Sea (2014) BDRip 720p от Leonardo and Scarabey | Лицензия",
+      "magnet": "magnet:?xt=urn:btih:e43d8cc21c2b6da6c0d01f330d3d4ea6a4f2f51d&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 3350074490,
+      "size": "3.12 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Чёрное море / Black Sea (2014) BDRip 720p от Leonardo and Scarabey | Лицензия"
+    },
+    {
+      "title": "Черное море / Black Sea (Кевин МакДональд / Kevin Macdonald) [2014, Великобритания, США, Россия, триллер, приключения, BDRip 720p] MVO + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:75FB226EC0A709B044DAD9310023F44F8950C590&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 5347234283,
+      "size": "4.98 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Черное море / Black Sea (Кевин МакДональд / Kevin Macdonald) [2014, Великобритания, США, Россия, триллер, приключения, BDRip 720p] MVO + Sub Rus, Eng + Original Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-06T08:03:54Z"
+}

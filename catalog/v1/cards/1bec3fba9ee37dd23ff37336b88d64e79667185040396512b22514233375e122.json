@@ -1,0 +1,114 @@
+{
+  "id": "tt32213169",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1af1171fa1476c9e0a9f0e7b164398e65a38307f9e76d82251866d09bec59513.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c0d89ed1d3d3498a42dcd716f16e1fad3d2ba1f9c5159605c47ed32af200004a.jpg",
+  "genres": [
+    "Боевик",
+    "Приключения",
+    "Комедия"
+  ],
+  "runtime": "107 мин",
+  "imdbRating": "",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "R1ECMLrwDYQ",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Путь воина-пацана",
+  "description": "Джейк — раненый «морской котик» — проводит лето со своей сестрой Сарой и её 11-летним сыном Марком. Племянник сталкивается с травлей в школе, и Джейк решает помочь ему: с помощью техник и принципов военной подготовки он не только учит Марка давать отпор обидчикам, но и помогает развить силу воли и мужество.",
+  "aliases": [
+    "Путь воина-пацана",
+    "Way of the Warrior Kid"
+  ],
+  "kpId": 6525304,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/6525304/"
+  ],
+  "year": "2026",
+  "imdbId": "tt32213169",
+  "ids": [
+    "tt32213169"
+  ],
+  "originalName": "Way of the Warrior Kid",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-06T08:03:54Z",
+  "sources": [
+    {
+      "title": "Путь воина-пацана / Way of the Warrior Kid (МакДжи / McG) [2026, США, боевик, комедия, семейный, драма, WEB-DL 1080p] Dub (HDRezka Studio) + MVO (HDRezka Studio) + Sub (Rus, Ukr, Eng etc.) + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:CE5C4611E5A547A93E9AAC187688FD0D6CF84911&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 9094593249,
+      "size": "8.47 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Путь воина-пацана / Way of the Warrior Kid (МакДжи / McG) [2026, США, боевик, комедия, семейный, драма, WEB-DL 1080p] Dub (HDRezka Studio) + MVO (HDRezka Studio) + Sub (Rus, Ukr, Eng etc.) + Original Eng"
+    },
+    {
+      "title": "Путь воина-пацана / Way of the Warrior Kid (2026) WEB-DL 1080p от New-Team | D, P | WinMedia,  HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:8ea199063cb68251698794bffb85393b9f3ec429&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 9438190632,
+      "size": "8.79 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Путь воина-пацана / Way of the Warrior Kid (2026) WEB-DL 1080p от New-Team | D, P | WinMedia,  HDrezka Studio"
+    },
+    {
+      "title": "Путь воина-пацана / Way of the Warrior Kid (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | WinMedia, HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:07cfb856ed66151f72912761e2ac6e49bda7d0f5&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 20519206256,
+      "size": "19.11 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Путь воина-пацана / Way of the Warrior Kid (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | WinMedia, HDrezka Studio"
+    },
+    {
+      "title": "Путь воина-пацана / Way of the Warrior Kid (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:8dbf241ea4f97d1730f4147ac10fd570984c5798&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 20207821127,
+      "size": "18.82 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Путь воина-пацана / Way of the Warrior Kid (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Путь воина-пацана / Way of the Warrior Kid (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:df8bd2f3086873417e414b933ac183eafa30ad4f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 3435973836,
+      "size": "3.20 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Путь воина-пацана / Way of the Warrior Kid (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Путь воина-пацана / Way of the Warrior Kid (МакДжи / McG) [2026, США, боевик, комедия, семейный, драма, WEB-DL 720p] MVO (WinMedia, HDrezka Studio) + Dub (HDRezka Studio) + Original Eng + Sub Rus, Eng",
+      "magnet": "magnet:?xt=urn:btih:6B4B5388C98AED26AF617043790106B476DD1DC5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 3715146711,
+      "size": "3.46 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Путь воина-пацана / Way of the Warrior Kid (МакДжи / McG) [2026, США, боевик, комедия, семейный, драма, WEB-DL 720p] MVO (WinMedia, HDrezka Studio) + Dub (HDRezka Studio) + Original Eng + Sub Rus, Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-05T08:20:44Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt32213169/img",
+    "background": "https://images.metahub.space/background/medium/tt32213169/img"
+  }
+}

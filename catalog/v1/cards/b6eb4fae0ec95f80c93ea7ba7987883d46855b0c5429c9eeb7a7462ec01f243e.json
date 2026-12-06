@@ -1,0 +1,71 @@
+{
+  "id": "tt1728245",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt1728245/img",
+  "background": "https://images.metahub.space/background/medium/tt1728245/img",
+  "genres": [
+    "Комедия"
+  ],
+  "runtime": "95 мин",
+  "imdbRating": "2.7",
+  "releaseInfo": "2012",
+  "trailers": [],
+  "name": "Ржевский против Наполеона",
+  "description": "Чтобы развеять скуку, Наполеон Бонапарт затеял мировую войну. Не пропуская ни одной юбки, он оказывается со своей армией у ворот Первопрестольной. Русские полководцы решают внедрить к нему неприступную красавицу, чтобы отвлечь узурпатора от захватнической деятельности. Только какая настоящая женщина устоит перед обаянием этого великого бабника? Ненастоящая. В смысле — переодетый мужчина. И такой мужчина есть — поручик Ржевский.",
+  "aliases": [
+    "Ржевский против Наполеона",
+    "Corporal vs. Napoleon"
+  ],
+  "kpId": 417854,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt1728245.json",
+    "https://www.kinopoisk.ru/film/417854/"
+  ],
+  "year": "2012",
+  "imdbId": "tt1728245",
+  "ids": [
+    "tt1728245"
+  ],
+  "originalName": "Corporal vs. Napoleon",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-06T08:03:54Z",
+  "sources": [
+    {
+      "title": "Ржевский против Наполеона / 2012 / РУ / BDRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:1521D480C4ECA95D400E6AF9F59392F4652458F8",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 8407398481,
+      "size": "7.83 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Ржевский против Наполеона / 2012 / РУ / BDRip (1080p)"
+    },
+    {
+      "title": "Ржевский против Наполеона (Марюс Вайсберг / Marius Balchunas) [2012, Россия, Украина, комедия, BDRip 720p]",
+      "magnet": "magnet:?xt=urn:btih:FC1B639A6A7D86054F953781A8E094A739020C65&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 4541927915,
+      "size": "4.23 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Ржевский против Наполеона (Марюс Вайсберг / Marius Balchunas) [2012, Россия, Украина, комедия, BDRip 720p]"
+    },
+    {
+      "title": "Ржевский против Наполеона (2012) BDRip 720p | AVC",
+      "magnet": "magnet:?xt=urn:btih:44e90f697d0d151c7282d450cf486b0e653c526c&dn=Rzhevskij.protiv.Napoleona.2011.x264.BDRip(720p).mkv&tr=http://tracker.bitru.org/announce&tr=udp://opentor.org:2710&tr=udp://bt.rutor.org:2710&tr=udp://tracker.openbittorrent.com:80/announce&tr=udp://tracker.publicbt.com:80/announce&tr=udp://tracker.openbittorrent.com:80&tr=udp://open.demonii.com:1337&tr=udp://tracker.leechers-paradise.org:6969&tr=udp://tracker.coppersurfer.tk:6969&tr=udp://tracker.blackunicorn.xyz:6969&tr=http://retracker.local/announce&tr=udp://explodie.org:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://code2chicken.nl:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=http://vps02.net.orel.ru:80/announce&tr=http://tracker.files.fm:6969/announce",
+      "quality": "720p",
+      "source": "JacRed · bitru",
+      "bytes": 4681514352,
+      "size": "4.36 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Ржевский против Наполеона (2012) BDRip 720p | AVC"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-06T08:03:54Z"
+}

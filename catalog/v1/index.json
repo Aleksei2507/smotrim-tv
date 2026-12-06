@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796527018,
-  "updatedAt": "2026-12-06T03:13:28Z",
+  "revision": 1796544311,
+  "updatedAt": "2026-12-06T08:05:10Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,246 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt1728245",
+      "ids": [
+        "tt1728245"
+      ],
+      "imdbId": "tt1728245",
+      "name": "Ржевский против Наполеона",
+      "type": "movie",
+      "year": "2012",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/41664f8abb25c59b1e725ade0e7c270e2882d63e942706fbeeb7fed5ce09bd68.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6a3739dee119fdfb17b12ad045d2ffd988679b534d9a3e8c84d30dd90c34d621.jpg",
+      "description": "Чтобы развеять скуку, Наполеон Бонапарт затеял мировую войну. Не пропуская ни одной юбки, он оказывается со своей армией у ворот Первопрестольной. Русские полководцы решают внедрить к нему неприступную красавицу, чтобы отвлечь узурпатора от захватнической деятельности. Только какая настоящая женщ…",
+      "originalName": "Corporal vs. Napoleon",
+      "aliases": [
+        "Ржевский против Наполеона",
+        "Corporal vs. Napoleon"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "imdbRating": "2.7",
+      "runtime": "95 мин",
+      "card": "cards/39cb9a29f5a93dfafcd4637ed42f6828b7adc2b8cade0c44c3b3f1c96469765a.json",
+      "sha256": "39cb9a29f5a93dfafcd4637ed42f6828b7adc2b8cade0c44c3b3f1c96469765a",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt1502417",
+      "ids": [
+        "tt1502417"
+      ],
+      "imdbId": "tt1502417",
+      "name": "Белый лебедь",
+      "type": "movie",
+      "year": "2013",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0f492d5488dd17dbad54010b90904c37b02c3ff8f8fb85629caceb107cd04931.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/53d48269cad59c6d52268c3c9dfb25a96befb1adf9b11deffa989efb61fc40c8.jpg",
+      "description": "фильм России и США 2013 года",
+      "originalName": "Assassins Run",
+      "aliases": [
+        "Белый лебедь",
+        "Assassins Run",
+        "Белый лебедь (фильм)",
+        "Shadows of the White Nights",
+        "White Swan"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": "4.2",
+      "runtime": "88 мин",
+      "card": "cards/07a687891504a50f71623beeca27fd000621318f792e22c3b08ff7a057dc7b05.json",
+      "sha256": "07a687891504a50f71623beeca27fd000621318f792e22c3b08ff7a057dc7b05",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt26505281",
+      "ids": [
+        "tt26505281"
+      ],
+      "imdbId": "tt26505281",
+      "name": "Воздух",
+      "type": "movie",
+      "year": "2023",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/88ff83ed21af1006b955b0973f286bf7d02afed0ff0d09acbce4fcc4b8b7d3b9.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ff83bca74fd5fe7d4ab0f49c097beda081658047f62f0cffee3ebe7b9c0bf45c.jpg",
+      "description": "Великая Отечественная война. В СССР идут тяжелые бои, немецкая армия наступает. В смешанный авиационный полк прибывает подразделение летчиц. Все они — юные, необстрелянные и сперва не совсем понимают, что такое война. Девушкам приходится трудно в мужском мире, но они день за днем в череде воздушн…",
+      "originalName": "Air",
+      "aliases": [
+        "Воздух",
+        "Air"
+      ],
+      "genres": [
+        "Военный",
+        "Драма",
+        "История"
+      ],
+      "imdbRating": "5.2",
+      "runtime": "151 мин",
+      "card": "cards/6cd28598287cb66ba348930b8c775cae53263d3626e0fcf87220e11460d55975.json",
+      "sha256": "6cd28598287cb66ba348930b8c775cae53263d3626e0fcf87220e11460d55975",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt1510274",
+      "ids": [
+        "tt1510274"
+      ],
+      "imdbId": "tt1510274",
+      "name": "Любовь в большом городе 2",
+      "type": "movie",
+      "year": "2010",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/75e760da83e3dee0be0fd231f420762692f41cf7d797111c3c5ac9d8d0e68c01.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2bab085f82afe9bc395ea02e45bcce50b9e9fd875040501fe1e162b0b95b7452.jpg",
+      "description": "Игорь приглашает Сауну и Артема с возлюбленными на ранчо к отцу. Ребята смогут отдохнуть, а Игорь наконец-то познакомит Настю с будущим свёкром. Друзья пакуют чемоданы.\n\nВ самолете они знакомятся с парочкой американцев, которые рассказывают им о неком монастыре на окраине города, где будут жить н…",
+      "originalName": "Lyubov v bolshom gorode 2",
+      "aliases": [
+        "Любовь в большом городе 2",
+        "Lyubov v bolshom gorode 2"
+      ],
+      "genres": [
+        "Комедия",
+        "Фэнтези"
+      ],
+      "imdbRating": "5.6",
+      "runtime": "93 мин",
+      "card": "cards/bb90840911c6b61c69815d282988f4bc543b537a932150fd6ae6f23629b8c94e.json",
+      "sha256": "bb90840911c6b61c69815d282988f4bc543b537a932150fd6ae6f23629b8c94e",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt28535715",
+      "ids": [
+        "tt28535715"
+      ],
+      "imdbId": "tt28535715",
+      "name": "Кит: Во тьме глубин",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f5a29f57bd1124642a494159bea0d0c03f1a56e229ed86cc87460dac868039fa.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fd7a9be29ed1cfddc5658ab171400a11ead181da6ed63b4a0925685ed9fb5e38.jpg",
+      "description": "Калифорния. Молодой аквалангист Джей Гардинер погружается в океан в поисках останков своего отца. Парень оказывается не в том месте, не в то время, и его утягивает за собой гигантский кальмар, которого проглатывает кашалот. Теперь у Джея есть час, чтобы выбраться из кита, пока у него не закончилс…",
+      "originalName": "Whalefall",
+      "aliases": [
+        "Кит: Во тьме глубин",
+        "Whalefall"
+      ],
+      "genres": [
+        "Приключения",
+        "Драма",
+        "Ужасы"
+      ],
+      "imdbRating": "",
+      "runtime": "106 мин",
+      "card": "cards/0748edc447c3bd56b71c712e2ca1f82e88f02bff05544c8f6bfaedd80f44edee.json",
+      "sha256": "0748edc447c3bd56b71c712e2ca1f82e88f02bff05544c8f6bfaedd80f44edee",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt3266724",
+      "ids": [
+        "tt3266724"
+      ],
+      "imdbId": "tt3266724",
+      "name": "Черная роза",
+      "type": "movie",
+      "year": "2014",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/771cbbe3653ce50384b76c2e5f617f4414b25707bda726507dc3a2014a0c9f12.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7488d5a2b1d0f54f4be15e2cc32c9e2dbfaf3633a8196e646a053f832de66ce8.jpg",
+      "description": "Майор московской полиции отправляется в Лос-Анджелес для помощи местным стражам порядка в расследовании серии убийств русских эмигрантов. Вместе с американской напарницей российский полицейский начинает погоню за новым Джеком Потрошителем.",
+      "originalName": "Black Rose",
+      "aliases": [
+        "Черная роза",
+        "Black Rose"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Драма"
+      ],
+      "imdbRating": "2.8",
+      "runtime": "83 мин",
+      "card": "cards/5d6992479c53a88c592bf087c58dcffb9ae6e585a1045f7faaf01b522a180c81.json",
+      "sha256": "5d6992479c53a88c592bf087c58dcffb9ae6e585a1045f7faaf01b522a180c81",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt3264102",
+      "ids": [
+        "tt3264102"
+      ],
+      "imdbId": "tt3264102",
+      "name": "Красная армия",
+      "type": "movie",
+      "year": "2014",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1b30cf9d048d18cf34ae80afc854e8230eeed7e3f5bbc40643b71a6a499635fb.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f104f5d8c7917a04c4e37f3ddf100917988bbdd29bd62b30308c6a404faf2bf0.jpg",
+      "description": "Фильм о Советском Союзе и самой успешной в истории спорта команде – хоккеистах сборной СССР. Рассказ о превращении из национального героя в политического врага ведётся с точки зрения Вячеслава Фетисова. Это повествование о том, как в спорте отразились социальные и культурные изменения в стране, о…",
+      "originalName": "Red Army",
+      "aliases": [
+        "Красная армия",
+        "Red Army"
+      ],
+      "genres": [
+        "Документальный",
+        "Биография",
+        "История"
+      ],
+      "imdbRating": "7.6",
+      "runtime": "85 мин",
+      "card": "cards/e509a2b449b9a6e861e77d770ded9deee3a034b3eb63e01070dba219b2e5f3ee.json",
+      "sha256": "e509a2b449b9a6e861e77d770ded9deee3a034b3eb63e01070dba219b2e5f3ee",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt2261331",
+      "ids": [
+        "tt2261331"
+      ],
+      "imdbId": "tt2261331",
+      "name": "Чёрное море",
+      "type": "movie",
+      "year": "2014",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/683c122f29a500b211cd87daaaa79352e66c31768c67f05759d907cc206fe279.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ee0eef6269fa87346ae7591ae3bfdf1a6464935f5de6ecf8c6954c0dc2decc20.jpg",
+      "description": "К уволенному капитану подводной лодки обращается таинственный наниматель с предложением возглавить экспедицию по поиску затонувшей у берегов Чёрного моря субмарины, предположительно загруженной золотом. Желая подзаработать на этом деле и отомстить бывшему работодателю, капитан собирает команду из…",
+      "originalName": "Black Sea",
+      "aliases": [
+        "Чёрное море",
+        "Black Sea"
+      ],
+      "genres": [
+        "Приключения",
+        "Драма",
+        "Триллер"
+      ],
+      "imdbRating": "6.4",
+      "runtime": "115 мин",
+      "card": "cards/951f00ea6b184adbf53fd13804058bafd9fdb98a2fe5d57133d37a6d017c27d3.json",
+      "sha256": "951f00ea6b184adbf53fd13804058bafd9fdb98a2fe5d57133d37a6d017c27d3",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt32213169",
       "ids": [
@@ -35,8 +275,8 @@
       ],
       "imdbRating": "",
       "runtime": "107 мин",
-      "card": "cards/444b1ebd90952e9ee9d141aa82aae34fc225f07f17348d8ddeb2b9f0504545e0.json",
-      "sha256": "444b1ebd90952e9ee9d141aa82aae34fc225f07f17348d8ddeb2b9f0504545e0",
+      "card": "cards/1bec3fba9ee37dd23ff37336b88d64e79667185040396512b22514233375e122.json",
+      "sha256": "1bec3fba9ee37dd23ff37336b88d64e79667185040396512b22514233375e122",
       "localized": true,
       "provider": "github"
     },
@@ -63,8 +303,8 @@
       ],
       "imdbRating": "7.5",
       "runtime": "97 мин",
-      "card": "cards/f6ac6b6f8a7f1b8885066f0a29e53208be303055ad82150b692b9e61504b6455.json",
-      "sha256": "f6ac6b6f8a7f1b8885066f0a29e53208be303055ad82150b692b9e61504b6455",
+      "card": "cards/57a1629e81f26028e6deba3439b39272f078ca2b2f415f69bdf3befd54aeaf00.json",
+      "sha256": "57a1629e81f26028e6deba3439b39272f078ca2b2f415f69bdf3befd54aeaf00",
       "localized": true,
       "provider": "github"
     },
@@ -93,8 +333,8 @@
       ],
       "imdbRating": "7.1",
       "runtime": "97 мин",
-      "card": "cards/a90aeeeee0206c9eddbe62577d064b3e8b31285e469b1f3e7e0771c1c65c1e1b.json",
-      "sha256": "a90aeeeee0206c9eddbe62577d064b3e8b31285e469b1f3e7e0771c1c65c1e1b",
+      "card": "cards/99aa97c90db58212025962a3130c9d84a005b954f4d3a64823a8299cc5e01261.json",
+      "sha256": "99aa97c90db58212025962a3130c9d84a005b954f4d3a64823a8299cc5e01261",
       "localized": true,
       "provider": "github"
     },
@@ -123,8 +363,8 @@
       ],
       "imdbRating": "7.5",
       "runtime": "135 мин",
-      "card": "cards/d5c67c16135fca8884f9d39bbe4e8a52ca79e5c6de8c0bf01ffcf8238c651127.json",
-      "sha256": "d5c67c16135fca8884f9d39bbe4e8a52ca79e5c6de8c0bf01ffcf8238c651127",
+      "card": "cards/7008672a00c0f7c6d91fda119eb1dc7b9749e9da352c5084e5fc4a795e320ef9.json",
+      "sha256": "7008672a00c0f7c6d91fda119eb1dc7b9749e9da352c5084e5fc4a795e320ef9",
       "localized": true,
       "provider": "github"
     },
@@ -153,8 +393,8 @@
       ],
       "imdbRating": "7.2",
       "runtime": "45 мин",
-      "card": "cards/04c9cbc50e468b80eb467edd2eb19013274d652b6b632778abbb0bb4d060b986.json",
-      "sha256": "04c9cbc50e468b80eb467edd2eb19013274d652b6b632778abbb0bb4d060b986",
+      "card": "cards/8ff60b98ffbcf3dfb7f94cb89f115e4f03c411908f19d57a5c1d757fd5b161b6.json",
+      "sha256": "8ff60b98ffbcf3dfb7f94cb89f115e4f03c411908f19d57a5c1d757fd5b161b6",
       "localized": true,
       "provider": "github"
     },
@@ -182,8 +422,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "92 мин",
-      "card": "cards/3079b5636040cce8465669cec41920ab45e21d3b3adf9fa5731ef8f7c1b715d8.json",
-      "sha256": "3079b5636040cce8465669cec41920ab45e21d3b3adf9fa5731ef8f7c1b715d8",
+      "card": "cards/32ee265ae81dccfaef33a16afd686589b95ea1b6c0d88ae5d992b5e54791864f.json",
+      "sha256": "32ee265ae81dccfaef33a16afd686589b95ea1b6c0d88ae5d992b5e54791864f",
       "localized": true,
       "provider": "github"
     },

@@ -1,0 +1,60 @@
+{
+  "id": "tt3264102",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1b30cf9d048d18cf34ae80afc854e8230eeed7e3f5bbc40643b71a6a499635fb.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f104f5d8c7917a04c4e37f3ddf100917988bbdd29bd62b30308c6a404faf2bf0.jpg",
+  "genres": [
+    "Документальный",
+    "Биография",
+    "История"
+  ],
+  "runtime": "85 мин",
+  "imdbRating": "7.6",
+  "releaseInfo": "2014",
+  "trailers": [
+    {
+      "source": "a_euhvZQMaw",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Красная армия",
+  "description": "Фильм о Советском Союзе и самой успешной в истории спорта команде – хоккеистах сборной СССР. Рассказ о превращении из национального героя в политического врага ведётся с точки зрения Вячеслава Фетисова. Это повествование о том, как в спорте отразились социальные и культурные изменения в стране, о взлёте и падении национальной сборной по хоккею.",
+  "aliases": [
+    "Красная армия",
+    "Red Army"
+  ],
+  "kpId": 839768,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt3264102.json",
+    "https://www.kinopoisk.ru/film/839768/"
+  ],
+  "year": "2014",
+  "imdbId": "tt3264102",
+  "ids": [
+    "tt3264102"
+  ],
+  "originalName": "Red Army",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-06T08:05:10Z",
+  "sources": [
+    {
+      "title": "Красная армия / Red Army / 2014 / АП (Сербин) / BDRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:BFF60068A403A394FDD9D8A39A71B4F2FA92FBBC",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 9781788016,
+      "size": "9.11 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная армия / Red Army / 2014 / АП (Сербин) / BDRip (1080p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-06T08:03:54Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt3264102/img",
+    "background": "https://images.metahub.space/background/medium/tt3264102/img"
+  }
+}
