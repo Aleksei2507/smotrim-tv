@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796614061,
-  "updatedAt": "2026-12-07T03:25:44Z",
+  "revision": 1796633561,
+  "updatedAt": "2026-12-07T08:52:40Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,66 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt35538033",
+      "ids": [
+        "tt35538033"
+      ],
+      "imdbId": "tt35538033",
+      "name": "Обитель зла",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/33eea576f566bbccf06a80246c57d094c6ce708a923d5e6d360553bcb851c88a.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0aabcb051c8e6d90de1781a9c57267384f940502cbe1a60a14a6b8fa706c30a9.jpg",
+      "description": "Медицинский курьер закончил смену и уже собирался домой к своей девушке, как вдруг подворачивается ещё один срочный заказ с двойной оплатой. Он везёт посылку в соседний Раккун-Сити и на лесной заснеженной дороге сбивает внезапно выскочившую под колёса женщину. Так начинается самая жуткая ночь в ж…",
+      "originalName": "Resident Evil",
+      "aliases": [
+        "Обитель зла",
+        "Resident Evil"
+      ],
+      "genres": [
+        "Боевик",
+        "Ужасы",
+        "Фантастика"
+      ],
+      "imdbRating": 7.4,
+      "runtime": "94 мин",
+      "card": "cards/e6be9481565b4b621a083ac2aebcc8ba297fca0116d54e86e82d0c3170a3ee5a.json",
+      "sha256": "e6be9481565b4b621a083ac2aebcc8ba297fca0116d54e86e82d0c3170a3ee5a",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt34890576",
+      "ids": [
+        "tt34890576"
+      ],
+      "imdbId": "tt34890576",
+      "name": "Клэйфейс",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/924fa96bc336fffd99229e6eed1b9c0c2e6f373e632a290f9f0b5c3183c0c4e2.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fbd2206ad11890d327d529f47a646c76d58f754ac2780dcef6a3dc39e20ecdc7.jpg",
+      "description": "После травмы, обезобразившей его лицо, молодой актёр Мэтт Хейген соглашается пройти особое лечение. Однако научный эксперимент не даёт тех результатов, на которые рассчитывал Мэтт, и в результате его тело и кожа становятся гибкими и податливыми, как глина. Потерявший чувство личности и человечнос…",
+      "originalName": "Clayface",
+      "aliases": [
+        "Клэйфейс",
+        "Clayface"
+      ],
+      "genres": [
+        "Ужасы",
+        "Фантастика",
+        "Триллер"
+      ],
+      "imdbRating": "7.5",
+      "runtime": "109 мин",
+      "card": "cards/6f701cbc685a5885929c7da3fb7ab84f674c105f38d11cd6fce2a248b3de7205.json",
+      "sha256": "6f701cbc685a5885929c7da3fb7ab84f674c105f38d11cd6fce2a248b3de7205",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt3264102",
       "ids": [
@@ -25,8 +85,7 @@
       "description": "Фильм о Советском Союзе и самой успешной в истории спорта команде – хоккеистах сборной СССР. Рассказ о превращении из национального героя в политического врага ведётся с точки зрения Вячеслава Фетисова. Это повествование о том, как в спорте отразились социальные и культурные изменения в стране, о…",
       "originalName": "Red Army",
       "aliases": [
-        "Красная армия",
-        "Red Army"
+        "Красная армия"
       ],
       "genres": [
         "Документальный",
@@ -35,8 +94,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "85 мин",
-      "card": "cards/e509a2b449b9a6e861e77d770ded9deee3a034b3eb63e01070dba219b2e5f3ee.json",
-      "sha256": "e509a2b449b9a6e861e77d770ded9deee3a034b3eb63e01070dba219b2e5f3ee",
+      "card": "cards/8edcb4692e72e1f9da7631ca38107212fc1e43f705929d3be15358fab8895ee6.json",
+      "sha256": "8edcb4692e72e1f9da7631ca38107212fc1e43f705929d3be15358fab8895ee6",
       "localized": true,
       "provider": "github"
     },
@@ -3536,8 +3595,8 @@
       ],
       "imdbRating": "8.1",
       "runtime": "53 мин",
-      "card": "cards/64b92fe16def5afed7e71061b40a5043f21b6b22dbf552b3f8a0c7e61c6fa070.json",
-      "sha256": "64b92fe16def5afed7e71061b40a5043f21b6b22dbf552b3f8a0c7e61c6fa070",
+      "card": "cards/fbd4f8a893685cfce748c5794d1af03ef1bd853844433261f118f17d1198683a.json",
+      "sha256": "fbd4f8a893685cfce748c5794d1af03ef1bd853844433261f118f17d1198683a",
       "localized": true,
       "provider": "github"
     },
@@ -3715,8 +3774,8 @@
       ],
       "imdbRating": "8.3",
       "runtime": "47 мин",
-      "card": "cards/6f69f4a02f9bc31b3673d37a204022f9e6023ef5211c1f83055aa59908c99875.json",
-      "sha256": "6f69f4a02f9bc31b3673d37a204022f9e6023ef5211c1f83055aa59908c99875",
+      "card": "cards/a601f7a4d4135f7e7724997f54ee859183f8ed08c153fe1185f4cb1aaf22afe2.json",
+      "sha256": "a601f7a4d4135f7e7724997f54ee859183f8ed08c153fe1185f4cb1aaf22afe2",
       "localized": true,
       "provider": "github"
     },
@@ -3835,8 +3894,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "53 мин",
-      "card": "cards/cbc03a30280a9ef5a01544d6c1bafefb1a06286ec88f7c00453a710781a83511.json",
-      "sha256": "cbc03a30280a9ef5a01544d6c1bafefb1a06286ec88f7c00453a710781a83511",
+      "card": "cards/c82f6be24718433a1083b1cc23d4fa7bbe42f622a8df3d5e48992de7dce4ade0.json",
+      "sha256": "c82f6be24718433a1083b1cc23d4fa7bbe42f622a8df3d5e48992de7dce4ade0",
       "localized": true,
       "provider": "github"
     },
@@ -3955,8 +4014,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "52 мин",
-      "card": "cards/aad81d83b5bc3d910b1279c0d94ab8a486879637059d3e9e7bd59e0f2043b87e.json",
-      "sha256": "aad81d83b5bc3d910b1279c0d94ab8a486879637059d3e9e7bd59e0f2043b87e",
+      "card": "cards/3a02a3f313aeadeee599f3e8edc7d56dbf5a4d26839048569ef25ad64c044b41.json",
+      "sha256": "3a02a3f313aeadeee599f3e8edc7d56dbf5a4d26839048569ef25ad64c044b41",
       "localized": true,
       "provider": "github"
     },
@@ -4992,8 +5051,8 @@
       ],
       "imdbRating": "7.3",
       "runtime": "65 мин",
-      "card": "cards/e29769e8ae353db6bd16dc0474fddf978efd43dad4ab0f67e79f5f7c11ade9cc.json",
-      "sha256": "e29769e8ae353db6bd16dc0474fddf978efd43dad4ab0f67e79f5f7c11ade9cc",
+      "card": "cards/44d0e56728def8aad3e1b975e3ebb9cf3f56cb9631e50744de0e0e824a832cd2.json",
+      "sha256": "44d0e56728def8aad3e1b975e3ebb9cf3f56cb9631e50744de0e0e824a832cd2",
       "localized": true,
       "provider": "github"
     },
