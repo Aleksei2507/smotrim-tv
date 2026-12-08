@@ -1,0 +1,88 @@
+{
+  "id": "tt1595366",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt1595366/img",
+  "background": "https://images.metahub.space/background/medium/tt1595366/img",
+  "genres": [
+    "Приключения",
+    "Комедия"
+  ],
+  "runtime": "93 мин",
+  "imdbRating": "7.5",
+  "releaseInfo": "2010",
+  "trailers": [
+    {
+      "source": "LXBkjw0wojk",
+      "type": "Trailer"
+    }
+  ],
+  "name": "О чём говорят мужчины",
+  "description": "О чем говорят мужчины? Конечно, о женщинах. Нет, еще о работе, о деньгах, о машинах, о футболе,… но в основном, все-таки, о женщинах. А уж если у них впереди два дня, которые они, вырвавшись из офисов и семей, уехав от всех забот и обязательств, проведут в дороге – два дня, насыщенные событиями и приключениями – то можете быть уверены, что за это время они успеют обсудить немало тем…\n\nИ еще. Из этих разговоров – это мы точно знаем – многие женщины узнают о себе очень много нового...",
+  "aliases": [
+    "О чём говорят мужчины",
+    "What Men Talk About"
+  ],
+  "kpId": 468102,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt1595366.json",
+    "https://www.kinopoisk.ru/film/468102/"
+  ],
+  "year": "2010",
+  "imdbId": "tt1595366",
+  "ids": [
+    "tt1595366"
+  ],
+  "originalName": "What Men Talk About",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-08T11:11:49Z",
+  "sources": [
+    {
+      "title": "О чем говорят мужчины (Дмитрий Дьяченко) [2010, Россия, комедия, Blu-ray Disc 1080p]",
+      "magnet": "magnet:?xt=urn:btih:4E1DCF6698D6AF6E855A47F20D588806D0B459A4&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 23869280747,
+      "size": "22.23 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "О чем говорят мужчины (Дмитрий Дьяченко) [2010, Россия, комедия, Blu-ray Disc 1080p]"
+    },
+    {
+      "title": "О чем говорят мужчины / 2010 / РУ / BDRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:2275C092B53ECED1D102AAAFBA1C51B0AECEDAE6",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 12455405158,
+      "size": "11.60 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "О чем говорят мужчины / 2010 / РУ / BDRip (1080p)"
+    },
+    {
+      "title": "О чем говорят мужчины (Дмитрий Дьяченко) [2010, Россия, комедия, BDRip 720p] + Sub Rus",
+      "magnet": "magnet:?xt=urn:btih:41455B8BCFE4D8A87D17BA7EF09AF8280282EA46&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%D0%9E%20%D1%87%D1%91%D0%BC%20%D0%B3%D0%BE%D0%B2%D0%BE%D1%80%D1%8F%D1%82%20%D0%BC%D1%83%D0%B6%D1%87%D0%B8%D0%BD%D1%8B%20(%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9%20%D0%94%D1%8C%D1%8F%D1%87%D0%B5%D0%BD%D0%BA%D0%BE)%20%5B2010%2C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%2C%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%2C%20BDRip%20720p%5D%20%2B%20Sub%20Rus",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 5862630359,
+      "size": "5.46 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "О чем говорят мужчины (Дмитрий Дьяченко) [2010, Россия, комедия, BDRip 720p] + Sub Rus"
+    },
+    {
+      "title": "О чем говорят мужчины / 2010 / РУ, СТ / BDRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:B7F8344DD70F8A581198BA335B2E3452B1395F1C",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 5862630359,
+      "size": "5.46 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "О чем говорят мужчины / 2010 / РУ, СТ / BDRip (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-08T11:11:49Z"
+}

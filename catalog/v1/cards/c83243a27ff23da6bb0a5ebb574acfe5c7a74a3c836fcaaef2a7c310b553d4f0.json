@@ -1,0 +1,119 @@
+{
+  "id": "tt36475261",
+  "type": "series",
+  "poster": "https://images.metahub.space/poster/small/tt36475261/img",
+  "background": "https://images.metahub.space/background/medium/tt36475261/img",
+  "genres": [
+    "Драма",
+    "Мелодрама"
+  ],
+  "runtime": "53 мин",
+  "imdbRating": "",
+  "releaseInfo": "2026–",
+  "trailers": [
+    {
+      "source": "_A8hp6afV-0",
+      "type": "Trailer"
+    },
+    {
+      "source": "KuRYRhP6kag",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Гордость и предубеждение",
+  "description": "британский сериал",
+  "origin": "other",
+  "aliases": [
+    "Гордость и предубеждение",
+    "Pride and Prejudice"
+  ],
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt36475261.json",
+    "https://www.wikidata.org/wiki/Q133861919"
+  ],
+  "metadataLicense": "CC0 (Wikidata labels and descriptions)",
+  "imdbId": "tt36475261",
+  "ids": [
+    "tt36475261"
+  ],
+  "originalName": "Pride and Prejudice",
+  "year": "2026",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-08T11:11:49Z",
+  "videos": [
+    {
+      "id": "tt36475261:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id": "tt36475261:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id": "tt36475261:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id": "tt36475261:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id": "tt36475261:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "id": "tt36475261:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-12-03T08:00:00.000Z"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Гордость и предубеждение / Pride and Prejudice / Сезон: 1 / Серии: 1-6 (6) (Саймон Лэнгтон / Simon Langton) [1995, Великобритания, классика, экранизация, BDRip 720p] DVO (Культура) + MVO (ОРТ)+DVO (DVDR5) + MVO \"Домашний\" + Original + Sub Rus, Eng",
+      "magnet": "magnet:?xt=urn:btih:3B90A84E7FA594A8730B7F9AA83943445A654BFC&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 18350247772,
+      "size": "17.09 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Гордость и предубеждение / Pride and Prejudice / Сезон: 1 / Серии: 1-6 (6) (Саймон Лэнгтон / Simon Langton) [1995, Великобритания, классика, экранизация, BDRip 720p] DVO (Культура) + MVO (ОРТ)+DVO (DVDR5) + MVO \"Домашний\" + Original + Sub Rus, Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-08T11:11:49Z"
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796706138,
-  "updatedAt": "2026-12-08T04:59:48Z",
+  "revision": 1796728402,
+  "updatedAt": "2026-12-08T11:13:21Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,123 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt36475261",
+      "ids": [
+        "tt36475261"
+      ],
+      "imdbId": "tt36475261",
+      "name": "Гордость и предубеждение",
+      "type": "series",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/23b321e64cfc39427895c9d38ea90d0f6931d3ed65a18f6b4313efc123611f9a.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/88c465d99cd6441d88be3960c01c2d99634a41ea3a80f76e385d199652e9e7ab.jpg",
+      "description": "британский сериал",
+      "originalName": "Pride and Prejudice",
+      "aliases": [
+        "Гордость и предубеждение",
+        "Pride and Prejudice"
+      ],
+      "genres": [
+        "Драма",
+        "Мелодрама"
+      ],
+      "imdbRating": "",
+      "runtime": "53 мин",
+      "card": "cards/b2be4c65d0c66a2e27adf692bdfcffe650a82b1c50b243f2d50290176c9fdf90.json",
+      "sha256": "b2be4c65d0c66a2e27adf692bdfcffe650a82b1c50b243f2d50290176c9fdf90",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt15203646",
+      "ids": [
+        "tt15203646"
+      ],
+      "imdbId": "tt15203646",
+      "name": "Плохая обезьяна",
+      "type": "series",
+      "year": "2024",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3d9d4ed600144fc15eaaa7aefc4d94edc0a7b397f30f01b811e783dbc2dfc723.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cfd470f5236825b3872902ae9f19c59c01150e79717898acbd2841917299776c.jpg",
+      "description": "Неподалеку от Ки-Уэста в Южной Флориде турист выуживает из океана мужскую руку с непристойно выставленным средним пальцем. Вскоре она оказывается в распоряжении Эндрю Йенси — полицейского, сосланного в Ки-Уэст из Майами, а теперь и тут временно отстраненного от службы. Никто не хочет заниматься к…",
+      "originalName": "Bad Monkey",
+      "aliases": [
+        "Плохая обезьяна",
+        "Bad Monkey"
+      ],
+      "genres": [
+        "Комедия",
+        "Криминал",
+        "Драма"
+      ],
+      "imdbRating": "7.4",
+      "runtime": "46 мин",
+      "card": "cards/2a358577c04513995acc541654f107652193fd297dbefd84f9df5965eeac0a32.json",
+      "sha256": "2a358577c04513995acc541654f107652193fd297dbefd84f9df5965eeac0a32",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt1595366",
+      "ids": [
+        "tt1595366"
+      ],
+      "imdbId": "tt1595366",
+      "name": "О чём говорят мужчины",
+      "type": "movie",
+      "year": "2010",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c0e95f915a8aa5e528dbaa5bcbfa33615e6e69f371a908d16bb1e3c538850096.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/698802c4fadb75085439f83c377de9bd0c4162f9179f4286a780ceabf7c2135a.jpg",
+      "description": "О чем говорят мужчины? Конечно, о женщинах. Нет, еще о работе, о деньгах, о машинах, о футболе,… но в основном, все-таки, о женщинах. А уж если у них впереди два дня, которые они, вырвавшись из офисов и семей, уехав от всех забот и обязательств, проведут в дороге – два дня, насыщенные событиями и…",
+      "originalName": "What Men Talk About",
+      "aliases": [
+        "О чём говорят мужчины",
+        "What Men Talk About"
+      ],
+      "genres": [
+        "Приключения",
+        "Комедия"
+      ],
+      "imdbRating": "7.5",
+      "runtime": "93 мин",
+      "card": "cards/5234b967b824eb1ade9bdf8db9ad0f505eb80cccc2bad33b10505a63e6439d81.json",
+      "sha256": "5234b967b824eb1ade9bdf8db9ad0f505eb80cccc2bad33b10505a63e6439d81",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0414387",
+      "ids": [
+        "tt0414387"
+      ],
+      "imdbId": "tt0414387",
+      "name": "Гордость и предубеждение",
+      "type": "movie",
+      "year": "2005",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e254e479b2f17ed2767d07036d424a98244a93011ac76a9b3533cdfbb909ca22.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1232c2765b782776254f057b8c8e04d1fafde571bd98c0e8738dfa210391bb04.jpg",
+      "description": "Англия, конец XVIII века. Родители пятерых сестер Беннет озабочены тем, чтобы удачно выдать дочерей замуж. И потому размеренная жизнь солидного семейства переворачивается вверх дном, когда по соседству появляется молодой джентльмен - мистер Бингли... \r\n\r\nСамо собой, среди друзей нового соседа ока…",
+      "originalName": "Pride & Prejudice",
+      "aliases": [
+        "Гордость и предубеждение",
+        "Pride & Prejudice"
+      ],
+      "genres": [
+        "Драма",
+        "Мелодрама"
+      ],
+      "imdbRating": "7.8",
+      "runtime": "128 мин",
+      "card": "cards/b48a35be048e4ecab38990fe6497e33aea3c2b1f3cd03712a45e6eafce23bd4b.json",
+      "sha256": "b48a35be048e4ecab38990fe6497e33aea3c2b1f3cd03712a45e6eafce23bd4b",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt35538033",
       "ids": [
@@ -65,8 +182,8 @@
       ],
       "imdbRating": "7.5",
       "runtime": "109 мин",
-      "card": "cards/6f701cbc685a5885929c7da3fb7ab84f674c105f38d11cd6fce2a248b3de7205.json",
-      "sha256": "6f701cbc685a5885929c7da3fb7ab84f674c105f38d11cd6fce2a248b3de7205",
+      "card": "cards/a66820e181d50b5dadd7ded792f7e2fec6e5e9e5445507b4a3534be6a0b54cd9.json",
+      "sha256": "a66820e181d50b5dadd7ded792f7e2fec6e5e9e5445507b4a3534be6a0b54cd9",
       "localized": true,
       "provider": "github"
     },
@@ -3448,8 +3565,8 @@
       ],
       "imdbRating": "8.4",
       "runtime": "46 мин",
-      "card": "cards/079fe8e5f71cdbc755c60c14b3771c92266865624baa797e7e630a6bc82b657f.json",
-      "sha256": "079fe8e5f71cdbc755c60c14b3771c92266865624baa797e7e630a6bc82b657f",
+      "card": "cards/fbe91f72d4806ba1ffbec4122d8cf80dc7183310e26c18394c1dad5a83c814b4.json",
+      "sha256": "fbe91f72d4806ba1ffbec4122d8cf80dc7183310e26c18394c1dad5a83c814b4",
       "localized": true,
       "provider": "github"
     },
@@ -3655,8 +3772,8 @@
       ],
       "imdbRating": "8.7",
       "runtime": "43 мин",
-      "card": "cards/33912c691d30a11a4cd86380e2b62fadda20a6dbbb2f5f9430867fc20e2453c8.json",
-      "sha256": "33912c691d30a11a4cd86380e2b62fadda20a6dbbb2f5f9430867fc20e2453c8",
+      "card": "cards/c3263e23a84c8d94f0382de11c591d800fe70266866cf808a6fbd95fa89eda27.json",
+      "sha256": "c3263e23a84c8d94f0382de11c591d800fe70266866cf808a6fbd95fa89eda27",
       "localized": true,
       "provider": "github"
     },
@@ -5079,8 +5196,8 @@
       ],
       "genres": [],
       "imdbRating": "6.2",
-      "card": "cards/79490b7f8fde8dee6c64c8b4d3127adc95c7f44217f00d65452cba29269b506a.json",
-      "sha256": "79490b7f8fde8dee6c64c8b4d3127adc95c7f44217f00d65452cba29269b506a",
+      "card": "cards/b716c7ba21cb04ec8f4a69c83389b5fb7a17de0559c69868531895129891aa72.json",
+      "sha256": "b716c7ba21cb04ec8f4a69c83389b5fb7a17de0559c69868531895129891aa72",
       "localized": true,
       "provider": "github"
     }
