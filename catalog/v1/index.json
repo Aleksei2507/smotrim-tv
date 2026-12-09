@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796788145,
-  "updatedAt": "2026-12-09T03:45:39Z",
+  "revision": 1796817375,
+  "updatedAt": "2026-12-09T11:56:13Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,241 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt14379784",
+      "ids": [
+        "tt14379784"
+      ],
+      "imdbId": "tt14379784",
+      "name": "Час дьявола",
+      "type": "series",
+      "year": "2022",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/d344b583a9808b87100193b5b5b11da71c6a76a9dd57cb91aa815615c283831d.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0c5109c9b21b75cc7d7014fadfa843416a5e06e78d2900e1ab808de60d12c25f.jpg",
+      "description": "Жизнь матери-одиночки Люси полна проблем: ее замкнутый восьмилетний сын не испытывает эмоций, дом, в котором они живут, кажется, высасывает силы из своих обитателей, а сама Люси каждую ночь просыпается в одно и то же время от кошмарных видений.",
+      "originalName": "The Devil's Hour",
+      "aliases": [
+        "Час дьявола",
+        "The Devil's Hour"
+      ],
+      "genres": [
+        "Драма",
+        "Детектив",
+        "Фантастика"
+      ],
+      "imdbRating": "7.6",
+      "runtime": "60 мин",
+      "card": "cards/7bbd6a01231d24bd51048032fb104c912cd152f2744d9c67b528b12821235723.json",
+      "sha256": "7bbd6a01231d24bd51048032fb104c912cd152f2744d9c67b528b12821235723",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0104431",
+      "ids": [
+        "tt0104431"
+      ],
+      "imdbId": "tt0104431",
+      "name": "Один дома 2: Затерянный в Нью-Йорке",
+      "type": "movie",
+      "year": "1992",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a0f2259d99de6b41872b5f500561ea9ffb985f1aaf6c3d0693771c0eb140619c.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/792abc491feb8dbd9454e1734d53ad1986e55b44068e5d91cf6b279a9855bfc8.jpg",
+      "description": "Самый маленький герой Америки устраивает большой переполох в Нью-Йорке! Кевин МакКалистер вернулся! Но теперь он один не дома, а в Нью-Йорке и у него достаточно денег и кредитных карточек, чтобы превратить Большое Яблоко в собственную площадку для игр.\n\nНо, как всегда, Кевину не суждено быть долг…",
+      "originalName": "Home Alone 2: Lost in New York",
+      "aliases": [
+        "Один дома 2: Затерянный в Нью-Йорке",
+        "Home Alone 2: Lost in New York"
+      ],
+      "genres": [
+        "Приключения",
+        "Комедия",
+        "Криминал"
+      ],
+      "imdbRating": "6.9",
+      "runtime": "120 мин",
+      "card": "cards/b3d0737a1ee0bdcd72140b443307363faf2c46ba83e6159c4ac23dcaad2efa1f.json",
+      "sha256": "b3d0737a1ee0bdcd72140b443307363faf2c46ba83e6159c4ac23dcaad2efa1f",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0095016",
+      "ids": [
+        "tt0095016"
+      ],
+      "imdbId": "tt0095016",
+      "name": "Крепкий орешек",
+      "type": "movie",
+      "year": "1988",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/332b162208d865675fd1a77313527d37669f9d2935999e65bac4c0e4ada71387.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/35ec9e494f2b2fd9c646b9488cbb2ce04aa26aee3d02c77e8e5b4a74c1ef161c.jpg",
+      "description": "В суперсовременном небоскребе Лос-Анджелеса полицейский Джон Макклейн ведет смертельную схватку с бандой политических террористов, взявших в заложники два десятка человек, в число которых попадает и его жена. Началось все с того, что парень приехал в город к жене, оказался на рождественском прием…",
+      "originalName": "Die Hard",
+      "aliases": [
+        "Крепкий орешек",
+        "Die Hard"
+      ],
+      "genres": [
+        "Боевик",
+        "Триллер"
+      ],
+      "imdbRating": "8.2",
+      "runtime": "132 мин",
+      "card": "cards/c03900b6920ad0f1f71e16c5b721bb14017451a03846327ee89aff55b6a75c6f.json",
+      "sha256": "c03900b6920ad0f1f71e16c5b721bb14017451a03846327ee89aff55b6a75c6f",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt9140554",
+      "ids": [
+        "tt9140554"
+      ],
+      "imdbId": "tt9140554",
+      "name": "Локи",
+      "type": "series",
+      "year": "2021",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3ff126aedf68417094c4b1d472fdb330ee387b1b0afe06824133147181dbbee8.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2288c5907ba8d9f978ad68fdb1d2e91d71b1e6e0428b87ccdfb2f0cf096cefab.jpg",
+      "description": "Локи попадает в таинственную организацию «Управление временными изменениями» после того, как он украл Тессеракт, и путешествует во времени, меняя историю.",
+      "originalName": "Loki",
+      "aliases": [
+        "Локи",
+        "Loki"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Фэнтези"
+      ],
+      "imdbRating": "8.2",
+      "runtime": "49 мин",
+      "card": "cards/fe0b27054d0187c7a52dff2a91a79500af18b6baaf706bda6ce1b10b01412b28.json",
+      "sha256": "fe0b27054d0187c7a52dff2a91a79500af18b6baaf706bda6ce1b10b01412b28",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt4655480",
+      "ids": [
+        "tt4655480"
+      ],
+      "imdbId": "tt4655480",
+      "name": "Медики Чикаго",
+      "type": "series",
+      "year": "2015",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ea60468484fa8b1573cdddf11a103fcc30c5f1eafabd56bf9595ac1a6d078da2.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c6953efef673756f8eb21d39392b0ee7f8fbcd33d57091df2a68a87f90d6562c.jpg",
+      "description": "Сериал рассказывает о команде врачей, работающих в чикагской больнице. Каждый день им приходится работать в полном хаосе и разбираться с уникальными случаями.",
+      "originalName": "Chicago Med",
+      "aliases": [
+        "Медики Чикаго",
+        "Chicago Med"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "imdbRating": "7.6",
+      "runtime": "44 мин",
+      "card": "cards/863ac7f8f7bb23846633ae1c113cf87f89be9c9a2360c110f80efa7d20a4e703.json",
+      "sha256": "863ac7f8f7bb23846633ae1c113cf87f89be9c9a2360c110f80efa7d20a4e703",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0104940",
+      "ids": [
+        "tt0104940"
+      ],
+      "imdbId": "tt0104940",
+      "name": "Рождественская сказка Маппетов",
+      "type": "movie",
+      "year": "1992",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4a03fc813af9ff21899bac1b462bc5dad3e2a86a21b10e9cdacc93bdf154bc50.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3ad73825c084b35003c2f2910ffe34ca15516a61aef624d414ef690e50f2f0bc.jpg",
+      "description": "Знаменитая история о скупом и черством Эбенизере Скрудже. Но здесь почти все роли играют знаменитые персонажи Маппет-шоу. Однажды рождественской ночью дядюшке Скруджу являются Дух Прошлых Лет, Дух Нынешних Святок и Дух Будущих Святок, которые заставляют его по-другому взглянуть на свою жизнь.",
+      "originalName": "The Muppet Christmas Carol",
+      "aliases": [
+        "Рождественская сказка Маппетов",
+        "The Muppet Christmas Carol"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Семейный"
+      ],
+      "imdbRating": "7.8",
+      "runtime": "86 мин",
+      "card": "cards/c6e6abecc7ed8f6e047e62dbd4bc278977ba71d695861ffec3de2ced2181cbc7.json",
+      "sha256": "c6e6abecc7ed8f6e047e62dbd4bc278977ba71d695861ffec3de2ced2181cbc7",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt6304162",
+      "ids": [
+        "tt6304162"
+      ],
+      "imdbId": "tt6304162",
+      "name": "Нелюбовь",
+      "type": "movie",
+      "year": "2017",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/db4b492c364264c305c89511e0043d3a922579f8d2a7c12f4b793b27f0f5b7bf.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9d106afd6325156a02ab157f01e7248d945b226c95ed31dd5c2c01fd03364687.jpg",
+      "description": "Московская семья переживает мучительный развод. Женя и Борис – ещё супруги, но каждый из них уже фактически начал новую главу жизни, и потому им не терпится покончить с формальностями и развестись. В череде конфликтов и бесконечных взаимных претензий Женя и Борис пренебрегают своим единственным р…",
+      "originalName": "Loveless",
+      "aliases": [
+        "Нелюбовь",
+        "Loveless"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "imdbRating": "7.6",
+      "runtime": "122 мин",
+      "card": "cards/a0242390752cf7a55126ca0d5963536db1d1c6194d08d64c2d5acd67ea019c47.json",
+      "sha256": "a0242390752cf7a55126ca0d5963536db1d1c6194d08d64c2d5acd67ea019c47",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt3072482",
+      "ids": [
+        "tt3072482"
+      ],
+      "imdbId": "tt3072482",
+      "name": "Хардкор",
+      "type": "movie",
+      "year": "2015",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/33a60da522e2863133ca0b552323ed74c6664b6f7e63e32fc6cbb3bcb855afb5.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c90150afc2371dc7a05150a1767dd8930298d3638185864f61a25014f32c9616.jpg",
+      "description": "Прекрасная супружеская жизнь с очаровательной Эстель – это всё, что помнит Генри после того, как просыпается в научной лаборатории, где его приводит в чувства собственная жена. Но супругу тут же похищают, и ничего непонимающий Генри бросается преследовать монстра Акана, который украл его жену.\n\nР…",
+      "originalName": "Hardcore Henry",
+      "aliases": [
+        "Хардкор",
+        "Hardcore Henry"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Фантастика"
+      ],
+      "imdbRating": "6.7",
+      "runtime": "97 мин",
+      "card": "cards/127ef4d275b1f80b8adbe3a0c17366211c1ac8b76cf2b69c1b374fc1af3b1547.json",
+      "sha256": "127ef4d275b1f80b8adbe3a0c17366211c1ac8b76cf2b69c1b374fc1af3b1547",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt36475261",
       "ids": [
@@ -64,8 +299,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "46 мин",
-      "card": "cards/2a358577c04513995acc541654f107652193fd297dbefd84f9df5965eeac0a32.json",
-      "sha256": "2a358577c04513995acc541654f107652193fd297dbefd84f9df5965eeac0a32",
+      "card": "cards/b0ccbdca3f9c361bd4a5d522247800acc63578bc6e6e9a534c78d1d7695dd130.json",
+      "sha256": "b0ccbdca3f9c361bd4a5d522247800acc63578bc6e6e9a534c78d1d7695dd130",
       "localized": true,
       "provider": "github"
     },
@@ -84,8 +319,7 @@
       "description": "О чем говорят мужчины? Конечно, о женщинах. Нет, еще о работе, о деньгах, о машинах, о футболе,… но в основном, все-таки, о женщинах. А уж если у них впереди два дня, которые они, вырвавшись из офисов и семей, уехав от всех забот и обязательств, проведут в дороге – два дня, насыщенные событиями и…",
       "originalName": "What Men Talk About",
       "aliases": [
-        "О чём говорят мужчины",
-        "What Men Talk About"
+        "О чём говорят мужчины"
       ],
       "genres": [
         "Приключения",
@@ -93,8 +327,8 @@
       ],
       "imdbRating": "7.5",
       "runtime": "93 мин",
-      "card": "cards/5234b967b824eb1ade9bdf8db9ad0f505eb80cccc2bad33b10505a63e6439d81.json",
-      "sha256": "5234b967b824eb1ade9bdf8db9ad0f505eb80cccc2bad33b10505a63e6439d81",
+      "card": "cards/67945cee2f66af537f45e314a2bd0a33b003908f55452eacd8ca9498828f220c.json",
+      "sha256": "67945cee2f66af537f45e314a2bd0a33b003908f55452eacd8ca9498828f220c",
       "localized": true,
       "provider": "github"
     },
@@ -122,8 +356,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "128 мин",
-      "card": "cards/b48a35be048e4ecab38990fe6497e33aea3c2b1f3cd03712a45e6eafce23bd4b.json",
-      "sha256": "b48a35be048e4ecab38990fe6497e33aea3c2b1f3cd03712a45e6eafce23bd4b",
+      "card": "cards/d8df3e5edab7befd2bae1f20094eb98b5c3da18793ac4949f56b0fa0304d1c49.json",
+      "sha256": "d8df3e5edab7befd2bae1f20094eb98b5c3da18793ac4949f56b0fa0304d1c49",
       "localized": true,
       "provider": "github"
     },
@@ -4161,8 +4395,8 @@
       ],
       "imdbRating": "6.6",
       "runtime": "41 мин",
-      "card": "cards/15b152f0f3c884e477d3a668d61324bb541cfab271d2276de3d409184a870313.json",
-      "sha256": "15b152f0f3c884e477d3a668d61324bb541cfab271d2276de3d409184a870313",
+      "card": "cards/d886b2ad22323a10d6fb06d07a36a44ce96f584765f2428840b3f6a4af330a35.json",
+      "sha256": "d886b2ad22323a10d6fb06d07a36a44ce96f584765f2428840b3f6a4af330a35",
       "localized": true,
       "provider": "github"
     },

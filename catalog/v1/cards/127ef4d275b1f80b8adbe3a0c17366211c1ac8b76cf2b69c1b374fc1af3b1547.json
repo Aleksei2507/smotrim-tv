@@ -1,0 +1,97 @@
+{
+  "id": "tt3072482",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/33a60da522e2863133ca0b552323ed74c6664b6f7e63e32fc6cbb3bcb855afb5.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c90150afc2371dc7a05150a1767dd8930298d3638185864f61a25014f32c9616.jpg",
+  "genres": [
+    "Боевик",
+    "Приключения",
+    "Фантастика"
+  ],
+  "runtime": "97 мин",
+  "imdbRating": "6.7",
+  "releaseInfo": "2016",
+  "trailers": [
+    {
+      "source": "4JVgQzBG5Ho",
+      "type": "Trailer"
+    },
+    {
+      "source": "96EChBYVFhU",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Хардкор",
+  "description": "Прекрасная супружеская жизнь с очаровательной Эстель – это всё, что помнит Генри после того, как просыпается в научной лаборатории, где его приводит в чувства собственная жена. Но супругу тут же похищают, и ничего непонимающий Генри бросается преследовать монстра Акана, который украл его жену.\n\nРади достижения цели Генри готов на многое. Но позже оказывается, что не только он один является врагом Акана, у некоего Джимми свои планы на злодея. Теперь вместе ребятам предстоит спасти Эстель и даже сражаться с армией киборгов.",
+  "aliases": [
+    "Хардкор",
+    "Hardcore Henry"
+  ],
+  "kpId": 778218,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt3072482.json",
+    "https://www.kinopoisk.ru/film/778218/"
+  ],
+  "year": "2015",
+  "imdbId": "tt3072482",
+  "ids": [
+    "tt3072482"
+  ],
+  "originalName": "Hardcore Henry",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-09T11:56:13Z",
+  "sources": [
+    {
+      "title": "Хардкор / Hardcore Henry / 2015 / ДБ / BDRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:B247C3B09F91B261F5F6BA319EE9EFC599895E91",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 13904956620,
+      "size": "12.95 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Хардкор / Hardcore Henry / 2015 / ДБ / BDRip (1080p)"
+    },
+    {
+      "title": "Хардкор / Hardcore Henry / 2015 / ДБ, АП (Киреев) / Blu-Ray Remux (1080p)",
+      "magnet": "magnet:?xt=urn:btih:1799FDF0E8D138ACA662314F836CE1CBD62F655D",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 31428423188,
+      "size": "29.27 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Хардкор / Hardcore Henry / 2015 / ДБ, АП (Киреев) / Blu-Ray Remux (1080p)"
+    },
+    {
+      "title": "Хардкор / Hardcore Henry (2015) BDRip 720p | iTunes",
+      "magnet": "magnet:?xt=urn:btih:06b8048e1908429dec5dac435428d1a54c430b9f&dn=Hardcore.Henry.2015.BDRip.720p.mkv&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · megapeer",
+      "bytes": 4337916968,
+      "size": "4.04 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Хардкор / Hardcore Henry (2015) BDRip 720p | iTunes"
+    },
+    {
+      "title": "Хардкор / Hardcore Henry / 2015 / АП (Пучков) / WEBRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:FD20BBE564977815EFEE4BDB0A3507A815DF3CE0",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 3382286745,
+      "size": "3.15 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Хардкор / Hardcore Henry / 2015 / АП (Пучков) / WEBRip (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-09T11:54:45Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt3072482/img",
+    "background": "https://images.metahub.space/background/medium/tt3072482/img"
+  }
+}

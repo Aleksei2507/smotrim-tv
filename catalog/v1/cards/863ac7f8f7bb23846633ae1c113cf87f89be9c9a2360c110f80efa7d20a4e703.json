@@ -1,0 +1,2118 @@
+{
+  "id": "tt4655480",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ea60468484fa8b1573cdddf11a103fcc30c5f1eafabd56bf9595ac1a6d078da2.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c6953efef673756f8eb21d39392b0ee7f8fbcd33d57091df2a68a87f90d6562c.jpg",
+  "genres": [
+    "Драма"
+  ],
+  "runtime": "44 мин",
+  "imdbRating": "7.6",
+  "releaseInfo": "2015–",
+  "trailers": [
+    {
+      "source": "U2NZ7G02e40",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Медики Чикаго",
+  "description": "Сериал рассказывает о команде врачей, работающих в чикагской больнице. Каждый день им приходится работать в полном хаосе и разбираться с уникальными случаями.",
+  "aliases": [
+    "Медики Чикаго",
+    "Chicago Med"
+  ],
+  "kpId": 913425,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt4655480.json",
+    "https://www.kinopoisk.ru/film/913425/"
+  ],
+  "year": "2015",
+  "imdbId": "tt4655480",
+  "ids": [
+    "tt4655480"
+  ],
+  "originalName": "Chicago Med",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-09T11:56:13Z",
+  "videos": [
+    {
+      "id": "tt4655480:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2015-11-17"
+    },
+    {
+      "id": "tt4655480:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2015-11-24"
+    },
+    {
+      "id": "tt4655480:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2015-12-01"
+    },
+    {
+      "id": "tt4655480:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2015-12-08"
+    },
+    {
+      "id": "tt4655480:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2016-01-05"
+    },
+    {
+      "id": "tt4655480:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2016-01-19"
+    },
+    {
+      "id": "tt4655480:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2016-01-26"
+    },
+    {
+      "id": "tt4655480:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2016-02-02"
+    },
+    {
+      "id": "tt4655480:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2016-02-09"
+    },
+    {
+      "id": "tt4655480:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2016-02-16"
+    },
+    {
+      "id": "tt4655480:1:11",
+      "season": 1,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2016-02-23"
+    },
+    {
+      "id": "tt4655480:1:12",
+      "season": 1,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2016-03-29"
+    },
+    {
+      "id": "tt4655480:1:13",
+      "season": 1,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2016-04-05"
+    },
+    {
+      "id": "tt4655480:1:14",
+      "season": 1,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2016-04-19"
+    },
+    {
+      "id": "tt4655480:1:15",
+      "season": 1,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2016-04-26"
+    },
+    {
+      "id": "tt4655480:1:16",
+      "season": 1,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2016-05-03"
+    },
+    {
+      "id": "tt4655480:1:17",
+      "season": 1,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2016-05-10"
+    },
+    {
+      "id": "tt4655480:1:18",
+      "season": 1,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2016-05-17"
+    },
+    {
+      "id": "tt4655480:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2016-09-22"
+    },
+    {
+      "id": "tt4655480:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2016-09-29"
+    },
+    {
+      "id": "tt4655480:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2016-10-06"
+    },
+    {
+      "id": "tt4655480:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2016-10-13"
+    },
+    {
+      "id": "tt4655480:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2016-10-20"
+    },
+    {
+      "id": "tt4655480:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2016-10-27"
+    },
+    {
+      "id": "tt4655480:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2016-11-03"
+    },
+    {
+      "id": "tt4655480:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2016-11-10"
+    },
+    {
+      "id": "tt4655480:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2017-01-05"
+    },
+    {
+      "id": "tt4655480:2:10",
+      "season": 2,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2017-01-12"
+    },
+    {
+      "id": "tt4655480:2:11",
+      "season": 2,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2017-01-19"
+    },
+    {
+      "id": "tt4655480:2:12",
+      "season": 2,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2017-02-02"
+    },
+    {
+      "id": "tt4655480:2:13",
+      "season": 2,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2017-02-09"
+    },
+    {
+      "id": "tt4655480:2:14",
+      "season": 2,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2017-02-16"
+    },
+    {
+      "id": "tt4655480:2:15",
+      "season": 2,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2017-03-02"
+    },
+    {
+      "id": "tt4655480:2:16",
+      "season": 2,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2017-03-09"
+    },
+    {
+      "id": "tt4655480:2:17",
+      "season": 2,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2017-03-16"
+    },
+    {
+      "id": "tt4655480:2:18",
+      "season": 2,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2017-03-30"
+    },
+    {
+      "id": "tt4655480:2:19",
+      "season": 2,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2017-04-06"
+    },
+    {
+      "id": "tt4655480:2:20",
+      "season": 2,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2017-04-13"
+    },
+    {
+      "id": "tt4655480:2:21",
+      "season": 2,
+      "episode": 21,
+      "title": "Серия 21",
+      "description": "",
+      "released": "2017-04-27"
+    },
+    {
+      "id": "tt4655480:2:22",
+      "season": 2,
+      "episode": 22,
+      "title": "Серия 22",
+      "description": "",
+      "released": "2017-05-04"
+    },
+    {
+      "id": "tt4655480:2:23",
+      "season": 2,
+      "episode": 23,
+      "title": "Серия 23",
+      "description": "",
+      "released": "2017-05-11"
+    },
+    {
+      "id": "tt4655480:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2017-11-21"
+    },
+    {
+      "id": "tt4655480:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2017-11-28"
+    },
+    {
+      "id": "tt4655480:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2017-12-05"
+    },
+    {
+      "id": "tt4655480:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2017-12-12"
+    },
+    {
+      "id": "tt4655480:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2018-01-02"
+    },
+    {
+      "id": "tt4655480:3:6",
+      "season": 3,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2018-01-09"
+    },
+    {
+      "id": "tt4655480:3:7",
+      "season": 3,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2018-01-16"
+    },
+    {
+      "id": "tt4655480:3:8",
+      "season": 3,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2018-01-23"
+    },
+    {
+      "id": "tt4655480:3:9",
+      "season": 3,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2018-02-06"
+    },
+    {
+      "id": "tt4655480:3:10",
+      "season": 3,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2018-02-27"
+    },
+    {
+      "id": "tt4655480:3:11",
+      "season": 3,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2018-03-06"
+    },
+    {
+      "id": "tt4655480:3:12",
+      "season": 3,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2018-03-20"
+    },
+    {
+      "id": "tt4655480:3:13",
+      "season": 3,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2018-03-27"
+    },
+    {
+      "id": "tt4655480:3:14",
+      "season": 3,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2018-04-03"
+    },
+    {
+      "id": "tt4655480:3:15",
+      "season": 3,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2018-04-10"
+    },
+    {
+      "id": "tt4655480:3:16",
+      "season": 3,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2018-04-17"
+    },
+    {
+      "id": "tt4655480:3:17",
+      "season": 3,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2018-04-24"
+    },
+    {
+      "id": "tt4655480:3:18",
+      "season": 3,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2018-05-01"
+    },
+    {
+      "id": "tt4655480:3:19",
+      "season": 3,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2018-05-08"
+    },
+    {
+      "id": "tt4655480:3:20",
+      "season": 3,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2018-05-15"
+    },
+    {
+      "id": "tt4655480:4:1",
+      "season": 4,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2018-09-26"
+    },
+    {
+      "id": "tt4655480:4:2",
+      "season": 4,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2018-10-03"
+    },
+    {
+      "id": "tt4655480:4:3",
+      "season": 4,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2018-10-10"
+    },
+    {
+      "id": "tt4655480:4:4",
+      "season": 4,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2018-10-17"
+    },
+    {
+      "id": "tt4655480:4:5",
+      "season": 4,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2018-10-24"
+    },
+    {
+      "id": "tt4655480:4:6",
+      "season": 4,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2018-10-31"
+    },
+    {
+      "id": "tt4655480:4:7",
+      "season": 4,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2018-11-07"
+    },
+    {
+      "id": "tt4655480:4:8",
+      "season": 4,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2018-11-14"
+    },
+    {
+      "id": "tt4655480:4:9",
+      "season": 4,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2018-12-05"
+    },
+    {
+      "id": "tt4655480:4:10",
+      "season": 4,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2019-01-09"
+    },
+    {
+      "id": "tt4655480:4:11",
+      "season": 4,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2019-01-16"
+    },
+    {
+      "id": "tt4655480:4:12",
+      "season": 4,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2019-01-23"
+    },
+    {
+      "id": "tt4655480:4:13",
+      "season": 4,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2019-02-06"
+    },
+    {
+      "id": "tt4655480:4:14",
+      "season": 4,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2019-02-13"
+    },
+    {
+      "id": "tt4655480:4:15",
+      "season": 4,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2019-02-20"
+    },
+    {
+      "id": "tt4655480:4:16",
+      "season": 4,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2019-02-27"
+    },
+    {
+      "id": "tt4655480:4:17",
+      "season": 4,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2019-03-27"
+    },
+    {
+      "id": "tt4655480:4:18",
+      "season": 4,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2019-04-03"
+    },
+    {
+      "id": "tt4655480:4:19",
+      "season": 4,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2019-04-24"
+    },
+    {
+      "id": "tt4655480:4:20",
+      "season": 4,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2019-05-08"
+    },
+    {
+      "id": "tt4655480:4:21",
+      "season": 4,
+      "episode": 21,
+      "title": "Серия 21",
+      "description": "",
+      "released": "2019-05-15"
+    },
+    {
+      "id": "tt4655480:4:22",
+      "season": 4,
+      "episode": 22,
+      "title": "Серия 22",
+      "description": "",
+      "released": "2019-05-22"
+    },
+    {
+      "id": "tt4655480:5:1",
+      "season": 5,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2019-09-25"
+    },
+    {
+      "id": "tt4655480:5:2",
+      "season": 5,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2019-10-02"
+    },
+    {
+      "id": "tt4655480:5:3",
+      "season": 5,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2019-10-09"
+    },
+    {
+      "id": "tt4655480:5:4",
+      "season": 5,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2019-10-16"
+    },
+    {
+      "id": "tt4655480:5:5",
+      "season": 5,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2019-10-23"
+    },
+    {
+      "id": "tt4655480:5:6",
+      "season": 5,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2019-10-30"
+    },
+    {
+      "id": "tt4655480:5:7",
+      "season": 5,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2019-11-06"
+    },
+    {
+      "id": "tt4655480:5:8",
+      "season": 5,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2019-11-13"
+    },
+    {
+      "id": "tt4655480:5:9",
+      "season": 5,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2019-11-20"
+    },
+    {
+      "id": "tt4655480:5:10",
+      "season": 5,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2020-01-08"
+    },
+    {
+      "id": "tt4655480:5:11",
+      "season": 5,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2020-01-15"
+    },
+    {
+      "id": "tt4655480:5:12",
+      "season": 5,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2020-01-22"
+    },
+    {
+      "id": "tt4655480:5:13",
+      "season": 5,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2020-02-05"
+    },
+    {
+      "id": "tt4655480:5:14",
+      "season": 5,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2020-02-12"
+    },
+    {
+      "id": "tt4655480:5:15",
+      "season": 5,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2020-02-26"
+    },
+    {
+      "id": "tt4655480:5:16",
+      "season": 5,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2020-03-04"
+    },
+    {
+      "id": "tt4655480:5:17",
+      "season": 5,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2020-03-18"
+    },
+    {
+      "id": "tt4655480:5:18",
+      "season": 5,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2020-03-25"
+    },
+    {
+      "id": "tt4655480:5:19",
+      "season": 5,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2020-04-08"
+    },
+    {
+      "id": "tt4655480:5:20",
+      "season": 5,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2020-04-15"
+    },
+    {
+      "id": "tt4655480:6:1",
+      "season": 6,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2020-11-11"
+    },
+    {
+      "id": "tt4655480:6:2",
+      "season": 6,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2020-11-18"
+    },
+    {
+      "id": "tt4655480:6:3",
+      "season": 6,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2021-01-13"
+    },
+    {
+      "id": "tt4655480:6:4",
+      "season": 6,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2021-01-27"
+    },
+    {
+      "id": "tt4655480:6:5",
+      "season": 6,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2021-02-03"
+    },
+    {
+      "id": "tt4655480:6:6",
+      "season": 6,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2021-02-10"
+    },
+    {
+      "id": "tt4655480:6:7",
+      "season": 6,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2021-02-17"
+    },
+    {
+      "id": "tt4655480:6:8",
+      "season": 6,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2021-03-10"
+    },
+    {
+      "id": "tt4655480:6:9",
+      "season": 6,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2021-03-17"
+    },
+    {
+      "id": "tt4655480:6:10",
+      "season": 6,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2021-03-31"
+    },
+    {
+      "id": "tt4655480:6:11",
+      "season": 6,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2021-04-07"
+    },
+    {
+      "id": "tt4655480:6:12",
+      "season": 6,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2021-04-21"
+    },
+    {
+      "id": "tt4655480:6:13",
+      "season": 6,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2021-05-05"
+    },
+    {
+      "id": "tt4655480:6:14",
+      "season": 6,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2021-05-12"
+    },
+    {
+      "id": "tt4655480:6:15",
+      "season": 6,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2021-05-19"
+    },
+    {
+      "id": "tt4655480:6:16",
+      "season": 6,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2021-05-26"
+    },
+    {
+      "id": "tt4655480:7:1",
+      "season": 7,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2021-09-22"
+    },
+    {
+      "id": "tt4655480:7:2",
+      "season": 7,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2021-09-29"
+    },
+    {
+      "id": "tt4655480:7:3",
+      "season": 7,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2021-10-06"
+    },
+    {
+      "id": "tt4655480:7:4",
+      "season": 7,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2021-10-13"
+    },
+    {
+      "id": "tt4655480:7:5",
+      "season": 7,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2021-10-20"
+    },
+    {
+      "id": "tt4655480:7:6",
+      "season": 7,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2021-10-27"
+    },
+    {
+      "id": "tt4655480:7:7",
+      "season": 7,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2021-11-03"
+    },
+    {
+      "id": "tt4655480:7:8",
+      "season": 7,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2021-11-10"
+    },
+    {
+      "id": "tt4655480:7:9",
+      "season": 7,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2021-12-08"
+    },
+    {
+      "id": "tt4655480:7:10",
+      "season": 7,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2022-01-05"
+    },
+    {
+      "id": "tt4655480:7:11",
+      "season": 7,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2022-01-12"
+    },
+    {
+      "id": "tt4655480:7:12",
+      "season": 7,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2022-01-19"
+    },
+    {
+      "id": "tt4655480:7:13",
+      "season": 7,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2022-02-23"
+    },
+    {
+      "id": "tt4655480:7:14",
+      "season": 7,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2022-03-02"
+    },
+    {
+      "id": "tt4655480:7:15",
+      "season": 7,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2022-03-09"
+    },
+    {
+      "id": "tt4655480:7:16",
+      "season": 7,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2022-03-16"
+    },
+    {
+      "id": "tt4655480:7:17",
+      "season": 7,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2022-04-06"
+    },
+    {
+      "id": "tt4655480:7:18",
+      "season": 7,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2022-04-13"
+    },
+    {
+      "id": "tt4655480:7:19",
+      "season": 7,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2022-04-20"
+    },
+    {
+      "id": "tt4655480:7:20",
+      "season": 7,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2022-05-11"
+    },
+    {
+      "id": "tt4655480:7:21",
+      "season": 7,
+      "episode": 21,
+      "title": "Серия 21",
+      "description": "",
+      "released": "2022-05-18"
+    },
+    {
+      "id": "tt4655480:7:22",
+      "season": 7,
+      "episode": 22,
+      "title": "Серия 22",
+      "description": "",
+      "released": "2022-05-25"
+    },
+    {
+      "id": "tt4655480:8:1",
+      "season": 8,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2022-01-01"
+    },
+    {
+      "id": "tt4655480:8:2",
+      "season": 8,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2022-01-01"
+    },
+    {
+      "id": "tt4655480:8:3",
+      "season": 8,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2022-01-01"
+    },
+    {
+      "id": "tt4655480:8:4",
+      "season": 8,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2022-01-01"
+    },
+    {
+      "id": "tt4655480:8:5",
+      "season": 8,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2022-01-01"
+    },
+    {
+      "id": "tt4655480:8:6",
+      "season": 8,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2022-11-02"
+    },
+    {
+      "id": "tt4655480:8:7",
+      "season": 8,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2022-01-01"
+    },
+    {
+      "id": "tt4655480:8:8",
+      "season": 8,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2022-01-01"
+    },
+    {
+      "id": "tt4655480:8:9",
+      "season": 8,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2022-12-07"
+    },
+    {
+      "id": "tt4655480:8:10",
+      "season": 8,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2023-01-04"
+    },
+    {
+      "id": "tt4655480:8:11",
+      "season": 8,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2023-01-11"
+    },
+    {
+      "id": "tt4655480:8:12",
+      "season": 8,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2023-01-18"
+    },
+    {
+      "id": "tt4655480:8:13",
+      "season": 8,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2023-02-15"
+    },
+    {
+      "id": "tt4655480:8:14",
+      "season": 8,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2023-02-22"
+    },
+    {
+      "id": "tt4655480:8:15",
+      "season": 8,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2023-03-01"
+    },
+    {
+      "id": "tt4655480:8:16",
+      "season": 8,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2023-03-22"
+    },
+    {
+      "id": "tt4655480:8:17",
+      "season": 8,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2023-03-29"
+    },
+    {
+      "id": "tt4655480:8:18",
+      "season": 8,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2023-04-05"
+    },
+    {
+      "id": "tt4655480:8:19",
+      "season": 8,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2023-05-03"
+    },
+    {
+      "id": "tt4655480:8:20",
+      "season": 8,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2023-05-10"
+    },
+    {
+      "id": "tt4655480:8:21",
+      "season": 8,
+      "episode": 21,
+      "title": "Серия 21",
+      "description": "",
+      "released": "2023-01-01"
+    },
+    {
+      "id": "tt4655480:8:22",
+      "season": 8,
+      "episode": 22,
+      "title": "Серия 22",
+      "description": "",
+      "released": "2023-01-01"
+    },
+    {
+      "id": "tt4655480:9:1",
+      "season": 9,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:2",
+      "season": 9,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:3",
+      "season": 9,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:4",
+      "season": 9,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:5",
+      "season": 9,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:6",
+      "season": 9,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:7",
+      "season": 9,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:8",
+      "season": 9,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:9",
+      "season": 9,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:10",
+      "season": 9,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:11",
+      "season": 9,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:12",
+      "season": 9,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:9:13",
+      "season": 9,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:1",
+      "season": 10,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:2",
+      "season": 10,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:3",
+      "season": 10,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:4",
+      "season": 10,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:5",
+      "season": 10,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:6",
+      "season": 10,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:7",
+      "season": 10,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:8",
+      "season": 10,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt4655480:10:9",
+      "season": 10,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:10",
+      "season": 10,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:11",
+      "season": 10,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:12",
+      "season": 10,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:13",
+      "season": 10,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:14",
+      "season": 10,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:15",
+      "season": 10,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:16",
+      "season": 10,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:17",
+      "season": 10,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:18",
+      "season": 10,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:19",
+      "season": 10,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:20",
+      "season": 10,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:21",
+      "season": 10,
+      "episode": 21,
+      "title": "Серия 21",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:10:22",
+      "season": 10,
+      "episode": 22,
+      "title": "Серия 22",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:11:1",
+      "season": 11,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2025-01-01"
+    },
+    {
+      "id": "tt4655480:11:2",
+      "season": 11,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2025-10-09T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:3",
+      "season": 11,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2025-10-16T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:4",
+      "season": 11,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2025-10-23T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:5",
+      "season": 11,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2025-10-30T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:6",
+      "season": 11,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2025-11-06T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:7",
+      "season": 11,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2025-11-13T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:8",
+      "season": 11,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-01-08T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:9",
+      "season": 11,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2026-01-15T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:10",
+      "season": 11,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2026-01-22T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:11",
+      "season": 11,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2026-01-29T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:12",
+      "season": 11,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2026-02-05T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:13",
+      "season": 11,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2026-03-05T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:14",
+      "season": 11,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2026-03-12T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:15",
+      "season": 11,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2026-03-19T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:16",
+      "season": 11,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2026-04-02T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:17",
+      "season": 11,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2026-04-09T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:18",
+      "season": 11,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2026-04-23T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:19",
+      "season": 11,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2026-04-30T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:20",
+      "season": 11,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2026-05-07T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:11:21",
+      "season": 11,
+      "episode": 21,
+      "title": "Серия 21",
+      "description": "",
+      "released": "2026-05-14T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:1",
+      "season": 12,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-10-08T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:2",
+      "season": 12,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-10-15T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:3",
+      "season": 12,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-10-22T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:4",
+      "season": 12,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-10-29T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:5",
+      "season": 12,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-11-05T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:6",
+      "season": 12,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-11-12T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:7",
+      "season": 12,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2026-11-19T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:8",
+      "season": 12,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-12-10T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:9",
+      "season": 12,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2027-01-07T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:10",
+      "season": 12,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2027-01-14T04:00:00.000Z"
+    },
+    {
+      "id": "tt4655480:12:11",
+      "season": 12,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": null
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    },
+    {
+      "number": 4,
+      "name": "Сезон 4"
+    },
+    {
+      "number": 5,
+      "name": "Сезон 5"
+    },
+    {
+      "number": 6,
+      "name": "Сезон 6"
+    },
+    {
+      "number": 7,
+      "name": "Сезон 7"
+    },
+    {
+      "number": 8,
+      "name": "Сезон 8"
+    },
+    {
+      "number": 9,
+      "name": "Сезон 9"
+    },
+    {
+      "number": 10,
+      "name": "Сезон 10"
+    },
+    {
+      "number": 11,
+      "name": "Сезон 11"
+    },
+    {
+      "number": 12,
+      "name": "Сезон 12"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Медики Чикаго / Chicago Med [1 сезон] (2015-2016) WEB-DL 1080p | BaibaKo",
+      "magnet": "magnet:?xt=urn:btih:3164512806b99e90cfef1d0971c0fce55b40d244&dn=Медики Чикаго.S01.WEB.DL.1080p.BaibaKo&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 33586644254,
+      "size": "31.28 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med [1 сезон] (2015-2016) WEB-DL 1080p | BaibaKo"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 1 / Серии: 1-18 из 18 (Фред Бернер, Майкл Ваксман) [2015, США, Драма, HDTVRip 720p] DVO (Gears Media) + Original",
+      "magnet": "magnet:?xt=urn:btih:24C9D52B2EC3C6444A823F2D70D79BC439206BB6&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 19810536652,
+      "size": "18.45 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 18,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 1 / Серии: 1-18 из 18 (Фред Бернер, Майкл Ваксман) [2015, США, Драма, HDTVRip 720p] DVO (Gears Media) + Original"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 3 / Серии: 1-20 из 20 (Фред Бернер, Майкл Ваксман) [2017, США, Драма, WEB-DL 1080p] MVO (Jaskier) + Original + Sub Eng",
+      "magnet": "magnet:?xt=urn:btih:3FF291B059FA013CB9EC725C73B3EDFF7C29D61E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 46525233233,
+      "size": "43.33 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 3 / Серии: 1-20 из 20 (Фред Бернер, Майкл Ваксман) [2017, США, Драма, WEB-DL 1080p] MVO (Jaskier) + Original + Sub Eng"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 3 / Серии: 1-20 из 20 (Фред Бернер, Майкл Ваксман) [2017, США, Драма, WEB-DL 720p] MVO (Jaskier) + Original + Sub Eng",
+      "magnet": "magnet:?xt=urn:btih:216D6A5170B478A02525F4D2605EFC44F0F9DEBD&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 19660212797,
+      "size": "18.31 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 3 / Серии: 1-20 из 20 (Фред Бернер, Майкл Ваксман) [2017, США, Драма, WEB-DL 720p] MVO (Jaskier) + Original + Sub Eng"
+    },
+    {
+      "title": "Медики Чикаго (3 сезон: 1-20 серии из 20) / Chicago Med / 2017-2018 / ПМ (Baibako) / WEBRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:0C3EBA151EA91A4DF4955527901A6DBB18C1109C",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 29570849832,
+      "size": "27.54 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго (3 сезон: 1-20 серии из 20) / Chicago Med / 2017-2018 / ПМ (Baibako) / WEBRip (720p)"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 4 / Серии: 1-22 из 22 (Майкл Ваксман) [2018, США, Драма, WEB-DL 1080p] MVO (TVShows) + Original + Sub Eng",
+      "magnet": "magnet:?xt=urn:btih:AE760CA0758FF3A3395FB0E0E7D89E3CFEE663E8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 43873090928,
+      "size": "40.86 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 22,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 4 / Серии: 1-22 из 22 (Майкл Ваксман) [2018, США, Драма, WEB-DL 1080p] MVO (TVShows) + Original + Sub Eng"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 5 / Серии: 1-20 из 20 (Майкл Ваксман, Чарльз С. Кэрролл, Фред Бернер) [2019, США, Драма, WEBRip 1080p] MVO (TVShows) + Original + Eng Sub",
+      "magnet": "magnet:?xt=urn:btih:101E33FE387FCAB1EFCA61000880483B7EAE5880&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 52892522250,
+      "size": "49.26 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "season": 5,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 5 / Серии: 1-20 из 20 (Майкл Ваксман, Чарльз С. Кэрролл, Фред Бернер) [2019, США, Драма, WEBRip 1080p] MVO (TVShows) + Original + Eng Sub"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 6 / Серии: 1-16 из 16 (Фред Бернер, Майкл Ваксман) [2020, США, Драма, медицина, WEB-DL 720p] MVO (TVShows) + Original",
+      "magnet": "magnet:?xt=urn:btih:04B00278664F0CE27CCC03A12CEB1D545AF3DA69&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 23643794964,
+      "size": "22.02 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 6,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 6 / Серии: 1-16 из 16 (Фред Бернер, Майкл Ваксман) [2020, США, Драма, медицина, WEB-DL 720p] MVO (TVShows) + Original"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 7 / Серии: 1-22 из 22 (Фред Бернер, Майкл Ваксман) [2021, США, Драма, медицина, WEB-DL 1080p] MVO (TVShows) + Original + Sub Eng",
+      "magnet": "magnet:?xt=urn:btih:A375CC3FD02CEE316ABFCBDF9C52829B3A024928&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 55673513574,
+      "size": "51.85 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 22,
+      "season": 7,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 7 / Серии: 1-22 из 22 (Фред Бернер, Майкл Ваксман) [2021, США, Драма, медицина, WEB-DL 1080p] MVO (TVShows) + Original + Sub Eng"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 8 / Серии: 1-22 из 22 (Фред Бернер, Майкл Ваксман) [2022, США, Медицина, драма, WEB-DL 1080p] MVO (TVShows) + Original + Sub Eng",
+      "magnet": "magnet:?xt=urn:btih:A17A9C826B7D49B1FDB71752F6CB7351FA2655AC&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 50562502492,
+      "size": "47.09 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 22,
+      "season": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 8 / Серии: 1-22 из 22 (Фред Бернер, Майкл Ваксман) [2022, США, Медицина, драма, WEB-DL 1080p] MVO (TVShows) + Original + Sub Eng"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 10 / Серии: 1-22 из 22 (Майкл Ваксман, Чарльз С. Кэрролл, Николь Рубио) [2024, США, драма, WEB-DL 720p] MVO (TVShows) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:BD0BB0D015A7B2A9C18680E16278D010D3BFE10A&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 43003360051,
+      "size": "40.05 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 22,
+      "season": 10,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 10 / Серии: 1-22 из 22 (Майкл Ваксман, Чарльз С. Кэрролл, Николь Рубио) [2024, США, драма, WEB-DL 720p] MVO (TVShows) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Медики Чикаго / Chicago Med / Сезон: 11 / Серии: 1-5 из 21 (Майкл Ваксман, Чарльз С. Кэрролл, Николь Рубио) [2025, США, драма, WEB-DL 720p] MVO (TVShows) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:FE43E3C151F4881579BB139294861A3C38DCD07B&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 10103910563,
+      "size": "9.41 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 11,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Медики Чикаго / Chicago Med / Сезон: 11 / Серии: 1-5 из 21 (Майкл Ваксман, Чарльз С. Кэрролл, Николь Рубио) [2025, США, драма, WEB-DL 720p] MVO (TVShows) + Original + Sub (Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-09T11:54:45Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt4655480/img",
+    "background": "https://images.metahub.space/background/medium/tt4655480/img"
+  }
+}

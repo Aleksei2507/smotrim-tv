@@ -1,0 +1,91 @@
+{
+  "id": "tt6304162",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/db4b492c364264c305c89511e0043d3a922579f8d2a7c12f4b793b27f0f5b7bf.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9d106afd6325156a02ab157f01e7248d945b226c95ed31dd5c2c01fd03364687.jpg",
+  "genres": [
+    "Драма"
+  ],
+  "runtime": "122 мин",
+  "imdbRating": "7.6",
+  "releaseInfo": "2017",
+  "trailers": [
+    {
+      "source": "6h5GuecUU-Q",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Нелюбовь",
+  "description": "Московская семья переживает мучительный развод. Женя и Борис – ещё супруги, но каждый из них уже фактически начал новую главу жизни, и потому им не терпится покончить с формальностями и развестись. В череде конфликтов и бесконечных взаимных претензий Женя и Борис пренебрегают своим единственным ребенком, 12-летним Алёшей, который чувствует абсолютную ненужность обоим родителям. После очередной ссоры Алёша исчезает.",
+  "aliases": [
+    "Нелюбовь",
+    "Loveless"
+  ],
+  "kpId": 963346,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt6304162.json",
+    "https://www.kinopoisk.ru/film/963346/"
+  ],
+  "year": "2017",
+  "imdbId": "tt6304162",
+  "ids": [
+    "tt6304162"
+  ],
+  "originalName": "Loveless",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-09T11:56:13Z",
+  "sources": [
+    {
+      "title": "Нелюбовь (Андрей Звягинцев) [2017, Россия, драма, WEB-DL 1080p] Original Rus",
+      "magnet": "magnet:?xt=urn:btih:0B053EA09F0394EEC740D96600617DCC7A6441F5&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 4767413698,
+      "size": "4.44 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Нелюбовь (Андрей Звягинцев) [2017, Россия, драма, WEB-DL 1080p] Original Rus"
+    },
+    {
+      "title": "Нелюбовь (Андрей Звягинцев) [2017, Россия, драма, BDRip 1080p] Sub Fra + Original Rus",
+      "magnet": "magnet:?xt=urn:btih:4C4073875B9598DBBE5275847D93013BDCE85942&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 11703785881,
+      "size": "10.90 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Нелюбовь (Андрей Звягинцев) [2017, Россия, драма, BDRip 1080p] Sub Fra + Original Rus"
+    },
+    {
+      "title": "Нелюбовь (Андрей Звягинцев) [2017, Россия, драма, BDRip 720p] + Sub Fra + Original Rus",
+      "magnet": "magnet:?xt=urn:btih:1CFA6049455A7C2A182C215D369B231F4CD41A09&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 7204807639,
+      "size": "6.71 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Нелюбовь (Андрей Звягинцев) [2017, Россия, драма, BDRip 720p] + Sub Fra + Original Rus"
+    },
+    {
+      "title": "Нелюбовь (Андрей Звягинцев) [2017, Россия, драма, WEB-DL 720p] Original Rus",
+      "magnet": "magnet:?xt=urn:btih:51D92AF5321D86C885B990D06C3C351084BEF3D7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 4252017623,
+      "size": "3.96 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Нелюбовь (Андрей Звягинцев) [2017, Россия, драма, WEB-DL 720p] Original Rus"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-09T11:54:45Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt6304162/img",
+    "background": "https://images.metahub.space/background/medium/tt6304162/img"
+  }
+}
