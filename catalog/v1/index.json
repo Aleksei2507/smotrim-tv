@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796888306,
-  "updatedAt": "2026-12-10T07:36:15Z",
+  "revision": 1796914201,
+  "updatedAt": "2026-12-10T14:50:00Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,185 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt32547691",
+      "ids": [
+        "tt32547691"
+      ],
+      "imdbId": "tt32547691",
+      "name": "Давление",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/970f2eddaa0ddc5cc346192f38519ad65df83affd79bd3fcc8cd32d995c386f6.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/61753472e0152d3be61a68abbe17e2badd820377f7473367fdeed871a33c3021.jpg",
+      "description": "Июнь 1944 года. Высадка в Нормандии, крупнейшая в истории морская десантная операция, уже подготовлена, и любая задержка грозит тем, что немецкая разведка раскроет планы союзников. Главному метеорологу Великобритании Джеймсу Стэггу предстоит убедить все командование союзных сил во главе с генерал…",
+      "originalName": "Pressure",
+      "aliases": [
+        "Давление",
+        "Pressure"
+      ],
+      "genres": [
+        "Драма",
+        "История",
+        "Триллер"
+      ],
+      "imdbRating": "7.3",
+      "runtime": "101 мин",
+      "card": "cards/b501cf3cf47a6d8e378a93b9432040e45ff5bc9503547d583feb40652fef76fb.json",
+      "sha256": "b501cf3cf47a6d8e378a93b9432040e45ff5bc9503547d583feb40652fef76fb",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt34379051",
+      "ids": [
+        "tt34379051"
+      ],
+      "imdbId": "tt34379051",
+      "name": "Любыми средствами",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a5828479199ac4f74df3d7939f50f3dd8eb160bda7ab83d180862b048e53d383.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/470c12fe265d70339353c1f5a8ef63e4b25a2f6407c8fa3259bec23044455d46.jpg",
+      "description": "1966 год, штат Миссисипи. Молодой чернокожий агент ФБР Уэйн Страйдер вынужден работать в паре с бывшим киллером мафии Грегом Скарпой, чтобы расследовать убийство одного из лидеров движения за гражданские права афроамериканцев.",
+      "originalName": "By Any Means",
+      "aliases": [
+        "Любыми средствами",
+        "By Any Means"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": 6.5,
+      "runtime": "107 мин",
+      "card": "cards/48af10ca2b83e488d126dd448ef1d6e8d228ae669ead40c88b2d090a05ed9fd7.json",
+      "sha256": "48af10ca2b83e488d126dd448ef1d6e8d228ae669ead40c88b2d090a05ed9fd7",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt8006926",
+      "ids": [
+        "tt8006926"
+      ],
+      "imdbId": "tt8006926",
+      "name": "Русская пятёрка",
+      "type": "movie",
+      "year": "2018",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2806c6ec8d1464ce751d1eae95e3073e67ce385b6b0f41d9c5197b27a3662c80.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/46898d274bcb1270a38689a55f88c2376db2aa713317ddca3d2488d0fb0e710c.jpg",
+      "description": "Документальный фильм о главном русском сочетании в истории «Детройта» и всей НХЛ. В нём – истории появления каждого из участников – Константинова, Фетисова, Ларионова, Федорова и Козлова – в команде и рассказ об их игре, которая привела «Ред Уингс» к победам в Кубке Стэнли.",
+      "originalName": "The Russian Five",
+      "aliases": [
+        "Русская пятёрка",
+        "The Russian Five"
+      ],
+      "genres": [
+        "Документальный",
+        "Спорт"
+      ],
+      "imdbRating": "8.1",
+      "runtime": "109 мин",
+      "card": "cards/9429ce53cac1fcb37a4c4a7584d953543d726b6e6f4def56ffe6998def782a26.json",
+      "sha256": "9429ce53cac1fcb37a4c4a7584d953543d726b6e6f4def56ffe6998def782a26",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt10380900",
+      "ids": [
+        "tt10380900"
+      ],
+      "imdbId": "tt10380900",
+      "name": "Петровы в гриппе",
+      "type": "movie",
+      "year": "2021",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/db0507bafbb717b44d1442cc842831b62c5c43b1a2b3058ebe5087114fbafd8a.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/84e36a6be00c91ac71f05c44de0646ac11d07cf92a7996cadc653fe13a2c3209.jpg",
+      "description": "фильм Кирилла Серебренникова",
+      "originalName": "Petrov's Flu",
+      "aliases": [
+        "Петровы в гриппе",
+        "Petrov's Flu",
+        "Petrovy v grippe"
+      ],
+      "genres": [
+        "Драма",
+        "Фантастика"
+      ],
+      "imdbRating": "6.6",
+      "runtime": "145 мин",
+      "card": "cards/f61c0d20ffd669f5a4e3dfc40032d55a524be9f5c75f8c93713e269379fabecf.json",
+      "sha256": "f61c0d20ffd669f5a4e3dfc40032d55a524be9f5c75f8c93713e269379fabecf",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt7826276",
+      "ids": [
+        "tt7826276"
+      ],
+      "imdbId": "tt7826276",
+      "name": "Профиль",
+      "type": "movie",
+      "year": "2018",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/d81fe81a5ea355140bc37d63064588f75854a6f0c6d9b56418210ee3bb365a91.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9d9237d5e22d32210f2b41798c7e8ddaeae99ab7504100afcc817b9a908fdd40.jpg",
+      "description": "фильм-триллер 2018 года Тимура Бекмамбетов",
+      "originalName": "Profile",
+      "aliases": [
+        "Профиль",
+        "Profile",
+        "Профиль (фильм)"
+      ],
+      "genres": [
+        "Детектив",
+        "Триллер"
+      ],
+      "imdbRating": "6.7",
+      "runtime": "106 мин",
+      "card": "cards/32d807865d973e3c4a29decfde3a891024d64c80838f879eab2b69c44e69cd4c.json",
+      "sha256": "32d807865d973e3c4a29decfde3a891024d64c80838f879eab2b69c44e69cd4c",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt5226436",
+      "ids": [
+        "tt5226436"
+      ],
+      "imdbId": "tt5226436",
+      "name": "Четвёртая фаза",
+      "type": "movie",
+      "year": "2016",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1899784bcd8ab82ebd819afb4cdc8485ffc541f647116b3fc1af9f526b8dc698.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c5778f01e4fec3a37cb3f7859333f3ab4bd74c2cbd6f222eba77a03d00757287.jpg",
+      "description": "Фильм строится вокруг документальных съемок невероятных трюков сноубордистов – Тревиса и его коллег-друзей – в самых отдаленных уголках земли. Главная идея фильма – преодоление преград, которые дарит экстремальная нетронутая природа океана и вечных снегов. Преодоление, невозможное без силы воли и…",
+      "originalName": "The Fourth Phase",
+      "aliases": [
+        "Четвёртая фаза",
+        "The Fourth Phase"
+      ],
+      "genres": [
+        "Документальный",
+        "Боевик",
+        "Приключения"
+      ],
+      "imdbRating": "7.0",
+      "runtime": "92 мин",
+      "card": "cards/e8a444e8f790c921ffcd856974fbcdcbe9492a7d129e24eb20999318bdf00ffc.json",
+      "sha256": "e8a444e8f790c921ffcd856974fbcdcbe9492a7d129e24eb20999318bdf00ffc",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt14379784",
       "ids": [
@@ -35,8 +214,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "60 мин",
-      "card": "cards/83f6461ed6c34e54b2be2073e536a18101fe4b5dbf0ec612e15c65c25391f28d.json",
-      "sha256": "83f6461ed6c34e54b2be2073e536a18101fe4b5dbf0ec612e15c65c25391f28d",
+      "card": "cards/83e688bbe537dae436c113cc5121e134e1a4cd8b935b939de08429f0846baab4.json",
+      "sha256": "83e688bbe537dae436c113cc5121e134e1a4cd8b935b939de08429f0846baab4",
       "localized": true,
       "provider": "github"
     },
@@ -65,8 +244,8 @@
       ],
       "imdbRating": "6.9",
       "runtime": "120 мин",
-      "card": "cards/b3d0737a1ee0bdcd72140b443307363faf2c46ba83e6159c4ac23dcaad2efa1f.json",
-      "sha256": "b3d0737a1ee0bdcd72140b443307363faf2c46ba83e6159c4ac23dcaad2efa1f",
+      "card": "cards/4d872d75b41410690090e05ee2125ba3b9eea9dead08f015e1086dd332388eee.json",
+      "sha256": "4d872d75b41410690090e05ee2125ba3b9eea9dead08f015e1086dd332388eee",
       "localized": true,
       "provider": "github"
     },
@@ -94,8 +273,8 @@
       ],
       "imdbRating": "8.2",
       "runtime": "132 мин",
-      "card": "cards/c03900b6920ad0f1f71e16c5b721bb14017451a03846327ee89aff55b6a75c6f.json",
-      "sha256": "c03900b6920ad0f1f71e16c5b721bb14017451a03846327ee89aff55b6a75c6f",
+      "card": "cards/605fd8947533fc496ca439271bc5c1cf0e98d6bd6afc4d27bf7f32906eb4af80.json",
+      "sha256": "605fd8947533fc496ca439271bc5c1cf0e98d6bd6afc4d27bf7f32906eb4af80",
       "localized": true,
       "provider": "github"
     },
@@ -124,8 +303,8 @@
       ],
       "imdbRating": "8.2",
       "runtime": "49 мин",
-      "card": "cards/fe0b27054d0187c7a52dff2a91a79500af18b6baaf706bda6ce1b10b01412b28.json",
-      "sha256": "fe0b27054d0187c7a52dff2a91a79500af18b6baaf706bda6ce1b10b01412b28",
+      "card": "cards/317bc56aaeec1a2fa6fe1d62a9ff080727d04d473aaa8bdc274e68d596f788c2.json",
+      "sha256": "317bc56aaeec1a2fa6fe1d62a9ff080727d04d473aaa8bdc274e68d596f788c2",
       "localized": true,
       "provider": "github"
     },
@@ -152,8 +331,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "44 мин",
-      "card": "cards/863ac7f8f7bb23846633ae1c113cf87f89be9c9a2360c110f80efa7d20a4e703.json",
-      "sha256": "863ac7f8f7bb23846633ae1c113cf87f89be9c9a2360c110f80efa7d20a4e703",
+      "card": "cards/e6ac5b219617af6eac9deeda6f9a9c7d2d1692ee3dcca4953b53b0f84169bef8.json",
+      "sha256": "e6ac5b219617af6eac9deeda6f9a9c7d2d1692ee3dcca4953b53b0f84169bef8",
       "localized": true,
       "provider": "github"
     },
@@ -182,8 +361,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "86 мин",
-      "card": "cards/c6e6abecc7ed8f6e047e62dbd4bc278977ba71d695861ffec3de2ced2181cbc7.json",
-      "sha256": "c6e6abecc7ed8f6e047e62dbd4bc278977ba71d695861ffec3de2ced2181cbc7",
+      "card": "cards/f86a48b7905f2306b0183550d45acbe273033b0d5cfb2bcc76061f0103df1040.json",
+      "sha256": "f86a48b7905f2306b0183550d45acbe273033b0d5cfb2bcc76061f0103df1040",
       "localized": true,
       "provider": "github"
     },

@@ -1,0 +1,135 @@
+{
+  "id": "tt32547691",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/970f2eddaa0ddc5cc346192f38519ad65df83affd79bd3fcc8cd32d995c386f6.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/61753472e0152d3be61a68abbe17e2badd820377f7473367fdeed871a33c3021.jpg",
+  "genres": [
+    "Драма",
+    "История",
+    "Триллер"
+  ],
+  "runtime": "101 мин",
+  "imdbRating": "7.3",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "jjdOSchcobk",
+      "type": "Trailer"
+    },
+    {
+      "source": "EBh1LGRwiis",
+      "type": "Trailer"
+    },
+    {
+      "source": "urSij5ZVhBc",
+      "type": "Trailer"
+    },
+    {
+      "source": "xcPgrKoXe_c",
+      "type": "Trailer"
+    },
+    {
+      "source": "_gQwG9Xi13g",
+      "type": "Trailer"
+    },
+    {
+      "source": "zdM4tdLQBg0",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Давление",
+  "description": "Июнь 1944 года. Высадка в Нормандии, крупнейшая в истории морская десантная операция, уже подготовлена, и любая задержка грозит тем, что немецкая разведка раскроет планы союзников. Главному метеорологу Великобритании Джеймсу Стэггу предстоит убедить все командование союзных сил во главе с генералом Дуайтом Эйзенхауэром довериться его нестандартным методам и изменить планы операции. У ученых остается лишь 72 часа на точный прогноз сразу двух надвигающихся штормов, но от этого зависит судьба всего Западного фронта.",
+  "aliases": [
+    "Давление",
+    "Pressure"
+  ],
+  "kpId": 6606844,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt32547691.json",
+    "https://www.kinopoisk.ru/film/6606844/"
+  ],
+  "year": "2026",
+  "imdbId": "tt32547691",
+  "ids": [
+    "tt32547691"
+  ],
+  "originalName": "Pressure",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-10T14:50:00Z",
+  "sources": [
+    {
+      "title": "Давление / Pressure (2026) WEB-DL 1080p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:a4d2137552dc68db46d7e8381a036c957eadfa66&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 7580617277,
+      "size": "7.06 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Давление / Pressure (2026) WEB-DL 1080p от New-Team | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Давление / Pressure (2026) BDRip 1080p от ELEKTRI4KA | D | Мосфильм-Мастер",
+      "magnet": "magnet:?xt=urn:btih:8bd2afb42c29877cd2faababa939f505e033acff&dn=Davlenie.2026.BDRip.1080p.ELEKTRI4KA.mkv",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 13453985054,
+      "size": "12.53 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Давление / Pressure (2026) BDRip 1080p от ELEKTRI4KA | D | Мосфильм-Мастер"
+    },
+    {
+      "title": "Давление / Pressure (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision Profile 8 | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:ce68a1fe6d8799b86cf479ac294ef20fa225cf8b&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 19219978649,
+      "size": "17.90 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Давление / Pressure (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision Profile 8 | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Давление / Pressure (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:60f1605848a4ede7f03fa3fc6f41b6fd43cae9c4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 9856949944,
+      "size": "9.18 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Давление / Pressure (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Давление / Pressure (2026) WEB-DLRip 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:8d03746e57e8b7da7f669a61eca0d34e9b5efd81&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 3983582167,
+      "size": "3.71 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Давление / Pressure (2026) WEB-DLRip 720p от New-Team | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Давление / Pressure (2026) BDRip 720p от DoMiNo &amp; селезень | D | Мосфильм-Мастер",
+      "magnet": "magnet:?xt=urn:btih:46FF1C412650834FA25744AD81F0C3DA83640D43&xl=3967822652&dn=Pressure.2026.DUB.BDRip.720p.x264.seleZen.mkv.torrent&tr=http%3A%2F%2Fbt.desol.one%3A2710%2Fannounce&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.yemekyedim.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.gcrenwp.top%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.lilithraws.org%3A443%2Fannounce&tr=https%3A%2F%2Ftrackers.mlsub.net%3A443%2Fannounce&tr=http%3A%2F%2Fbt.desol.one%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.okmp3.ru%3A2710%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce",
+      "quality": "720p",
+      "source": "JacRed · selezen",
+      "bytes": 3972844748,
+      "size": "3.70 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Давление / Pressure (2026) BDRip 720p от DoMiNo &amp; селезень | D | Мосфильм-Мастер"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-10T14:48:44Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt32547691/img",
+    "background": "https://images.metahub.space/background/medium/tt32547691/img"
+  }
+}

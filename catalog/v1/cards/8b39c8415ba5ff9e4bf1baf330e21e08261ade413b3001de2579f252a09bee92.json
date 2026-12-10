@@ -1,0 +1,92 @@
+{
+  "id": "tt10380900",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt10380900/img",
+  "background": "https://images.metahub.space/background/medium/tt10380900/img",
+  "genres": [
+    "Драма",
+    "Фантастика"
+  ],
+  "runtime": "145 мин",
+  "imdbRating": "6.6",
+  "releaseInfo": "2021",
+  "trailers": [
+    {
+      "source": "XBzhqRQD0Ds",
+      "type": "Trailer"
+    },
+    {
+      "source": "93Gqd0gw4p4",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Петровы в гриппе",
+  "description": "фильм Кирилла Серебренникова",
+  "origin": "ru",
+  "aliases": [
+    "Петровы в гриппе",
+    "Petrov's Flu",
+    "Petrovy v grippe"
+  ],
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt10380900.json",
+    "https://www.wikidata.org/wiki/Q85864528"
+  ],
+  "metadataLicense": "CC0 (Wikidata labels and descriptions)",
+  "imdbId": "tt10380900",
+  "ids": [
+    "tt10380900"
+  ],
+  "originalName": "Petrov's Flu",
+  "year": "2021",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-10T14:48:44Z",
+  "sources": [
+    {
+      "title": "Петровы в гриппе (2021) WEB-DL 1080p от ELEKTRI4KA | ОККО",
+      "magnet": "magnet:?xt=urn:btih:6b712e26627ae63cb1f9a1fc21079d722556271f&dn=petrovy-v-grippe-2021-web-dl-1080p-ot-elektri4ka-okko&xl=5679189441&tr=http://retracker.local/announce&tr=udp://torrent.by:2710&tr=udp://tracker.torrent.eu.org:451&tr=udp://opentor.net:6969&comment=https://torrent.by/12537/",
+      "quality": "1080p",
+      "source": "JacRed · torrentby",
+      "bytes": 5680094248,
+      "size": "5.29 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Петровы в гриппе (2021) WEB-DL 1080p от ELEKTRI4KA | ОККО"
+    },
+    {
+      "title": "Петровы в гриппе (2021) WEB-DL 1080p от ELEKTRI4KA | КиноПоиск HD",
+      "magnet": "magnet:?xt=urn:btih:39656ef62957584b369668d61b5487bf90b1cf00&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 7537667604,
+      "size": "7.02 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Петровы в гриппе (2021) WEB-DL 1080p от ELEKTRI4KA | КиноПоиск HD"
+    },
+    {
+      "title": "Петровы в гриппе (2021) WEB-DLRip 720p | AVC @ ОККО",
+      "magnet": "magnet:?xt=urn:btih:e8d309670fe602e5cf5445b4f3bcb4ae68435e5d&dn=Petrovyi.v.grippe.2021.WEB-DLRip.x264.720p.mkv&tr=udp://opentor.net:6969&tr=udp://opentor.org:2710/announce&tr=udp://45.154.253.4:6969/announce&tr=http://45.154.253.4:80/announce&tr=udp://151.80.120.114:2810/announce&tr=http://h4.trakx.nibba.trade:80/announce&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://tracker.grepler.com:6969/announce&tr=udp://tracker.dler.com:6969/announce&tr=udp://open.stealth.si:80/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://code2chicken.nl:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=http://vps02.net.orel.ru:80/announce&tr=http://tracker.files.fm:6969/announce",
+      "quality": "720p",
+      "source": "JacRed · bitru",
+      "bytes": 2802466160,
+      "size": "2.61 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Петровы в гриппе (2021) WEB-DLRip 720p | AVC @ ОККО"
+    },
+    {
+      "title": "Петровы в гриппе (2021) BDRip 720p | AVC | -=DoMiNo=- @ Кинопоиск HD",
+      "magnet": "magnet:?xt=urn:btih:04d1741436f167177181a633dc4ff0a74756f100&dn=Петровы.в.гриппе.2021.BDRip.720p.x264.mkv&tr=udp://opentor.net:6969&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://9.rarbg.me:2730/announce&tr=udp://9.rarbg.to:2770/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://open.stealth.si:80/announce&tr=udp://retracker.lanta-net.ru:2710/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://9.rarbg.me:2770/announce&tr=udp://9.rarbg.to:2720/announce&tr=udp://9.rarbg.to:2730/announce&tr=http://tracker.grepler.com:6969/announce&tr=udp://tracker.dler.com:6969/announce&tr=http://h4.trakx.nibba.trade:80/announce&tr=udp://tracker.bitsearch.to:1337/announce&tr=udp://explodie.org:6969/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=udp://code2chicken.nl:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=http://vps02.net.orel.ru:80/announce&tr=http://tracker.files.fm:6969/announce",
+      "quality": "720p",
+      "source": "JacRed · bitru",
+      "bytes": 4359391805,
+      "size": "4.06 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Петровы в гриппе (2021) BDRip 720p | AVC | -=DoMiNo=- @ Кинопоиск HD"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-10T14:48:44Z"
+}

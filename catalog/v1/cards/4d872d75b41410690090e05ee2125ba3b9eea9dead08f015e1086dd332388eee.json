@@ -1,0 +1,70 @@
+{
+  "id": "tt0104431",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a0f2259d99de6b41872b5f500561ea9ffb985f1aaf6c3d0693771c0eb140619c.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/792abc491feb8dbd9454e1734d53ad1986e55b44068e5d91cf6b279a9855bfc8.jpg",
+  "genres": [
+    "Приключения",
+    "Комедия",
+    "Криминал"
+  ],
+  "runtime": "120 мин",
+  "imdbRating": "6.9",
+  "releaseInfo": "1992",
+  "trailers": [
+    {
+      "source": "k0kJieJ1k6k",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Один дома 2: Затерянный в Нью-Йорке",
+  "description": "Самый маленький герой Америки устраивает большой переполох в Нью-Йорке! Кевин МакКалистер вернулся! Но теперь он один не дома, а в Нью-Йорке и у него достаточно денег и кредитных карточек, чтобы превратить Большое Яблоко в собственную площадку для игр.\n\nНо, как всегда, Кевину не суждено быть долго одному: его старые приятели ― жулики Гарри и Марв ― сбежали из тюрьмы, куда они попали стараниями Кевина. И надо же им было попасть именно в тот город, где Кевин планировал поразвлечься! Новые западни и ловушки уже ждут горе-бандитов.",
+  "aliases": [
+    "Один дома 2: Затерянный в Нью-Йорке",
+    "Home Alone 2: Lost in New York"
+  ],
+  "kpId": 5928,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/5928/"
+  ],
+  "year": "1992",
+  "imdbId": "tt0104431",
+  "ids": [
+    "tt0104431"
+  ],
+  "originalName": "Home Alone 2: Lost in New York",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-10T14:48:44Z",
+  "sources": [
+    {
+      "title": "Один дома 2: Затерянный в Нью-Йорке / Home Alone 2: Lost in New York (Крис Коламбус / Chris Columbus) [1992, США, комедия, BDRip 1080p] Dub + MVO + 2 x AVO (Михалев, Горчаков) + Original Eng + Sub (Rus, Eng, Dan, Fra, Deu, Nor, Swe)",
+      "magnet": "magnet:?xt=urn:btih:1D37B967A14EBE9F98914189B21ED00079618757&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 13249974108,
+      "size": "12.34 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Один дома 2: Затерянный в Нью-Йорке / Home Alone 2: Lost in New York (Крис Коламбус / Chris Columbus) [1992, США, комедия, BDRip 1080p] Dub + MVO + 2 x AVO (Михалев, Горчаков) + Original Eng + Sub (Rus, Eng, Dan, Fra, Deu, Nor, Swe)"
+    },
+    {
+      "title": "Один дома 2: Затерянный в Нью-Йорке / Home Alone 2: Lost in New York (Крис Коламбус / Chris Columbus) [1992, США, комедия, семейный, приключения, WEB-DL 1080p] [Open Matte] Dub + 4x MVO + 4x DVO + 6x AVO + 2x VO + 2x Ukr + Sub (Rus) + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:5B575A7276091B52F9739315EF55CB6BECEA8CA3&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 14774687498,
+      "size": "13.76 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Один дома 2: Затерянный в Нью-Йорке / Home Alone 2: Lost in New York (Крис Коламбус / Chris Columbus) [1992, США, комедия, семейный, приключения, WEB-DL 1080p] [Open Matte] Dub + 4x MVO + 4x DVO + 6x AVO + 2x VO + 2x Ukr + Sub (Rus) + Original Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-09T11:54:45Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0104431/img",
+    "background": "https://images.metahub.space/background/medium/tt0104431/img"
+  }
+}

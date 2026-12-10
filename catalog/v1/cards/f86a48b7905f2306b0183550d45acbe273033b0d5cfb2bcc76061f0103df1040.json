@@ -1,0 +1,74 @@
+{
+  "id": "tt0104940",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4a03fc813af9ff21899bac1b462bc5dad3e2a86a21b10e9cdacc93bdf154bc50.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3ad73825c084b35003c2f2910ffe34ca15516a61aef624d414ef690e50f2f0bc.jpg",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Семейный"
+  ],
+  "runtime": "86 мин",
+  "imdbRating": "7.8",
+  "releaseInfo": "1992",
+  "trailers": [
+    {
+      "source": "JXaVI60BFJM",
+      "type": "Trailer"
+    },
+    {
+      "source": "rQMJQCizF-E",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Рождественская сказка Маппетов",
+  "description": "Знаменитая история о скупом и черством Эбенизере Скрудже. Но здесь почти все роли играют знаменитые персонажи Маппет-шоу. Однажды рождественской ночью дядюшке Скруджу являются Дух Прошлых Лет, Дух Нынешних Святок и Дух Будущих Святок, которые заставляют его по-другому взглянуть на свою жизнь.",
+  "aliases": [
+    "Рождественская сказка Маппетов",
+    "The Muppet Christmas Carol"
+  ],
+  "kpId": 9201,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/9201/"
+  ],
+  "year": "1992",
+  "imdbId": "tt0104940",
+  "ids": [
+    "tt0104940"
+  ],
+  "originalName": "The Muppet Christmas Carol",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-10T14:48:44Z",
+  "sources": [
+    {
+      "title": "Рождественская сказка Маппетов / The Muppet Christmas Carol (Брайан Хенсон / Brian Henson) [1992, США, комедия, BDRemux 1080p] MVO (BBC Saint-Petersburg) + VO + Sub (Rus, Eng) + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:3A557B0FC481CCDF12C8EE5FCE2339D31779DE27&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 27799175823,
+      "size": "25.89 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рождественская сказка Маппетов / The Muppet Christmas Carol (Брайан Хенсон / Brian Henson) [1992, США, комедия, BDRemux 1080p] MVO (BBC Saint-Petersburg) + VO + Sub (Rus, Eng) + Original Eng"
+    },
+    {
+      "title": "Рождественская сказка Маппетов / The Muppet Christmas Carol (Брайан Хенсон / Brian Henson) [1992, США, мюзикл, фэнтези, комедия, семейный, музыка, BDRip 720p] MVO (BBC Spb) + VO + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:85EAB54EF62982565DD6E58E1F34FEFE8439E2D7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 7956426915,
+      "size": "7.41 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рождественская сказка Маппетов / The Muppet Christmas Carol (Брайан Хенсон / Brian Henson) [1992, США, мюзикл, фэнтези, комедия, семейный, музыка, BDRip 720p] MVO (BBC Spb) + VO + Original + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-09T11:54:45Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0104940/img",
+    "background": "https://images.metahub.space/background/medium/tt0104940/img"
+  }
+}
