@@ -1,0 +1,750 @@
+{
+  "id": "tt13875494",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fb13a4a9ce8cfa1a746e9a41d30b27b3585b052e3da3244b16ac4b13e13f885f.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/11989ca9966446a0c888db43509541460c34cc7d4f86c46c87c1d67ed17d2abb.jpg",
+  "genres": [
+    "Боевик",
+    "Криминал",
+    "Драма"
+  ],
+  "runtime": "42 мин",
+  "imdbRating": "7.2",
+  "releaseInfo": "2024–",
+  "trailers": [
+    {
+      "source": "Hw6RlFyPbNM",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Следопыт",
+  "description": "Колтер Шоу путешествует по стране на своем старом фургоне, чтобы помочь полиции и частным лицам раскрывать преступления и находить пропавших без вести людей, пока его последнее дело не меняет все.",
+  "aliases": [
+    "Следопыт",
+    "Tracker"
+  ],
+  "kpId": 5139215,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/5139215/"
+  ],
+  "year": "2024",
+  "imdbId": "tt13875494",
+  "ids": [
+    "tt13875494"
+  ],
+  "originalName": "Tracker",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-10T07:36:15Z",
+  "videos": [
+    {
+      "id": "tt13875494:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-02-11"
+    },
+    {
+      "id": "tt13875494:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-02-18"
+    },
+    {
+      "id": "tt13875494:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-02-25"
+    },
+    {
+      "id": "tt13875494:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-03-03"
+    },
+    {
+      "id": "tt13875494:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-03-17"
+    },
+    {
+      "id": "tt13875494:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2024-03-24"
+    },
+    {
+      "id": "tt13875494:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2024-03-31"
+    },
+    {
+      "id": "tt13875494:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2024-04-14"
+    },
+    {
+      "id": "tt13875494:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2024-04-21"
+    },
+    {
+      "id": "tt13875494:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2024-04-28"
+    },
+    {
+      "id": "tt13875494:1:11",
+      "season": 1,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2024-05-05"
+    },
+    {
+      "id": "tt13875494:1:12",
+      "season": 1,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2024-05-12"
+    },
+    {
+      "id": "tt13875494:1:13",
+      "season": 1,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2024-05-19"
+    },
+    {
+      "id": "tt13875494:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-10-13"
+    },
+    {
+      "id": "tt13875494:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-10-20"
+    },
+    {
+      "id": "tt13875494:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-10-27"
+    },
+    {
+      "id": "tt13875494:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-11-03"
+    },
+    {
+      "id": "tt13875494:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-11-10"
+    },
+    {
+      "id": "tt13875494:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2024-11-17"
+    },
+    {
+      "id": "tt13875494:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2024-11-24"
+    },
+    {
+      "id": "tt13875494:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2024-12-01"
+    },
+    {
+      "id": "tt13875494:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2025-02-16"
+    },
+    {
+      "id": "tt13875494:2:10",
+      "season": 2,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2025-02-23"
+    },
+    {
+      "id": "tt13875494:2:11",
+      "season": 2,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2025-03-02"
+    },
+    {
+      "id": "tt13875494:2:12",
+      "season": 2,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2025-03-09"
+    },
+    {
+      "id": "tt13875494:2:13",
+      "season": 2,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2025-03-16"
+    },
+    {
+      "id": "tt13875494:2:14",
+      "season": 2,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2025-03-23"
+    },
+    {
+      "id": "tt13875494:2:15",
+      "season": 2,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2025-03-30"
+    },
+    {
+      "id": "tt13875494:2:16",
+      "season": 2,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2025-04-13"
+    },
+    {
+      "id": "tt13875494:2:17",
+      "season": 2,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2025-04-20"
+    },
+    {
+      "id": "tt13875494:2:18",
+      "season": 2,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2025-04-27"
+    },
+    {
+      "id": "tt13875494:2:19",
+      "season": 2,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2025-05-04"
+    },
+    {
+      "id": "tt13875494:2:20",
+      "season": 2,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2025-05-11"
+    },
+    {
+      "id": "tt13875494:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2025-10-19"
+    },
+    {
+      "id": "tt13875494:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2025-10-26"
+    },
+    {
+      "id": "tt13875494:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2025-11-02"
+    },
+    {
+      "id": "tt13875494:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2025-11-09"
+    },
+    {
+      "id": "tt13875494:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2025-11-16"
+    },
+    {
+      "id": "tt13875494:3:6",
+      "season": 3,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2025-11-23"
+    },
+    {
+      "id": "tt13875494:3:7",
+      "season": 3,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2025-11-30"
+    },
+    {
+      "id": "tt13875494:3:8",
+      "season": 3,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2025-12-07"
+    },
+    {
+      "id": "tt13875494:3:9",
+      "season": 3,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2025-12-14"
+    },
+    {
+      "id": "tt13875494:3:10",
+      "season": 3,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2026-03-01"
+    },
+    {
+      "id": "tt13875494:3:11",
+      "season": 3,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2026-03-08"
+    },
+    {
+      "id": "tt13875494:3:12",
+      "season": 3,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2026-03-15"
+    },
+    {
+      "id": "tt13875494:3:13",
+      "season": 3,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2026-03-22"
+    },
+    {
+      "id": "tt13875494:3:14",
+      "season": 3,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2026-03-29"
+    },
+    {
+      "id": "tt13875494:3:15",
+      "season": 3,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2026-04-05"
+    },
+    {
+      "id": "tt13875494:3:16",
+      "season": 3,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2026-04-12"
+    },
+    {
+      "id": "tt13875494:3:17",
+      "season": 3,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2026-04-19"
+    },
+    {
+      "id": "tt13875494:3:18",
+      "season": 3,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2026-04-26"
+    },
+    {
+      "id": "tt13875494:3:19",
+      "season": 3,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2026-05-03"
+    },
+    {
+      "id": "tt13875494:3:20",
+      "season": 3,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2026-05-10"
+    },
+    {
+      "id": "tt13875494:3:21",
+      "season": 3,
+      "episode": 21,
+      "title": "Серия 21",
+      "description": "",
+      "released": "2026-05-17"
+    },
+    {
+      "id": "tt13875494:3:22",
+      "season": 3,
+      "episode": 22,
+      "title": "Серия 22",
+      "description": "",
+      "released": "2026-05-24"
+    },
+    {
+      "id": "tt13875494:4:1",
+      "season": 4,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-10-04"
+    },
+    {
+      "id": "tt13875494:4:2",
+      "season": 4,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-01-01"
+    },
+    {
+      "id": "tt13875494:4:3",
+      "season": 4,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-01-01"
+    },
+    {
+      "id": "tt13875494:4:4",
+      "season": 4,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-01-01"
+    },
+    {
+      "id": "tt13875494:4:5",
+      "season": 4,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-11-01"
+    },
+    {
+      "id": "tt13875494:4:6",
+      "season": 4,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-11-16T05:00:00.000Z"
+    },
+    {
+      "id": "tt13875494:4:7",
+      "season": 4,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2026-11-23T05:00:00.000Z"
+    },
+    {
+      "id": "tt13875494:4:8",
+      "season": 4,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-11-30T05:00:00.000Z"
+    },
+    {
+      "id": "tt13875494:4:9",
+      "season": 4,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2026-12-07T05:00:00.000Z"
+    },
+    {
+      "id": "tt13875494:4:10",
+      "season": 4,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2027-01-18T05:00:00.000Z"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    },
+    {
+      "number": 4,
+      "name": "Сезон 4"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Следопыт / Tracker / Сезон: 1 / Серии: 1-13 из 13 (Кен Олин) [2024, США, драма, криминал, WEB-DL 1080p] MVO (Jaskier) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:662C8A127328C2D43381298E3EFDED976E4E4D38&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet&dn=%D0%A1%D0%BB%D0%B5%D0%B4%D0%BE%D0%BF%D1%8B%D1%82%20%2F%20Tracker%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-13%20%D0%B8%D0%B7%2013%20(%D0%9A%D0%B5%D0%BD%20%D0%9E%D0%BB%D0%B8%D0%BD)%20%5B2024%2C%20%D0%A1%D0%A8%D0%90%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BA%D1%80%D0%B8%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%2C%20WEB-DL%201080p%5D%20MVO%20(Jaskier)%20%2B%20Original%20%2B%20Sub%20(Eng)",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 35712653066,
+      "size": "33.26 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 13,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт / Tracker / Сезон: 1 / Серии: 1-13 из 13 (Кен Олин) [2024, США, драма, криминал, WEB-DL 1080p] MVO (Jaskier) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Следопыт (1 сезон: 1-13 серии из 13) / Tracker / 2024 / ПМ (RuDub) / HEVC / WEBRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:ED2A4B2E6EC39187A21FA2CA9B677DBB73BA4E14",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 7795365642,
+      "size": "7.26 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 13,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт (1 сезон: 1-13 серии из 13) / Tracker / 2024 / ПМ (RuDub) / HEVC / WEBRip (1080p)"
+    },
+    {
+      "title": "Следопыт / Tracker [S01] (2024) UHD WEB-DL 2160p | 4K | SDR | Jaskier, TVShows, RuDub",
+      "magnet": "magnet:?xt=urn:btih:8e1e429a4fcf5a33d9e33136b625d3e5bbde4d70&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 65562675773,
+      "size": "61.06 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт / Tracker [S01] (2024) UHD WEB-DL 2160p | 4K | SDR | Jaskier, TVShows, RuDub"
+    },
+    {
+      "title": "Следопыт (1 сезон: 1-4 серии из 13) / Tracker / 2024 / ПМ (TVShows, Jaskier, RuDub) / 4K, HEVC, HDR / WEB-DL (2160p)",
+      "magnet": "magnet:?xt=urn:btih:946EF4F1661BAF6B12DEE458FA8C9FB010AA7996",
+      "quality": "4K",
+      "source": "JacRed · kinozal",
+      "bytes": 21464099061,
+      "size": "19.99 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 4,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт (1 сезон: 1-4 серии из 13) / Tracker / 2024 / ПМ (TVShows, Jaskier, RuDub) / 4K, HEVC, HDR / WEB-DL (2160p)"
+    },
+    {
+      "title": "Следопыт / Tracker [1 сезон] (2024) WEB-DL 720p | P, L | Jaskier, RuDub, TVShows",
+      "magnet": "magnet:?xt=urn:btih:f24b2f203db464ca07d151d28ac0281de5a03e16&dn=Tracker.S01.720p.WEB-DLRip.sbor&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "720p",
+      "source": "JacRed · megapeer",
+      "bytes": 17523466567,
+      "size": "16.32 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт / Tracker [1 сезон] (2024) WEB-DL 720p | P, L | Jaskier, RuDub, TVShows"
+    },
+    {
+      "title": "Следопыт / Tracker / Сезон: 2 / Серии: 1-20 из 20 (Кен Олин, Дуглас Арниокоски, Эприлл Уинни) [2024, США, Драма, криминал, WEB-DL 1080p] 2 x MVO (TVShows, LE-Production) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:6EB7E72E221734DCFFEAF0C841954E669D5E3A61&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 50304804454,
+      "size": "46.85 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт / Tracker / Сезон: 2 / Серии: 1-20 из 20 (Кен Олин, Дуглас Арниокоски, Эприлл Уинни) [2024, США, Драма, криминал, WEB-DL 1080p] 2 x MVO (TVShows, LE-Production) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Следопыт / Tracker / Сезон: 2 / Серии: 1-20 из 20 (Кен Олин, Дуглас Арниокоски, Эприлл Уинни) [2024, США, Драма, криминал, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, LE-Production) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:DD85BED025C88880811BC7DECC92EA8EC5719E8C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 99772090286,
+      "size": "92.92 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт / Tracker / Сезон: 2 / Серии: 1-20 из 20 (Кен Олин, Дуглас Арниокоски, Эприлл Уинни) [2024, США, Драма, криминал, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, LE-Production) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Следопыт / Tracker / Сезон: 3 / Серии: 1-22 из 22 (Кен Олин, Эприлл Уинни, Джоэль Новоа, Джон Уэртас, Бетани Руни) [2025, США, Драма, криминал, WEB-DL 1080p] MVO (LE-Production) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:A5C746DF982CA77B20A8F815EBB366D073F9D9EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 66657892433,
+      "size": "62.08 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 22,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт / Tracker / Сезон: 3 / Серии: 1-22 из 22 (Кен Олин, Эприлл Уинни, Джоэль Новоа, Джон Уэртас, Бетани Руни) [2025, США, Драма, криминал, WEB-DL 1080p] MVO (LE-Production) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Следопыт / Tracker / Сезон: 4 / Серии: 1-8 из 22 (Кен Олин, Эприлл Уинни, Джоэль Новоа, Джон Уэртас, Бетани Руни) [2026, США, Драма, криминал, WEB-DL 1080p] MVO (RuDub) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:7C25191ED4C85A25E0516FDD445047CE0DD8FCD6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 24427626496,
+      "size": "22.75 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт / Tracker / Сезон: 4 / Серии: 1-8 из 22 (Кен Олин, Эприлл Уинни, Джоэль Новоа, Джон Уэртас, Бетани Руни) [2026, США, Драма, криминал, WEB-DL 1080p] MVO (RuDub) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Следопыт / Tracker / Сезон: 4 / Серии: 1-9 из 22 (Кен Олин, Эприлл Уинни, Джоэль Новоа, Джон Уэртас, Бетани Руни) [2026, США, Драма, криминал, WEB-DL 1080p] MVO (RuDub) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:65B9057C804338F7E946459FC7E3D080EBA3F5BB&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 27595164876,
+      "size": "25.70 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 9,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт / Tracker / Сезон: 4 / Серии: 1-9 из 22 (Кен Олин, Эприлл Уинни, Джоэль Новоа, Джон Уэртас, Бетани Руни) [2026, США, Драма, криминал, WEB-DL 1080p] MVO (RuDub) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Следопыт (4 сезон: 1-7 серии из 22) / Tracker / 2026 / ПМ (RuDub) / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:BBA8C391C8030C9A7F9B982E847E2AD24446A41F",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 21582210662,
+      "size": "20.10 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 7,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Следопыт (4 сезон: 1-7 серии из 22) / Tracker / 2026 / ПМ (RuDub) / WEB-DL (1080p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-10T07:36:15Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt13875494/img",
+    "background": "https://images.metahub.space/background/medium/tt13875494/img"
+  }
+}
