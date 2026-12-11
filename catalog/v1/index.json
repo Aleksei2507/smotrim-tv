@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1796914201,
-  "updatedAt": "2026-12-10T14:50:00Z",
+  "revision": 1796952780,
+  "updatedAt": "2026-12-11T01:31:14Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -214,8 +214,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "60 мин",
-      "card": "cards/83e688bbe537dae436c113cc5121e134e1a4cd8b935b939de08429f0846baab4.json",
-      "sha256": "83e688bbe537dae436c113cc5121e134e1a4cd8b935b939de08429f0846baab4",
+      "card": "cards/3ca8270b21d761297ce0fe98095a85232fa2e74de3dfb3df3702d99c901db493.json",
+      "sha256": "3ca8270b21d761297ce0fe98095a85232fa2e74de3dfb3df3702d99c901db493",
       "localized": true,
       "provider": "github"
     },
@@ -831,8 +831,8 @@
       ],
       "imdbRating": "7.2",
       "runtime": "42 мин",
-      "card": "cards/87fd0b6f8dba68e6c94e09af684f859ec4b95297a71acb573936d58cf58aed11.json",
-      "sha256": "87fd0b6f8dba68e6c94e09af684f859ec4b95297a71acb573936d58cf58aed11",
+      "card": "cards/ba67df6aee3455912b92e276b88d9c1ffb82dd14b988408e4c515f249f297629.json",
+      "sha256": "ba67df6aee3455912b92e276b88d9c1ffb82dd14b988408e4c515f249f297629",
       "localized": true,
       "provider": "github"
     },
@@ -2057,8 +2057,8 @@
       ],
       "imdbRating": "7.2",
       "runtime": "33 мин",
-      "card": "cards/8aa0231061ca5908a192bb84fd0535ec7aba93f8a1e0b0bda8e80c5da8529520.json",
-      "sha256": "8aa0231061ca5908a192bb84fd0535ec7aba93f8a1e0b0bda8e80c5da8529520",
+      "card": "cards/58893711c3f49faf9a32eda064a81fa9e24f3264e69190fccfa0df8c9a6228ca.json",
+      "sha256": "58893711c3f49faf9a32eda064a81fa9e24f3264e69190fccfa0df8c9a6228ca",
       "localized": true,
       "provider": "github"
     },
@@ -2084,8 +2084,8 @@
         "Криминал"
       ],
       "imdbRating": "6.5",
-      "card": "cards/a2fd06fc758d301d3d3f71bf8df5c7b9ff7378eeaadbce5833a0b3f603021c0a.json",
-      "sha256": "a2fd06fc758d301d3d3f71bf8df5c7b9ff7378eeaadbce5833a0b3f603021c0a",
+      "card": "cards/351d0125ff09b1d0e528ae0f4f89d4afaa82ab98862a882d6a73162c507841b5.json",
+      "sha256": "351d0125ff09b1d0e528ae0f4f89d4afaa82ab98862a882d6a73162c507841b5",
       "localized": true,
       "provider": "github"
     },
@@ -2172,8 +2172,8 @@
       ],
       "imdbRating": "8.7",
       "runtime": "22 мин",
-      "card": "cards/5c9d8021bef7dc6ab354aa61e8d55f40fa3f589ba674a7de18c67c47dc3f99e6.json",
-      "sha256": "5c9d8021bef7dc6ab354aa61e8d55f40fa3f589ba674a7de18c67c47dc3f99e6",
+      "card": "cards/06baa39a938ba72d81f85418081c1b14b2898d6b7570cda3b2cbd2ab1f759d4b.json",
+      "sha256": "06baa39a938ba72d81f85418081c1b14b2898d6b7570cda3b2cbd2ab1f759d4b",
       "localized": true,
       "provider": "github"
     },
@@ -2202,8 +2202,8 @@
       ],
       "imdbRating": "8.0",
       "runtime": "44 мин",
-      "card": "cards/28eca70b5f5a241904530c323abeb31c01036dbb8716429423a7a4c7ab83e43f.json",
-      "sha256": "28eca70b5f5a241904530c323abeb31c01036dbb8716429423a7a4c7ab83e43f",
+      "card": "cards/cf54062fc9c097369923452040680ab08d4ed08f4d9a6f93f52403ba1e83e5ea.json",
+      "sha256": "cf54062fc9c097369923452040680ab08d4ed08f4d9a6f93f52403ba1e83e5ea",
       "localized": true,
       "provider": "github"
     },
@@ -2261,8 +2261,8 @@
       ],
       "imdbRating": "8.0",
       "runtime": "49 мин",
-      "card": "cards/e4d6c349ff2d0bf0b3c5a433f3d634fe70ca270e7334ce5e4f1a89d23a7c420d.json",
-      "sha256": "e4d6c349ff2d0bf0b3c5a433f3d634fe70ca270e7334ce5e4f1a89d23a7c420d",
+      "card": "cards/e222e3853e970e9087b3cc551de7d9c9bbd5cb23b4169ba037bdc5c7c7f62475.json",
+      "sha256": "e222e3853e970e9087b3cc551de7d9c9bbd5cb23b4169ba037bdc5c7c7f62475",
       "localized": true,
       "provider": "github"
     },
@@ -2439,8 +2439,8 @@
       ],
       "imdbRating": "7.9",
       "runtime": "41 мин",
-      "card": "cards/bea6a88ca726f451b2b0176c1f59ec0e3469740a1b194768c38f2d9002e877a9.json",
-      "sha256": "bea6a88ca726f451b2b0176c1f59ec0e3469740a1b194768c38f2d9002e877a9",
+      "card": "cards/18f5631f13857186f1bd62a0928e2d108e999beb8dae968b4cc9a4113d4a9690.json",
+      "sha256": "18f5631f13857186f1bd62a0928e2d108e999beb8dae968b4cc9a4113d4a9690",
       "localized": true,
       "provider": "github"
     },
@@ -2834,8 +2834,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "51 мин",
-      "card": "cards/64ea261d830edb5dd056e4ae76e58ca265b77444f80c7b378272810aa82a6ef9.json",
-      "sha256": "64ea261d830edb5dd056e4ae76e58ca265b77444f80c7b378272810aa82a6ef9",
+      "card": "cards/f7921eb657d2107430ac3e7cab21290ba07dbb97280d9e487b0206badd4e4f77.json",
+      "sha256": "f7921eb657d2107430ac3e7cab21290ba07dbb97280d9e487b0206badd4e4f77",
       "localized": true,
       "provider": "github"
     },
@@ -3495,8 +3495,8 @@
         "Реалити-шоу",
         "Телеигра"
       ],
-      "card": "cards/46ecd2fee1821a78512ce564e90b28461f65836f6c508c3f19ed7b9854c1ca9d.json",
-      "sha256": "46ecd2fee1821a78512ce564e90b28461f65836f6c508c3f19ed7b9854c1ca9d",
+      "card": "cards/7f1c006e54cf11d073eedb022baa7d71e4929d1c0bf1fb1453324f16ca40eb28.json",
+      "sha256": "7f1c006e54cf11d073eedb022baa7d71e4929d1c0bf1fb1453324f16ca40eb28",
       "localized": true,
       "provider": "github"
     },
@@ -3978,8 +3978,8 @@
       ],
       "imdbRating": "8.4",
       "runtime": "46 мин",
-      "card": "cards/8ad6f801112bd2c610f6a72eafbcfe048fd83dd2029571cfc8784b476d9a758f.json",
-      "sha256": "8ad6f801112bd2c610f6a72eafbcfe048fd83dd2029571cfc8784b476d9a758f",
+      "card": "cards/ac63276b659696d39e76f2550beb4fd765962c087c81a852c8d2cdafd1ac7644.json",
+      "sha256": "ac63276b659696d39e76f2550beb4fd765962c087c81a852c8d2cdafd1ac7644",
       "localized": true,
       "provider": "github"
     },
@@ -4125,8 +4125,8 @@
       ],
       "imdbRating": "8.1",
       "runtime": "53 мин",
-      "card": "cards/00f51296d4381b666d3aba6e9772086071cd9a021b28f6b3c8cb1825e9256846.json",
-      "sha256": "00f51296d4381b666d3aba6e9772086071cd9a021b28f6b3c8cb1825e9256846",
+      "card": "cards/821b1eaef0deadf1d02efb3a5357cccd97012bdf07f4a7c7b27c235e7aa21ca2.json",
+      "sha256": "821b1eaef0deadf1d02efb3a5357cccd97012bdf07f4a7c7b27c235e7aa21ca2",
       "localized": true,
       "provider": "github"
     },
@@ -4304,8 +4304,8 @@
       ],
       "imdbRating": "8.3",
       "runtime": "47 мин",
-      "card": "cards/95fdac3b51ec7130ff111109e954040d952f3707a799ce4a520a61337baa9bef.json",
-      "sha256": "95fdac3b51ec7130ff111109e954040d952f3707a799ce4a520a61337baa9bef",
+      "card": "cards/59c12a973d4de9adad16c71b0c038ba42f0b7af10f4bff896f40c19f9c5a8b1f.json",
+      "sha256": "59c12a973d4de9adad16c71b0c038ba42f0b7af10f4bff896f40c19f9c5a8b1f",
       "localized": true,
       "provider": "github"
     },
@@ -5521,8 +5521,8 @@
       ],
       "imdbRating": "8.6",
       "runtime": "65 мин",
-      "card": "cards/398e8987b166d31e478f44bbd492c670b6f6a5b595627ec3c214a9bb9b233f78.json",
-      "sha256": "398e8987b166d31e478f44bbd492c670b6f6a5b595627ec3c214a9bb9b233f78",
+      "card": "cards/8383d8ebca92f3507a46568a4b77e4e969f2140dc29135988606fc5390af4595.json",
+      "sha256": "8383d8ebca92f3507a46568a4b77e4e969f2140dc29135988606fc5390af4595",
       "localized": true,
       "provider": "github"
     },

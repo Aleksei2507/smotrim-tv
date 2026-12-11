@@ -1,0 +1,354 @@
+{
+  "id": "tt14379784",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/d344b583a9808b87100193b5b5b11da71c6a76a9dd57cb91aa815615c283831d.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0c5109c9b21b75cc7d7014fadfa843416a5e06e78d2900e1ab808de60d12c25f.jpg",
+  "genres": [
+    "Драма",
+    "Детектив",
+    "Фантастика"
+  ],
+  "runtime": "60 мин",
+  "imdbRating": "7.6",
+  "releaseInfo": "2022–",
+  "trailers": [
+    {
+      "source": "H5CCF39hIVw",
+      "type": "Trailer"
+    },
+    {
+      "source": "QS1tojGz93U",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Час дьявола",
+  "description": "Жизнь матери-одиночки Люси полна проблем: ее замкнутый восьмилетний сын не испытывает эмоций, дом, в котором они живут, кажется, высасывает силы из своих обитателей, а сама Люси каждую ночь просыпается в одно и то же время от кошмарных видений.",
+  "aliases": [
+    "Час дьявола",
+    "The Devil's Hour"
+  ],
+  "kpId": 4501430,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/4501430/"
+  ],
+  "year": "2022",
+  "imdbId": "tt14379784",
+  "ids": [
+    "tt14379784"
+  ],
+  "originalName": "The Devil's Hour",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-11T01:31:14Z",
+  "videos": [
+    {
+      "id": "tt14379784:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2022-10-28"
+    },
+    {
+      "id": "tt14379784:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2022-10-28"
+    },
+    {
+      "id": "tt14379784:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2022-10-28"
+    },
+    {
+      "id": "tt14379784:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2022-10-28"
+    },
+    {
+      "id": "tt14379784:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2022-10-28"
+    },
+    {
+      "id": "tt14379784:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2022-10-28"
+    },
+    {
+      "id": "tt14379784:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt14379784:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt14379784:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt14379784:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt14379784:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-01-01"
+    },
+    {
+      "id": "tt14379784:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-12-04"
+    },
+    {
+      "id": "tt14379784:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-04"
+    },
+    {
+      "id": "tt14379784:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-12-04"
+    },
+    {
+      "id": "tt14379784:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-12-04"
+    },
+    {
+      "id": "tt14379784:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-12-04"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Час дьявола / The Devil's Hour [1 сезон] (2022) WEB-DL 1080p | P, L | NewStudio, TVShows, RuDub",
+      "magnet": "magnet:?xt=urn:btih:bc7d30382de50c9c4f5f0748643352f610df4cc3&dn=The.Devils.Hour.S01.1080p.WEB-DL&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 23965917511,
+      "size": "22.32 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour [1 сезон] (2022) WEB-DL 1080p | P, L | NewStudio, TVShows, RuDub"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour / Сезон: 1 / Серии: 1-6 из 6 (Джонни Аллан, Изабель Сиб) [2022, Великобритания, триллер, драма, мистика, WEB-DL 1080p] MVO (NewStudio) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:8FB2D2D883D808F49964A72B382C9FB2D08D1491&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 22451941539,
+      "size": "20.91 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour / Сезон: 1 / Серии: 1-6 из 6 (Джонни Аллан, Изабель Сиб) [2022, Великобритания, триллер, драма, мистика, WEB-DL 1080p] MVO (NewStudio) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour (2022) WEBRip [H.264/1080p] (сезон 1, серии 1-6 из 6) RuDub",
+      "magnet": "magnet:?xt=urn:btih:0D1043EE82038B50A9364935830FC70FBADCDA0C",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 13099650252,
+      "size": "12.20 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour (2022) WEBRip [H.264/1080p] (сезон 1, серии 1-6 из 6) RuDub"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour [1 сезон] (2022) WEB-DL-HEVC 2160p | 4K | HDR10+ | P | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:6b4884a6f42659a6d454ebc306724b08a4390fc2&dn=The_Devil's_Hour_(s01)_NewStudio_2160p&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "4K",
+      "source": "JacRed · megapeer",
+      "bytes": 42262478192,
+      "size": "39.36 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour [1 сезон] (2022) WEB-DL-HEVC 2160p | 4K | HDR10+ | P | NewStudio"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour / Сезон: 1 / Серии: 1-6 из 6 (Джонни Аллан, Изабель Сиб) [2022, Великобритания, триллер, драма, мистика, SDR, WEB-DL 2160p, 4k] 3 x MVO (NewStudio, TVShows, RuDub) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:AF3932A7556A17763CE5DD9D681CFA8BA5ADFECA&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%D0%A7%D0%B0%D1%81%20%D0%B4%D1%8C%D1%8F%D0%B2%D0%BE%D0%BB%D0%B0%20%2F%20The%20Devil's%20Hour%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-6%20%D0%B8%D0%B7%206%20(%D0%94%D0%B6%D0%BE%D0%BD%D0%BD%D0%B8%20%D0%90%D0%BB%D0%BB%D0%B0%D0%BD%2C%20%D0%98%D0%B7%D0%B0%D0%B1%D0%B5%D0%BB%D1%8C%20%D0%A1%D0%B8%D0%B1)%20%5B2022%2C%20%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B1%D1%80%D0%B8%D1%82%D0%B0%D0%BD%D0%B8%D1%8F%2C%20%D1%82%D1%80%D0%B8%D0%BB%D0%BB%D0%B5%D1%80%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BC%D0%B8%D1%81%D1%82%D0%B8%D0%BA%D0%B0%2C%20SDR%2C%20WEB-DL%2021",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 42906723287,
+      "size": "39.96 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour / Сезон: 1 / Серии: 1-6 из 6 (Джонни Аллан, Изабель Сиб) [2022, Великобритания, триллер, драма, мистика, SDR, WEB-DL 2160p, 4k] 3 x MVO (NewStudio, TVShows, RuDub) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour / Сезон: 1 / Серии: 1-6 из 6 (Джонни Аллан, Изабель Сиб) [2022, Великобритания, триллер, драма, мистика, HDR10, WEB-DL 2160p, 4k] MVO (NewStudio) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:AAAE87787CDC1EBAACFA8D8AC517F8F45B03F542&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 40555228692,
+      "size": "37.77 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour / Сезон: 1 / Серии: 1-6 из 6 (Джонни Аллан, Изабель Сиб) [2022, Великобритания, триллер, драма, мистика, HDR10, WEB-DL 2160p, 4k] MVO (NewStudio) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour [2 сезон] (2024) WEB-DL 1080p | P, L | NewStudio, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:7508c2613658c1a566fb89dac9448134588e445a&dn=The.Devils.Hour.S02.1080p.AMZN.WEB-DL.H.264&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 20497731420,
+      "size": "19.09 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour [2 сезон] (2024) WEB-DL 1080p | P, L | NewStudio, LE-Production"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour / Сезон: 2 / Серии: 1-5 из 5 (Джонни Аллан, Изабель Сиб) [2024, Великобритания, триллер, драма, мистика, WEB-DL 1080p] 3 x MVO (NewStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:2464D84C9C3AD7EFF6008966145CBE82189D2607&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 21356724879,
+      "size": "19.89 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour / Сезон: 2 / Серии: 1-5 из 5 (Джонни Аллан, Изабель Сиб) [2024, Великобритания, триллер, драма, мистика, WEB-DL 1080p] 3 x MVO (NewStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour [2 сезон] (2024) WEB-DL-HEVC 2160p | 4K | HDR10+ | P | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:fffee1503ba45098023e9a215bf64fc5deecae94&dn=The_Devil's_Hour_(s02)_NewStudio_2160p&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "4K",
+      "source": "JacRed · megapeer",
+      "bytes": 34885871861,
+      "size": "32.49 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour [2 сезон] (2024) WEB-DL-HEVC 2160p | 4K | HDR10+ | P | NewStudio"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour / Сезон: 2 / Серии: 1-5 из 5 (Джонни Аллан, Изабель Сиб) [2024, Великобритания, триллер, драма, мистика, SDR, WEB-DL 2160p, 4k] 3 x MVO (NewStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:981DE1FCCB6F1D52A8634E3FED9019FD7BD9EDF5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 35830764666,
+      "size": "33.37 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour / Сезон: 2 / Серии: 1-5 из 5 (Джонни Аллан, Изабель Сиб) [2024, Великобритания, триллер, драма, мистика, SDR, WEB-DL 2160p, 4k] 3 x MVO (NewStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Час дьявола / The Devil's Hour / Сезон: 2 / Серии: 1-5 из 5 (Джонни Аллан, Изабель Сиб) [2024, Великобритания, триллер, драма, мистика, HDR10+, WEB-DL 2160p, 4k] 3 x MVO (NewStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:000ECE976500D1BBDD9B771F6C31D403D8061580&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 35315368591,
+      "size": "32.89 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Час дьявола / The Devil's Hour / Сезон: 2 / Серии: 1-5 из 5 (Джонни Аллан, Изабель Сиб) [2024, Великобритания, триллер, драма, мистика, HDR10+, WEB-DL 2160p, 4k] 3 x MVO (NewStudio, TVShows, LE-Production) + Original + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-10T14:48:44Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt14379784/img",
+    "background": "https://images.metahub.space/background/medium/tt14379784/img"
+  }
+}
