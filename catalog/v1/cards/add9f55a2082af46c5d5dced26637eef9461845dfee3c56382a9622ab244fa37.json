@@ -1,0 +1,502 @@
+{
+  "id": "tt15203646",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3d9d4ed600144fc15eaaa7aefc4d94edc0a7b397f30f01b811e783dbc2dfc723.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cfd470f5236825b3872902ae9f19c59c01150e79717898acbd2841917299776c.jpg",
+  "genres": [
+    "Комедия",
+    "Криминал",
+    "Драма"
+  ],
+  "runtime": "46 мин",
+  "imdbRating": "7.4",
+  "releaseInfo": "2024–",
+  "trailers": [
+    {
+      "source": "RokJ4M2UjNc",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Плохая обезьяна",
+  "description": "Неподалеку от Ки-Уэста в Южной Флориде турист выуживает из океана мужскую руку с непристойно выставленным средним пальцем. Вскоре она оказывается в распоряжении Эндрю Йенси — полицейского, сосланного в Ки-Уэст из Майами, а теперь и тут временно отстраненного от службы. Никто не хочет заниматься конечностью, но чувство долга мешает Йенси скормить её аллигаторам, как намекает начальство. Вскоре возникает блондинка, утверждающая, что рука принадлежала её мужу, случайно погибшему на рыбалке, но Эндрю кажется, что женщина всхлипывает как-то ненатурально.",
+  "aliases": [
+    "Плохая обезьяна",
+    "Bad Monkey"
+  ],
+  "kpId": 4527030,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/4527030/"
+  ],
+  "year": "2024",
+  "imdbId": "tt15203646",
+  "ids": [
+    "tt15203646"
+  ],
+  "originalName": "Bad Monkey",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-12T09:29:39Z",
+  "videos": [
+    {
+      "id": "tt15203646:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-08-14"
+    },
+    {
+      "id": "tt15203646:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-08-14"
+    },
+    {
+      "id": "tt15203646:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-08-21"
+    },
+    {
+      "id": "tt15203646:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-08-28"
+    },
+    {
+      "id": "tt15203646:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-09-04"
+    },
+    {
+      "id": "tt15203646:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2024-09-11"
+    },
+    {
+      "id": "tt15203646:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2024-09-18"
+    },
+    {
+      "id": "tt15203646:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2024-09-25"
+    },
+    {
+      "id": "tt15203646:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2024-10-02"
+    },
+    {
+      "id": "tt15203646:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2024-10-09"
+    },
+    {
+      "id": "tt15203646:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-12-02"
+    },
+    {
+      "id": "tt15203646:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-09"
+    },
+    {
+      "id": "tt15203646:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt15203646:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt15203646:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt15203646:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt15203646:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt15203646:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt15203646:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2027-01-27T05:00:00.000Z"
+    },
+    {
+      "id": "tt15203646:2:10",
+      "season": 2,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2027-02-03T05:00:00.000Z"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Плохая обезьяна / Bad Monkey [1 сезон] (2024) WEB-DL-HEVC 1080p | P, L | HDRezka Studio, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:865054538278963fea46cc84b16ae34e633184c2&dn=Плохая обезьяна (Bad Monkey) Сезон 1&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 15547781611,
+      "size": "14.48 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [1 сезон] (2024) WEB-DL-HEVC 1080p | P, L | HDRezka Studio, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-02 из 10] (2024) WEB-DL 1080p | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:75ee70f898a766fe70d2b803ad7857e3f0ba80c9&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 8568459755,
+      "size": "7.98 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-02 из 10] (2024) WEB-DL 1080p | HDRezka Studio"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-03 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, Кубик в Кубе, TVShows, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:e6b1518da31089c1166766af32472135f4aac188&dn=Bad.Monkey.S01.1080p.ATVP.WEB-DL.H.264-RGzsRutracker",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 13443247636,
+      "size": "12.52 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 3,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-03 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, Кубик в Кубе, TVShows, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-03 из 10] (2024) WEB-DL 1080p | P, L | HDRezka Studio, TVShows, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:cc3b84c2a69e631ab760bf90bb323898fd88b83a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 13357348290,
+      "size": "12.44 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 3,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-03 из 10] (2024) WEB-DL 1080p | P, L | HDRezka Studio, TVShows, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-04 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:8408e3d03ab2c4d3aedb96ef33d2f39870106382&dn=Bad.Monkey.S01.1080p.ATVP.WEB-DL.H.264-RGzsRutracker",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 19058917376,
+      "size": "17.75 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 4,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-04 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-04 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:9d6b936030b98ee681a31a6e56226ed370d0d568&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 18822694174,
+      "size": "17.53 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 4,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-04 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-05 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:9516bfd48d7a66c956557cf26b9eea444f1b8484&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 22849226014,
+      "size": "21.28 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-05 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-05 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:d15a5c1b9e97da02a851fe298792e53dcda90a07&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 22924387942,
+      "size": "21.35 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-05 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-06 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:a622ea53711c2729bb6280b95fb2156536fac67a&dn=Bad.Monkey.S01.1080p.ATVP.WEB-DL.H.264-RGzsRutracker",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 27015344291,
+      "size": "25.16 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-06 из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, ViruseProject, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [1 сезон: 1-10 серии из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, Кубик в Кубе, TVShows, LE-Production, ViruseProject",
+      "magnet": "magnet:?xt=urn:btih:a7d6879703f2fae41679247f356bde1b191d993a&dn=Bad.Monkey.S01.1080p.ATVP.WEB-DL.H.264-RGzsRutracker&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 44012677365,
+      "size": "40.99 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [1 сезон: 1-10 серии из 10] (2024) WEB-DL 1080p | P, P2, L | HDRezka Studio, Кубик в Кубе, TVShows, LE-Production, ViruseProject"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey / Сезон: 1 / Серии: 1-10 из 10 (Маркос Сига, Колин Бакси, Эрика Дантон) [2024, США, комедия, детектив, криминал, WEB-DL 1080p] 3 x MVO (HDRezka Studio, TVShows, LE-Production) + 2 x DVO (Кубик в Кубе, ViruseProject) + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:E6DEDF7E261356A38FCB997BC6022B7633D63B8C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%D0%9F%D0%BB%D0%BE%D1%85%D0%B0%D1%8F%20%D0%BE%D0%B1%D0%B5%D0%B7%D1%8C%D1%8F%D0%BD%D0%B0%20%2F%20Bad%20Monkey%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-10%20%D0%B8%D0%B7%2010%20(%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D1%81%20%D0%A1%D0%B8%D0%B3%D0%B0%2C%20%D0%9A%D0%BE%D0%BB%D0%B8%D0%BD%20%D0%91%D0%B0%D0%BA%D1%81%D0%B8%2C%20%D0%AD%D1%80%D0%B8%D0%BA%D0%B0%20%D0%94%D0%B0%D0%BD%D1%82%D0%BE%D0%BD)%20%5B2024%2C%20%D0%A1%D0%A8%D0%90%2C%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%2C%20%D0%B4%D0%B5%D1%82%D0%B5%D0%BA%D1%82%D0%B8%D0%B2%2C%20%D0%BA%D1%80%D0%B8%D0%BC%D0%B8%D0%BD%D0%B0%D0%BB%2C%20WEB-DL%201",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 44012677365,
+      "size": "40.99 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey / Сезон: 1 / Серии: 1-10 из 10 (Маркос Сига, Колин Бакси, Эрика Дантон) [2024, США, комедия, детектив, криминал, WEB-DL 1080p] 3 x MVO (HDRezka Studio, TVShows, LE-Production) + 2 x DVO (Кубик в Кубе, ViruseProject) + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-02 из 10] (2024) UHD WEB-DL 2160p | 4K | SDR | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:b769a33d79c4b586f1a287d177b667bbd445e94b&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 16857746636,
+      "size": "15.70 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-02 из 10] (2024) UHD WEB-DL 2160p | 4K | SDR | HDRezka Studio"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [01х01-05 из 10] (2024) UHD WEB-DL 2160p | 4K | SDR | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:a114b76e3e796f1f3a92679116b65bc12573e037&dn=%5BNOOBDL%5DBad.Monkey.S01.2160p.WEB-DL.x265",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 42874511032,
+      "size": "39.93 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [01х01-05 из 10] (2024) UHD WEB-DL 2160p | 4K | SDR | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [1 сезон: 1-10 серии из 10] (2024) WEB-DL-HEVC 2160p | 4K | HDR10+ | Dolby Vision P8 | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:316524182285e2b30c9ec579cb69c52ff91e078e&dn=Bad Monkey (Season 1) DV HDR10 WEB-DL 2160p&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "4K",
+      "source": "JacRed · megapeer",
+      "bytes": 96475702886,
+      "size": "89.85 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [1 сезон: 1-10 серии из 10] (2024) WEB-DL-HEVC 2160p | 4K | HDR10+ | Dolby Vision P8 | P, P2, L | HDRezka Studio, TVShows, Кубик в Кубе, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey / Сезон: 1 / Серии: 1-10 из 10 (Маркос Сига, Колин Бакси, Эрика Дантон) [2024, США, комедия, детектив, криминал, SDR, WEB-DL 2160p, 4k] 3 x MVO (HDRezka Studio, TVShows, LE-Production) + 2 x DVO (Кубик в Кубе, ViruseProject) + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:C19B984B600212BC5F09E934E4B13EA835972FFA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 81368155422,
+      "size": "75.78 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey / Сезон: 1 / Серии: 1-10 из 10 (Маркос Сига, Колин Бакси, Эрика Дантон) [2024, США, комедия, детектив, криминал, SDR, WEB-DL 2160p, 4k] 3 x MVO (HDRezka Studio, TVShows, LE-Production) + 2 x DVO (Кубик в Кубе, ViruseProject) + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [1 сезон] (2024) WEB-DL 720p | P, P2, L | HDRezka Studio, TVShows, ViruseProject, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:ee04cb93679d7c28205244f1a0a8f99d65712f81&dn=Bad.Monkey.S01.720p.WEB-DLRip.sbor&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "720p",
+      "source": "JacRed · megapeer",
+      "bytes": 20723217203,
+      "size": "19.30 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [1 сезон] (2024) WEB-DL 720p | P, P2, L | HDRezka Studio, TVShows, ViruseProject, LE-Production"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey / Сезон: 1 / Серии: 1-10 из 10 (Маркос Сига) [2024, США, комедия, детектив, криминал, WEB-DL 720p] DVO (Кубик в Кубе) + MVO (HDRezka) + MVO (TVShows) + MVO (LE-Production) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:8AE3FFB888DA719B013E68B89D6DF844A89E9512&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 18564996136,
+      "size": "17.29 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey / Сезон: 1 / Серии: 1-10 из 10 (Маркос Сига) [2024, США, комедия, детектив, криминал, WEB-DL 720p] DVO (Кубик в Кубе) + MVO (HDRezka) + MVO (TVShows) + MVO (LE-Production) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Плохая обезьяна / Bad Monkey [02x01 их 10] (2026) WEB-DL 1080p | P | Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:369400522a26c7368c3c1ce15524ee5f851ed211&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 4262755041,
+      "size": "3.97 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 1,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна / Bad Monkey [02x01 их 10] (2026) WEB-DL 1080p | P | Red Head Sound"
+    },
+    {
+      "title": "Плохая обезьяна (2 сезон: 1-2 серии из 10) / Bad Monkey / 2026 / ПМ (HDRezka, Red Head Sound, TVShows), ПД (Кубик в Кубе), СТ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:6BCF592D85667C4A611A4A94AF420995B6C7DFD0",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 8611409428,
+      "size": "8.02 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Плохая обезьяна (2 сезон: 1-2 серии из 10) / Bad Monkey / 2026 / ПМ (HDRezka, Red Head Sound, TVShows), ПД (Кубик в Кубе), СТ / WEB-DL (1080p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-12T09:29:39Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt15203646/img",
+    "background": "https://images.metahub.space/background/medium/tt15203646/img"
+  }
+}
