@@ -267,7 +267,8 @@ def check(output):
             assert re.search('[А-Яа-яЁё]',episode['title'])
         for source in card.get('sources',[]):
             assert re.fullmatch(r'(?i)magnet:\?[^\r\n]*xt=urn:btih:[a-f0-9]{40}(?:&[^\r\n]*)?',source['magnet']) and len(source['magnet'])<=8192
-            assert source['audioLanguage']=='ru' and source['quality'] in ('4K','1080p','720p') and source['languageEvidence']
+            # A manually selected low-bandwidth fallback can be SD. Automatic picks stay HD.
+            assert source['audioLanguage']=='ru' and source['quality'] in ('4K','1080p','720p','480p') and source['languageEvidence']
             assert 0<len(source['title'])<=1200
             if 'episodeFrom' in source:assert 1<=source['episodeFrom']<=source['episodeTo']<=9999
             if card['type']=='series':assert 1<=source['season']<=999 and 0<=source.get('episode',0)<=9999

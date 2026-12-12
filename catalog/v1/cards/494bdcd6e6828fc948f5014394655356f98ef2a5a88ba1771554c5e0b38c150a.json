@@ -1,0 +1,89 @@
+{
+  "id": "tt13186482",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cee4beaed415c6f55b42f0d3f5605888e862b2e4c91f484cb839f315794837e7.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f9c63ee7df4ed4684bf796473d77fe8f505cf5cc014c2dfdf10f0dd71b71966a.jpg",
+  "genres": [
+    "Мультфильм",
+    "Приключения",
+    "Драма"
+  ],
+  "runtime": "118 мин",
+  "imdbRating": "6.6",
+  "releaseInfo": "2024",
+  "trailers": [
+    {
+      "source": "lMXh6vjiZrI",
+      "type": "Trailer"
+    },
+    {
+      "source": "o17MF9vnabg",
+      "type": "Trailer"
+    },
+    {
+      "source": "MjQG-a7d41Q",
+      "type": "Trailer"
+    }
+  ],
+  "origin": "other",
+  "name": "Муфаса: Король Лев",
+  "aliases": [
+    "Муфаса: Король Лев",
+    "Mufasa: The Lion King",
+    "Муфаса Король Лев",
+    "Mufasa The Lion King"
+  ],
+  "description": "Рафики рассказывает Киаре, как осиротевший львёнок Муфаса познакомился с наследником прайда Такой. Вместе они отправились на поиски нового дома, а по пути встретили тех, кто изменил их судьбу.",
+  "imdbId": "tt13186482",
+  "ids": [
+    "tt13186482"
+  ],
+  "originalName": "Mufasa: The Lion King",
+  "year": "2024",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-12T07:49:52Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt13186482.json"
+  ],
+  "sources": [
+    {
+      "title": "Муфаса: Король Лев / Mufasa: The Lion King (2024) WEB-DLRip-AVC от DoMiNo & селезень | D | MovieDalen",
+      "magnet": "magnet:?xt=urn:btih:75655429D47F5C3CE6D357D7DC789CF70422744D&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "quality": "480p",
+      "source": "JacRed · selezen",
+      "bytes": 2415919104,
+      "size": "2.25 Gb",
+      "audioLanguage": "ru",
+      "label": "Дубляж MovieDalen",
+      "languageEvidence": "Муфаса: Король Лев / Mufasa: The Lion King (2024) WEB-DLRip-AVC от DoMiNo &amp; селезень | D | MovieDalen"
+    },
+    {
+      "title": "Муфаса: Король Лев / Mufasa: The Lion King (2024) BDRip 720p от DoMiNo & селезень | D | MovieDalen",
+      "magnet": "magnet:?xt=urn:btih:e1ca8b4f1555e0021517a7c3cd393a83ce240235&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 5014374318,
+      "size": "4.67 GB",
+      "audioLanguage": "ru",
+      "label": "Дубляж MovieDalen",
+      "languageEvidence": "Муфаса: Король Лев / Mufasa: The Lion King (2024) BDRip 720p от DoMiNo & селезень | D | MovieDalen"
+    },
+    {
+      "title": "Муфаса: Король Лев / Mufasa: The Lion King (2024) WEBRip [H.264/1080p] [MVO]",
+      "magnet": "magnet:?xt=urn:btih:3C3A83C72D0696C0ADE3FE100726B3BCBF54656A&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 3672197038,
+      "size": "3.42 GB",
+      "audioLanguage": "ru",
+      "label": "Многоголосая озвучка",
+      "languageEvidence": "Муфаса: Король Лев / Mufasa: The Lion King (2024) WEBRip [H.264/1080p] [MVO]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-12T07:49:52Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt13186482/img",
+    "background": "https://images.metahub.space/background/medium/tt13186482/img"
+  }
+}
