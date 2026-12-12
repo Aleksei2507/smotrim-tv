@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797067941,
-  "updatedAt": "2026-12-12T09:29:39Z",
+  "revision": 1797087888,
+  "updatedAt": "2026-12-12T15:01:59Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -22,13 +22,11 @@
       "origin": "other",
       "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cee4beaed415c6f55b42f0d3f5605888e862b2e4c91f484cb839f315794837e7.jpg",
       "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f9c63ee7df4ed4684bf796473d77fe8f505cf5cc014c2dfdf10f0dd71b71966a.jpg",
-      "description": "Рафики рассказывает Киаре, как осиротевший львёнок Муфаса познакомился с наследником прайда Такой. Вместе они отправились на поиски нового дома, а по пути встретили тех, кто изменил их судьбу.",
+      "description": "Осиротевший Муфаса знакомится с наследником королевских кровей по имени Така. Вместе они отправляются в судьбоносное опасное путешествие, которое проверит их дружбу на прочность.",
       "originalName": "Mufasa: The Lion King",
       "aliases": [
         "Муфаса: Король Лев",
-        "Mufasa: The Lion King",
-        "Муфаса Король Лев",
-        "Mufasa The Lion King"
+        "Mufasa: The Lion King"
       ],
       "genres": [
         "Мультфильм",
@@ -37,8 +35,8 @@
       ],
       "imdbRating": "6.6",
       "runtime": "118 мин",
-      "card": "cards/494bdcd6e6828fc948f5014394655356f98ef2a5a88ba1771554c5e0b38c150a.json",
-      "sha256": "494bdcd6e6828fc948f5014394655356f98ef2a5a88ba1771554c5e0b38c150a",
+      "card": "cards/01f0c72d98255e8a2e5a97b80ee1faa8974613f5a7aced19a83503170ac424cb.json",
+      "sha256": "01f0c72d98255e8a2e5a97b80ee1faa8974613f5a7aced19a83503170ac424cb",
       "localized": true,
       "provider": "github"
     },
@@ -413,16 +411,15 @@
       "description": "Московская семья переживает мучительный развод. Женя и Борис – ещё супруги, но каждый из них уже фактически начал новую главу жизни, и потому им не терпится покончить с формальностями и развестись. В череде конфликтов и бесконечных взаимных претензий Женя и Борис пренебрегают своим единственным р…",
       "originalName": "Loveless",
       "aliases": [
-        "Нелюбовь",
-        "Loveless"
+        "Нелюбовь"
       ],
       "genres": [
         "Драма"
       ],
       "imdbRating": "7.6",
       "runtime": "122 мин",
-      "card": "cards/a0242390752cf7a55126ca0d5963536db1d1c6194d08d64c2d5acd67ea019c47.json",
-      "sha256": "a0242390752cf7a55126ca0d5963536db1d1c6194d08d64c2d5acd67ea019c47",
+      "card": "cards/86799c343e06eb7d235b29050461cf71bd897f98fd7a4f5406bfc6ae81e286e5.json",
+      "sha256": "86799c343e06eb7d235b29050461cf71bd897f98fd7a4f5406bfc6ae81e286e5",
       "localized": true,
       "provider": "github"
     },
@@ -441,8 +438,7 @@
       "description": "Прекрасная супружеская жизнь с очаровательной Эстель – это всё, что помнит Генри после того, как просыпается в научной лаборатории, где его приводит в чувства собственная жена. Но супругу тут же похищают, и ничего непонимающий Генри бросается преследовать монстра Акана, который украл его жену.\n\nР…",
       "originalName": "Hardcore Henry",
       "aliases": [
-        "Хардкор",
-        "Hardcore Henry"
+        "Хардкор"
       ],
       "genres": [
         "Боевик",
@@ -451,8 +447,8 @@
       ],
       "imdbRating": "6.7",
       "runtime": "97 мин",
-      "card": "cards/127ef4d275b1f80b8adbe3a0c17366211c1ac8b76cf2b69c1b374fc1af3b1547.json",
-      "sha256": "127ef4d275b1f80b8adbe3a0c17366211c1ac8b76cf2b69c1b374fc1af3b1547",
+      "card": "cards/86b72a650823b48a6b67e95cd4308a894a64ad1ef5191689e81c536e8d33edac.json",
+      "sha256": "86b72a650823b48a6b67e95cd4308a894a64ad1ef5191689e81c536e8d33edac",
       "localized": true,
       "provider": "github"
     },
@@ -3558,8 +3554,8 @@
         "Реалити-шоу",
         "Телеигра"
       ],
-      "card": "cards/b084dc52b63fb243115be46812830ec4b4e23c98acdf906ad30dbac35ef82fa3.json",
-      "sha256": "b084dc52b63fb243115be46812830ec4b4e23c98acdf906ad30dbac35ef82fa3",
+      "card": "cards/22598fb3a11ff5066d7075312bd639b24426ff2419854988d95e4d1cd4476b5f.json",
+      "sha256": "22598fb3a11ff5066d7075312bd639b24426ff2419854988d95e4d1cd4476b5f",
       "localized": true,
       "provider": "github"
     },
@@ -3707,8 +3703,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "50 мин",
-      "card": "cards/bb568ad11357d892acf551014e0eacca04165cfceca67c9b5b3193355edb298c.json",
-      "sha256": "bb568ad11357d892acf551014e0eacca04165cfceca67c9b5b3193355edb298c",
+      "card": "cards/cf64016153090c2f7701e135a670aa8426cc31a90989385e4d58ab5e7aa7e91b.json",
+      "sha256": "cf64016153090c2f7701e135a670aa8426cc31a90989385e4d58ab5e7aa7e91b",
       "localized": true,
       "provider": "github"
     },
