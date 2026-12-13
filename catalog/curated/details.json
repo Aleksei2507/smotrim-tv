@@ -1746,6 +1746,15 @@
         "description": "",
         "released": "2026-12-05",
         "source": "https://api.tvmaze.com/shows/74556/episodes"
+      },
+      {
+        "id": "tt31712367:3:6",
+        "season": 3,
+        "episode": 6,
+        "title": "Выпуск 6. Дуэль. Соболев VS Натан и Цой",
+        "description": "",
+        "released": "2026-12-12",
+        "source": "https://api.tvmaze.com/shows/74556/episodes"
       }
     ],
     "episodeFeeds": [
