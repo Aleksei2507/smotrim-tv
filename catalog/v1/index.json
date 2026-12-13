@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797127260,
-  "updatedAt": "2026-12-13T01:59:18Z",
+  "revision": 1797169827,
+  "updatedAt": "2026-12-13T13:50:26Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,34 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt0148059",
+      "ids": [
+        "tt0148059"
+      ],
+      "imdbId": "tt0148059",
+      "name": "День полнолуния",
+      "type": "movie",
+      "year": "1998",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/bcc926f04c18b081609dd699537dc7c57bc6a5113b7fa9c1f910f24f21cf2600.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/819d00fea13c666215fddf4150b1e271ccc245fce594b6f2817d4a9f71e4645a.jpg",
+      "description": "Герои фильма – «новые русские» и старый узбек, удачливый киллер и популярный ди-джей, прекрасная княжна и загадочный монах, иностранный дипломат и великий поэт…",
+      "originalName": "Day of the Full Moon",
+      "aliases": [
+        "День полнолуния",
+        "Day of the Full Moon"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "imdbRating": "6.6",
+      "runtime": "93 мин",
+      "card": "cards/5ff6e36c7d96603fbb8045b47b688b13e59d391ca411966fedc78884abb7844a.json",
+      "sha256": "5ff6e36c7d96603fbb8045b47b688b13e59d391ca411966fedc78884abb7844a",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt13186482",
       "ids": [
@@ -3855,8 +3883,8 @@
       ],
       "imdbRating": "8.4",
       "runtime": "181 мин",
-      "card": "cards/b28532c471bdf1515d9c5c4e7142b392c244e241e45297eb63a67355784cbe1c.json",
-      "sha256": "b28532c471bdf1515d9c5c4e7142b392c244e241e45297eb63a67355784cbe1c",
+      "card": "cards/d97508d1a2600fda6ac95afa9e97c575e6ddf65c252a95b68e6e37a0cd2adffe.json",
+      "sha256": "d97508d1a2600fda6ac95afa9e97c575e6ddf65c252a95b68e6e37a0cd2adffe",
       "localized": true,
       "provider": "github"
     },
@@ -3886,8 +3914,8 @@
       ],
       "imdbRating": "7.3",
       "runtime": "129 мин",
-      "card": "cards/9da63fbcf74ac71c115239664b734420e9df0532f1ae94e5f4b3c088a1a1f530.json",
-      "sha256": "9da63fbcf74ac71c115239664b734420e9df0532f1ae94e5f4b3c088a1a1f530",
+      "card": "cards/57e5290a5bccd2ba0cbc3a22c893a609743f989d2ef52dd0a478d70951e1abf4.json",
+      "sha256": "57e5290a5bccd2ba0cbc3a22c893a609743f989d2ef52dd0a478d70951e1abf4",
       "localized": true,
       "provider": "github"
     },
