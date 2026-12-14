@@ -1,0 +1,73 @@
+{
+  "id": "tt0148059",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/bcc926f04c18b081609dd699537dc7c57bc6a5113b7fa9c1f910f24f21cf2600.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/819d00fea13c666215fddf4150b1e271ccc245fce594b6f2817d4a9f71e4645a.jpg",
+  "genres": [
+    "Драма"
+  ],
+  "runtime": "93 мин",
+  "imdbRating": "6.6",
+  "releaseInfo": "1998",
+  "trailers": [],
+  "name": "День полнолуния",
+  "description": "Герои фильма – «новые русские» и старый узбек, удачливый киллер и популярный ди-джей, прекрасная княжна и загадочный монах, иностранный дипломат и великий поэт…",
+  "aliases": [
+    "День полнолуния"
+  ],
+  "kpId": 41119,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/41119/"
+  ],
+  "year": "1998",
+  "imdbId": "tt0148059",
+  "ids": [
+    "tt0148059"
+  ],
+  "originalName": "Day of the Full Moon",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-14T14:49:22Z",
+  "sources": [
+    {
+      "title": "День полнолуния (Карен Шахназаров) [1998, Россия, драма, WEB-DL 1080p] + Sub Rus, Eng, Fra + Original Rus",
+      "magnet": "magnet:?xt=urn:btih:6E3C6EA52466A7CA6A9A5B4AB96CB52833960C45&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 4574140170,
+      "size": "4.26 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "День полнолуния (Карен Шахназаров) [1998, Россия, драма, WEB-DL 1080p] + Sub Rus, Eng, Fra + Original Rus"
+    },
+    {
+      "title": "День полнолуния (1998) WEB-DL 1080p",
+      "magnet": "magnet:?xt=urn:btih:e9945c48e8cabf67a816f82ac53f42a48cb357a2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 3092376453,
+      "size": "2.88 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "День полнолуния (1998) WEB-DL 1080p"
+    },
+    {
+      "title": "День полнолуния (1998) UHD WEBRip 2160p | 4K | SDR",
+      "magnet": "magnet:?xt=urn:btih:aed5a9dda551eb7ce89102fde7f49d5c9805e442&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 8042326261,
+      "size": "7.49 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "День полнолуния (1998) UHD WEBRip 2160p | 4K | SDR"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-14T14:49:22Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt0148059/img",
+    "background": "https://live.metahub.space/background/medium/tt0148059/img"
+  }
+}

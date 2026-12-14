@@ -1,0 +1,80 @@
+{
+  "id": "tt0079579",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1e594552432d67b9d9e299a627481cdf80b5fa29fdf7c7a6a3c3f68b3b4e7677.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4c37fb07a0f1f111d7a5fb3c3df4350178255fedcd969d5ebe29a31f4e81ae7a.jpg",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Мелодрама"
+  ],
+  "runtime": "142 мин",
+  "imdbRating": "8.0",
+  "releaseInfo": "1980",
+  "trailers": [
+    {
+      "source": "a3XiIKqK9KI",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Москва слезам не верит",
+  "origin": "ru",
+  "description": "Три подруги приезжают покорять Москву. Дружба, любовь и профессиональные амбиции проходят проверку временем.",
+  "year": "1979",
+  "aliases": [
+    "Москва слезам не верит",
+    "Moscow Does Not Believe in Tears",
+    "Moskva slezam ne verit"
+  ],
+  "imdbId": "tt0079579",
+  "ids": [
+    "tt0079579"
+  ],
+  "originalName": "Moscow Does Not Believe in Tears",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-14T14:49:22Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0079579.json"
+  ],
+  "sources": [
+    {
+      "title": "Москва слезам не верит (1979) BDRemux 1080p | AVC",
+      "magnet": "magnet:?xt=urn:btih:dec93e8be2e9a077c23bde7e4fde4f17a09bae93&dn=Moskva.slezam.ne.verit.1979.x264.Blu-Ray.Remux.(1080p).mkv&tr=http://bt02.nnm-club.cc:2710/00ae0dc6e454146d369dfc159b65aaf9/announce&tr=http://bt02.nnm-club.info:2710/00ae0dc6e454146d369dfc159b65aaf9/announce&tr=http://[2001:470:25:482::2]:2710/00ae0dc6e454146d369dfc159b65aaf9/announce&tr=udp://explodie.org:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://code2chicken.nl:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=http://vps02.net.orel.ru:80/announce&tr=http://tracker.files.fm:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · bitru",
+      "bytes": 26467735961,
+      "size": "24.65 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Москва слезам не верит (1979) BDRemux 1080p | AVC"
+    },
+    {
+      "title": "Москва слезам не верит (1979) BDRip [H.264/1080p-LQ] [10-bit]",
+      "magnet": "magnet:?xt=urn:btih:43CF6188C1D2F8BECC6259DF3FEADE47844D9887",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 8353711390,
+      "size": "7.78 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Москва слезам не верит (1979) BDRip [H.264/1080p-LQ] [10-bit]"
+    },
+    {
+      "title": "Москва слезам не верит (1979) BDRip 2160p | HEVC | SDR, 10-bit | Hand made upscale AI",
+      "magnet": "magnet:?xt=urn:btih:7406262bade84c32ce94e2171830f8299663193c&dn=Москва слезам не верит 1979 4К.mkv&tr=http://bt02.nnm-club.cc:2710/00d6dc7ed050f005fe6bad160f7d5466/announce&tr=http://bt02.nnm-club.info:2710/00d6dc7ed050f005fe6bad160f7d5466/announce&tr=http://[2a01:d0:a580:1::2]:2710/00d6dc7ed050f005fe6bad160f7d5466/announce&tr=udp://explodie.org:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://code2chicken.nl:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=http://vps02.net.orel.ru:80/announce&tr=http://tracker.files.fm:6969/announce",
+      "quality": "4K",
+      "source": "JacRed · bitru",
+      "bytes": 26757646254,
+      "size": "24.92 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Москва слезам не верит (1979) BDRip 2160p | HEVC | SDR, 10-bit | Hand made upscale AI"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-14T14:49:22Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0079579/img",
+    "background": "https://images.metahub.space/background/medium/tt0079579/img"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797229627,
-  "updatedAt": "2026-12-14T06:24:44Z",
+  "revision": 1797259796,
+  "updatedAt": "2026-12-14T14:49:22Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -25,16 +25,15 @@
       "description": "Герои фильма – «новые русские» и старый узбек, удачливый киллер и популярный ди-джей, прекрасная княжна и загадочный монах, иностранный дипломат и великий поэт…",
       "originalName": "Day of the Full Moon",
       "aliases": [
-        "День полнолуния",
-        "Day of the Full Moon"
+        "День полнолуния"
       ],
       "genres": [
         "Драма"
       ],
       "imdbRating": "6.6",
       "runtime": "93 мин",
-      "card": "cards/5ff6e36c7d96603fbb8045b47b688b13e59d391ca411966fedc78884abb7844a.json",
-      "sha256": "5ff6e36c7d96603fbb8045b47b688b13e59d391ca411966fedc78884abb7844a",
+      "card": "cards/f29c53130f5b3dedb736646a31756ddbeed3452091a2fb82abc9b62ae08837ce.json",
+      "sha256": "f29c53130f5b3dedb736646a31756ddbeed3452091a2fb82abc9b62ae08837ce",
       "localized": true,
       "provider": "github"
     },
@@ -3945,8 +3944,8 @@
       ],
       "imdbRating": "8.1",
       "runtime": "148 мин",
-      "card": "cards/387c8af77169a71aca7eb9fb7b118de29e9ad6d48e66def63ff148e2e66a6bc0.json",
-      "sha256": "387c8af77169a71aca7eb9fb7b118de29e9ad6d48e66def63ff148e2e66a6bc0",
+      "card": "cards/03c87e0a49e505590def7cd2403b4f74ddee00f1393882e4b05bca5c62bdc968.json",
+      "sha256": "03c87e0a49e505590def7cd2403b4f74ddee00f1393882e4b05bca5c62bdc968",
       "localized": true,
       "provider": "github"
     },
@@ -3976,8 +3975,8 @@
         "Драма"
       ],
       "runtime": "108 мин",
-      "card": "cards/8ff166c9eb33df2dc15d8ba95969daf2146069b9fa470137aeb6d27867f32e17.json",
-      "sha256": "8ff166c9eb33df2dc15d8ba95969daf2146069b9fa470137aeb6d27867f32e17",
+      "card": "cards/fbfb1db640a059d4988a18360b931ff05d92c1516aa48aeb609dfb3113e2e5e9.json",
+      "sha256": "fbfb1db640a059d4988a18360b931ff05d92c1516aa48aeb609dfb3113e2e5e9",
       "localized": true,
       "provider": "github"
     },
@@ -4571,8 +4570,8 @@
       ],
       "imdbRating": "8.0",
       "runtime": "145 мин",
-      "card": "cards/8a48f2cf67088876b483b070274c7f13f88208871f7258491ffede03e0549afa.json",
-      "sha256": "8a48f2cf67088876b483b070274c7f13f88208871f7258491ffede03e0549afa",
+      "card": "cards/aaa5065272f75c2933ae6cf0afdf86dd08cf9338592f3f778d72997b07309791.json",
+      "sha256": "aaa5065272f75c2933ae6cf0afdf86dd08cf9338592f3f778d72997b07309791",
       "localized": true,
       "provider": "github"
     },
@@ -4896,8 +4895,8 @@
       ],
       "imdbRating": "8.0",
       "runtime": "142 мин",
-      "card": "cards/65c0033ca4e716cd8125d8c1825792da00571234a5a9ce8243d8bb8232e5c572.json",
-      "sha256": "65c0033ca4e716cd8125d8c1825792da00571234a5a9ce8243d8bb8232e5c572",
+      "card": "cards/c769fcccc8532a8ae2e344ea84ed0120d6a2e1c6441e8b5f5412aef21765c2db.json",
+      "sha256": "c769fcccc8532a8ae2e344ea84ed0120d6a2e1c6441e8b5f5412aef21765c2db",
       "localized": true,
       "provider": "github"
     },
