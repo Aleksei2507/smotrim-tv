@@ -1,0 +1,96 @@
+{
+  "id": "tt5987402",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/5bdbd6d7ffd76c812ece37509410b9e1b1583ba64951ae3186b8aaf24a634a0c.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/97886bac474a5da63ded0b66c59e101b7936f0e716e3a5cb0211466ec0e6e0b1.jpg",
+  "genres": [
+    "Биография",
+    "Драма",
+    "Спорт"
+  ],
+  "runtime": "133 мин",
+  "imdbRating": "6.6",
+  "releaseInfo": "2017",
+  "trailers": [],
+  "name": "Движение вверх",
+  "origin": "ru",
+  "description": "Советская баскетбольная сборная готовится к олимпийскому финалу против непобедимой команды США.",
+  "imdbId": "tt5987402",
+  "ids": [
+    "tt5987402"
+  ],
+  "originalName": "Three Seconds",
+  "aliases": [
+    "Движение вверх",
+    "Three Seconds"
+  ],
+  "year": "2017",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-15T19:48:27Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt5987402.json"
+  ],
+  "sources": [
+    {
+      "title": "Движение вверх (Антон Мегердичев) [2017, Россия, спорт, драма, WEB-DL 1080p] Original Rus",
+      "magnet": "magnet:?xt=urn:btih:06E86C32FC2148917CDCD3C5194016E5523487EB&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 5153960755,
+      "size": "4.80 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Движение вверх (Антон Мегердичев) [2017, Россия, спорт, драма, WEB-DL 1080p] Original Rus"
+    },
+    {
+      "title": "Движение вверх / 2017 / РУ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:AD88AA0D4A7B358B187DD6EA904F96685AFBD64B",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 5153960755,
+      "size": "4.80 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Движение вверх / 2017 / РУ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Движение вверх (Антон Мегердичев) [2017, Россия, спорт, драма, WEB-DL 2160p, HDR10] Original Rus + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:4AAF0747711C09D6DDB8C76B77A6E3D8599DC763&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 19832011489,
+      "size": "18.47 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Движение вверх (Антон Мегердичев) [2017, Россия, спорт, драма, WEB-DL 2160p, HDR10] Original Rus + Sub (Eng)"
+    },
+    {
+      "title": "Движение вверх / 2017 / РУ / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:7548549C944DF493548A1B194A1AAE59DC417534",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 4219805368,
+      "size": "3.93 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Движение вверх / 2017 / РУ / WEB-DL (720p)"
+    },
+    {
+      "title": "Движение вверх (2017) WEBRip 720p | AVC",
+      "magnet": "magnet:?xt=urn:btih:2590a85b4d4cfa567c3aa49f09cb6a103a776220&dn=Dvizhenie Vverkh.2017.WebRip.HDReactor.mkv&tr=udp://explodie.org:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://code2chicken.nl:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=http://vps02.net.orel.ru:80/announce&tr=http://tracker.files.fm:6969/announce",
+      "quality": "720p",
+      "source": "JacRed · bitru",
+      "bytes": 6077378723,
+      "size": "5.66 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Движение вверх (2017) WEBRip 720p | AVC"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-15T19:48:27Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt5987402/img",
+    "background": "https://images.metahub.space/background/medium/tt5987402/img"
+  }
+}

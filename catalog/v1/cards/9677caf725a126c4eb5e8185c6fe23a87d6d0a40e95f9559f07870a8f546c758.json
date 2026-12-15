@@ -1,0 +1,116 @@
+{
+  "id": "tt0468569",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e44c8ce4e76c942a454ff1b30d69742c9251a906d3f457cda3a71eada6c33099.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/753e90073bb4df495e117150ea90fd8ab1bebdef96adbc0038fbe1eed95ed0f3.jpg",
+  "genres": [
+    "Криминал",
+    "Триллер"
+  ],
+  "runtime": "152 мин",
+  "imdbRating": "9.1",
+  "releaseInfo": "2008",
+  "trailers": [
+    {
+      "source": "_PZpmTj1Q8Q",
+      "type": "Trailer"
+    },
+    {
+      "source": "LDG9bisJEaI",
+      "type": "Trailer"
+    },
+    {
+      "source": "jXAYAN6jO5k",
+      "type": "Trailer"
+    },
+    {
+      "source": "TQfATDZY5Y4",
+      "type": "Trailer"
+    },
+    {
+      "source": "kmJLuwP3MbY",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Тёмный рыцарь",
+  "origin": "other",
+  "description": "Бэтмен пытается защитить Готэм от Джокера, который превращает борьбу с преступностью в испытание моральных принципов.",
+  "imdbId": "tt0468569",
+  "ids": [
+    "tt0468569"
+  ],
+  "originalName": "The Dark Knight",
+  "aliases": [
+    "Тёмный рыцарь",
+    "The Dark Knight"
+  ],
+  "year": "2008",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-15T19:48:27Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0468569.json"
+  ],
+  "sources": [
+    {
+      "title": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, Великобритания, боевик, приключения, драма, криминал, UHD BDRip 1080p, HDR10] [IMAX] Dub + MVO + 3x AVO + 2x VO + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:BE0D5492026B588E7F33242EE386143C4A82536B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 25104083845,
+      "size": "23.38 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, Великобритания, боевик, приключения, драма, криминал, UHD BDRip 1080p, HDR10] [IMAX] Dub + MVO + 3x AVO + 2x VO + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, боевик, приключения, драма, криминал, BDRip 1080p] Dub + MVO + 3x AVO + 2x VO + Original eng + Sub rus, eng",
+      "magnet": "magnet:?xt=urn:btih:D173E129018FE587916D3B4EBAF8B85C30BD8E0B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 29334626631,
+      "size": "27.32 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, боевик, приключения, драма, криминал, BDRip 1080p] Dub + MVO + 3x AVO + 2x VO + Original eng + Sub rus, eng"
+    },
+    {
+      "title": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, Великобритания, фантастика, боевик, триллер, криминал, драма, UHD BDRemux 2160p, HDR10, Dolby Vision] [IMAX] [Hybrid] Dub (Rus, Ukr) + MVO + 3x AVO + 2x VO + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:B5DB896238E87CABBFA3CDBB175C5D02C907F680&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 70437463654,
+      "size": "65.60 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, Великобритания, фантастика, боевик, триллер, криминал, драма, UHD BDRemux 2160p, HDR10, Dolby Vision] [IMAX] [Hybrid] Dub (Rus, Ukr) + MVO + 3x AVO + 2x VO + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, Великобритания, фантастика, боевик, триллер, криминал, драма, UHD BDRip 2160p, HDR10, Dolby Vision] [IMAX] [Hybrid] Dub (Rus, Ukr) + MVO + 3x AVO + 2x VO + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:2DE4F8A3253098A3895D4381BBCDC36BA4BDA644&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 39964670689,
+      "size": "37.22 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, Великобритания, фантастика, боевик, триллер, криминал, драма, UHD BDRip 2160p, HDR10, Dolby Vision] [IMAX] [Hybrid] Dub (Rus, Ukr) + MVO + 3x AVO + 2x VO + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, боевик, приключения, драма, криминал, BDRip 720p] Dub + MVO + 3x AVO + VO + Original eng + Sub rus, eng",
+      "magnet": "magnet:?xt=urn:btih:920D2B4401DD2FA98087DB4A2C6F5D3ACEA14954&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 12466142576,
+      "size": "11.61 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Темный рыцарь / The Dark Knight (Кристофер Нолан / Christopher Nolan) [2008, США, боевик, приключения, драма, криминал, BDRip 720p] Dub + MVO + 3x AVO + VO + Original eng + Sub rus, eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-15T19:48:27Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0468569/img",
+    "background": "https://images.metahub.space/background/medium/tt0468569/img"
+  }
+}

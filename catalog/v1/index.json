@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797310951,
-  "updatedAt": "2026-12-15T05:00:27Z",
+  "revision": 1797364280,
+  "updatedAt": "2026-12-15T19:51:19Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,154 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt35866986",
+      "ids": [
+        "tt35866986"
+      ],
+      "imdbId": "tt35866986",
+      "name": "Как ограбить банк",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/611770269c69d6e15d0d9168fabd87ffea655fec5d2a0ef4ac2f1fda28968670.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f72046b9e8bec643534b1d161752d8678d11e42f2474eb970b42b912138d7da1.jpg",
+      "description": "Анонимная банда грабителей банков рассказывает о своих нападениях в соцсетях, собирая множество лайков. Опытный агент ФБР и молодой инженер-программист пытаются вычислить личности преступников. Тем временем банда готовится совершить своё самое смелое ограбление.",
+      "originalName": "How to Rob a Bank",
+      "aliases": [
+        "Как ограбить банк",
+        "How to Rob a Bank"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": 6.5,
+      "runtime": "126 мин",
+      "card": "cards/c0fa03cf07d227ef34f7ee0db10eeb515624e691eb1ab76082b2014c401af425.json",
+      "sha256": "c0fa03cf07d227ef34f7ee0db10eeb515624e691eb1ab76082b2014c401af425",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt10676052",
+      "ids": [
+        "tt10676052"
+      ],
+      "imdbId": "tt10676052",
+      "name": "Фантастическая четвёрка: Первые шаги",
+      "type": "movie",
+      "year": "2025",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/5389867b35df4f7df41d7c1e804c18a9629b2928e7cb009c8d19354a63334844.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f05241cc8f925264aed341225825c8fd88b8a955a6b846fa563a5c1e35946167.jpg",
+      "description": "Рид Ричардс, Бен Гримм, Сью Шторм и её брат Джонни должны защитить Землю от космического бога Галактуса и его приспешника — Серебряного Сёрфера. И если план Галактуса поглотить всю планету и всех её жителей кажется недостаточно ужасающим, ситуация внезапно становится личной.",
+      "originalName": "The Fantastic Four: First Steps",
+      "aliases": [
+        "Фантастическая четвёрка: Первые шаги",
+        "The Fantastic Four: First Steps"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Фантастика"
+      ],
+      "imdbRating": "6.8",
+      "runtime": "115 мин",
+      "card": "cards/7eb7e9fdf849f5e99cd6e497a4d333cffabedd225cdc040945bdbb1c2ef1d6c9.json",
+      "sha256": "7eb7e9fdf849f5e99cd6e497a4d333cffabedd225cdc040945bdbb1c2ef1d6c9",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0386676",
+      "ids": [
+        "tt0386676"
+      ],
+      "imdbId": "tt0386676",
+      "name": "Офис",
+      "type": "series",
+      "year": "2005",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f7834361488f2997c460e67b51d0b207661da2ce54c4e584aeaf38e6965216c3.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7e00fff2be74afae45a7e3d542dcd1eb701e316e8506e474c2d17e2c446dcb88.jpg",
+      "description": "Сериал о трудовых буднях небольшого регионального офиса крупной компании, обитатели которого целыми днями должны терпеть закидоны своего непутевого босса.",
+      "originalName": "The Office",
+      "aliases": [
+        "Офис",
+        "The Office"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "imdbRating": "9.0",
+      "runtime": "22 мин",
+      "card": "cards/07429c6b5e980b82ee4d95395dcefb38ec5c858959d06cf83af3ae02083cb069.json",
+      "sha256": "07429c6b5e980b82ee4d95395dcefb38ec5c858959d06cf83af3ae02083cb069",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt1462764",
+      "ids": [
+        "tt1462764"
+      ],
+      "imdbId": "tt1462764",
+      "name": "Индиана Джонс и колесо судьбы",
+      "type": "movie",
+      "year": "2023",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/14988a5da58c72c37ecbb4efc627ad1ef913531abc208e4389f1afecbd16db25.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3a4b18f977b3e358ffc9e1afbc0dce0101e1ccbdc92712704466956c6311cb30.jpg",
+      "description": "Неувядающий авантюрист и пытливый археолог-исследователь по-прежнему в седле. На этот раз ему придётся столкнуться с непростой задачей, которую решить на раз-два вряд ли получится. Но Индиана Джонс не даст слабину и не отступит при виде даже самой безнадёжной ситуации.",
+      "originalName": "Indiana Jones and the Dial of Destiny",
+      "aliases": [
+        "Индиана Джонс и колесо судьбы",
+        "Indiana Jones and the Dial of Destiny"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Фантастика"
+      ],
+      "imdbRating": "6.5",
+      "runtime": "155 мин",
+      "card": "cards/f5590c820a680b17af3cf111a2a5ddb50c6946f35a26805ab941e5955acb85ed.json",
+      "sha256": "f5590c820a680b17af3cf111a2a5ddb50c6946f35a26805ab941e5955acb85ed",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt2056785",
+      "ids": [
+        "tt2056785"
+      ],
+      "imdbId": "tt2056785",
+      "name": "Ведьмин лес",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cc99372d4a2fcd9a2bb17d8d374507e07576566aaa485f48f3d3f24b380d52a8.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/b758619f2022efe2c254dc60860585a226a3bff88173d065e7b54054272b1286.jpg",
+      "description": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повс…",
+      "originalName": "Wildwood",
+      "aliases": [
+        "Ведьмин лес",
+        "Wildwood"
+      ],
+      "genres": [
+        "Мультфильм",
+        "Приключения",
+        "Фэнтези"
+      ],
+      "imdbRating": "8.7",
+      "runtime": "132 мин",
+      "card": "cards/9a47e63b3f472ad06f4d9f644a1ea1280ff861b14e47c89815cb5979332887a1.json",
+      "sha256": "9a47e63b3f472ad06f4d9f644a1ea1280ff861b14e47c89815cb5979332887a1",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt0148059",
       "ids": [
@@ -4926,8 +5074,8 @@
       ],
       "imdbRating": "8.5",
       "runtime": "113 мин",
-      "card": "cards/11747113137f5c8fbb74537c8318d33a5772e0959274d38fdb6284e7d187f63c.json",
-      "sha256": "11747113137f5c8fbb74537c8318d33a5772e0959274d38fdb6284e7d187f63c",
+      "card": "cards/14184b2baf432fe3f787e244344bc7874315fd410e49b869396c6360e9fc66e4.json",
+      "sha256": "14184b2baf432fe3f787e244344bc7874315fd410e49b869396c6360e9fc66e4",
       "localized": true,
       "provider": "github"
     },
@@ -4956,8 +5104,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "107 мин",
-      "card": "cards/335bb838039675f6c30aa70e34c42e9b2aef47731cdd45fe3e8f6a6ae73d3d65.json",
-      "sha256": "335bb838039675f6c30aa70e34c42e9b2aef47731cdd45fe3e8f6a6ae73d3d65",
+      "card": "cards/4c99b5a86c3140bf6b69d09981b54c4c4626b6246d1b1f078ff257bd03210cd9.json",
+      "sha256": "4c99b5a86c3140bf6b69d09981b54c4c4626b6246d1b1f078ff257bd03210cd9",
       "localized": true,
       "provider": "github"
     },
@@ -4986,8 +5134,8 @@
       ],
       "imdbRating": "8.9",
       "runtime": "179 мин",
-      "card": "cards/ef44ed4ae6b0ac5e04ab11cd55cc25f41693bda6a7067d546acf29ae67d60803.json",
-      "sha256": "ef44ed4ae6b0ac5e04ab11cd55cc25f41693bda6a7067d546acf29ae67d60803",
+      "card": "cards/a1cfeaff322e2ed9d6211745b432db3370089c66fd481918df1fb99e18a30b2f.json",
+      "sha256": "a1cfeaff322e2ed9d6211745b432db3370089c66fd481918df1fb99e18a30b2f",
       "localized": true,
       "provider": "github"
     },
@@ -5016,8 +5164,8 @@
       ],
       "imdbRating": "6.6",
       "runtime": "133 мин",
-      "card": "cards/8cde76739ef6d98aef0bac287c2352b2b919f063713109f85c36181e3cd6ec9d.json",
-      "sha256": "8cde76739ef6d98aef0bac287c2352b2b919f063713109f85c36181e3cd6ec9d",
+      "card": "cards/79033b0738016a6e11917767f064908be78985fcac73a843bd7636592b5ad746.json",
+      "sha256": "79033b0738016a6e11917767f064908be78985fcac73a843bd7636592b5ad746",
       "localized": true,
       "provider": "github"
     },
@@ -5045,8 +5193,8 @@
       ],
       "imdbRating": "9.1",
       "runtime": "152 мин",
-      "card": "cards/e6bb215733068df6e571f4f8817fc26380c24546791aee980429a5c212e2952d.json",
-      "sha256": "e6bb215733068df6e571f4f8817fc26380c24546791aee980429a5c212e2952d",
+      "card": "cards/9677caf725a126c4eb5e8185c6fe23a87d6d0a40e95f9559f07870a8f546c758.json",
+      "sha256": "9677caf725a126c4eb5e8185c6fe23a87d6d0a40e95f9559f07870a8f546c758",
       "localized": true,
       "provider": "github"
     },

@@ -1,0 +1,86 @@
+{
+  "id": "tt2056785",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt2056785/img",
+  "background": "https://images.metahub.space/background/medium/tt2056785/img",
+  "genres": [
+    "Мультфильм",
+    "Приключения",
+    "Фэнтези"
+  ],
+  "runtime": "132 мин",
+  "imdbRating": "8.7",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "bJQGtSeLPII",
+      "type": "Trailer"
+    },
+    {
+      "source": "dtr5JL1zkiM",
+      "type": "Trailer"
+    },
+    {
+      "source": "POneS8h1jyU",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Ведьмин лес",
+  "description": "Издавна мир людей и земли сказочных существ разделяли дремучие леса. Пробраться через них не удавалось никому. Но сейчас обычная девчонка Прю просто обязана это сделать — ведь её младшего брата унесла прилетевшая из волшебной страны стая ворон. Ей придётся не только пройти опасными тропами и повстречаться с невиданными созданиями, но и сразиться с могучими силами зла. Вскоре Прю поймёт, что от её решений и поступков зависит не только счастье её семьи, но и судьба всего света.",
+  "aliases": [
+    "Ведьмин лес",
+    "Wildwood"
+  ],
+  "kpId": 628328,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt2056785.json",
+    "https://www.kinopoisk.ru/film/628328/"
+  ],
+  "year": "2026",
+  "imdbId": "tt2056785",
+  "ids": [
+    "tt2056785"
+  ],
+  "originalName": "Wildwood",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-15T19:48:27Z",
+  "sources": [
+    {
+      "title": "Ведьмин лес / Wildwood (2026) WEB-DLRip 1080p от New-Team | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:32599b1409f9f05c0b80320aca2ae80b5bf22ea4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 10329396346,
+      "size": "9.62 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Ведьмин лес / Wildwood (2026) WEB-DLRip 1080p от New-Team | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Ведьмин лес / Wildwood (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:3648c115d57c032d19a502db83a7206a26b92218&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 24642374860,
+      "size": "22.95 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Ведьмин лес / Wildwood (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Ведьмин лес / Wildwood (Трэвис Найт / Travis Knight) [2026, Великобритания, Канада, США, мультфильм, фэнтези, приключения, WEB-DLRip 720p] MVO (HDRezka Studio) + Dub (HDRezka Studio) + Original Eng + Sub Rus, Eng",
+      "magnet": "magnet:?xt=urn:btih:60CB34081A80C94E9E185B72C81A95CD0697790D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 5400921374,
+      "size": "5.03 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Ведьмин лес / Wildwood (Трэвис Найт / Travis Knight) [2026, Великобритания, Канада, США, мультфильм, фэнтези, приключения, WEB-DLRip 720p] MVO (HDRezka Studio) + Dub (HDRezka Studio) + Original Eng + Sub Rus, Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-15T19:48:27Z"
+}
