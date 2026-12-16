@@ -1,0 +1,93 @@
+{
+  "id": "tt35866986",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/611770269c69d6e15d0d9168fabd87ffea655fec5d2a0ef4ac2f1fda28968670.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f72046b9e8bec643534b1d161752d8678d11e42f2474eb970b42b912138d7da1.jpg",
+  "genres": [
+    "Боевик",
+    "Криминал",
+    "Триллер"
+  ],
+  "runtime": "126 мин",
+  "imdbRating": 6.5,
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "MVvWKh336m4",
+      "type": "Trailer"
+    },
+    {
+      "source": "B9XOzCUvFB8",
+      "type": "Trailer"
+    },
+    {
+      "source": "hoXld2b0TCs",
+      "type": "Trailer"
+    },
+    {
+      "source": "ORxw68y3lyw",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Как ограбить банк",
+  "description": "Анонимная банда грабителей банков рассказывает о своих нападениях в соцсетях, собирая множество лайков. Опытный агент ФБР и молодой инженер-программист пытаются вычислить личности преступников. Тем временем банда готовится совершить своё самое смелое ограбление.",
+  "aliases": [
+    "Как ограбить банк",
+    "How to Rob a Bank"
+  ],
+  "kpId": 7708133,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/7708133/"
+  ],
+  "year": "2026",
+  "imdbId": "tt35866986",
+  "ids": [
+    "tt35866986"
+  ],
+  "originalName": "How to Rob a Bank",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-16T11:54:28Z",
+  "sources": [
+    {
+      "title": "Как ограбить банк / How to Rob a Bank (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:44eb93a348a33bb741be3e4e9037c85271c6adee&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 9803262853,
+      "size": "9.13 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Как ограбить банк / How to Rob a Bank (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Как ограбить банк / How to Rob a Bank (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | TVShows, WinMedia, HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:aaefe841199e5280f323e8bfdf100de8a63863d3&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 20819853967,
+      "size": "19.39 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Как ограбить банк / How to Rob a Bank (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | TVShows, WinMedia, HDrezka Studio"
+    },
+    {
+      "title": "Как ограбить банк / How to Rob a Bank (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:5e3d18092f402bd39b439629acdc83e59c8e76ba&dn=How.to.Rob.a.Bank.2026.720p.AMZN.WEB-DL.H264_New-Team_il68k.mkv",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 5959267123,
+      "size": "5.55 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Как ограбить банк / How to Rob a Bank (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-15T19:48:27Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt35866986/img",
+    "background": "https://images.metahub.space/background/medium/tt35866986/img"
+  }
+}
