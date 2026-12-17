@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797474207,
-  "updatedAt": "2026-12-17T02:21:15Z",
+  "revision": 1797489039,
+  "updatedAt": "2026-12-17T06:30:37Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,150 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt29610775",
+      "ids": [
+        "tt29610775"
+      ],
+      "imdbId": "tt29610775",
+      "name": "Праздники",
+      "type": "series",
+      "year": "2023",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e62902844f9c296c7169a877c34f91dbde0e742c8f505f65d912606a8577db39.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/662b666fc500dd1fb2405696e996ad66b30cd8b5ad25aac2014a7da4a2b85c8d.jpg",
+      "description": "Майские праздники с традиционными шашлыками на даче, куда две дочери приезжают со своими женихами. Их ждет ссора во время подготовки к застолью, неожиданные признания, конфликт менталитетов и даже стрельба, но все же Пыжовы собрались вместе, а это значит, что друг другу они по-настоящему дороги.…",
+      "originalName": "Holidays",
+      "aliases": [
+        "Праздники",
+        "Holidays"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "imdbRating": "6.6",
+      "card": "cards/aeeeccabc881caf27c0ad07070f67e28854dea33efcbcf39dabd8d8771fbf582.json",
+      "sha256": "aeeeccabc881caf27c0ad07070f67e28854dea33efcbcf39dabd8d8771fbf582",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0459748",
+      "ids": [
+        "tt0459748"
+      ],
+      "imdbId": "tt0459748",
+      "name": "Generation П",
+      "type": "movie",
+      "year": "2011",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/d5cb3eaf68df7c94f8e71d1c075cb73ef983a39c0f9c5ae1c43896a7b82665eb.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3d62c61d1b406b9ed4c96b2158bc8972c0ec1be6c697cd581fe14c0ffd60b680.jpg",
+      "description": "Основанный на романе Виктора Пелевина фильм «Generation П» во многом строится на галлюцинациях - включая речь Че Гевары о том, почему и как телевидение разрушает человека. Однако через изменённую реальность проступает кропотливо восстановленная атмосфера Москвы в 90-е годы, на фоне которой и разв…",
+      "originalName": "Generation P",
+      "aliases": [
+        "Generation П",
+        "Generation P"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Фантастика"
+      ],
+      "imdbRating": "6.7",
+      "runtime": "112 мин",
+      "card": "cards/382e64da83c6b7622290e0bf72381775847bf15f4ba1a8d963111d33e3b68377.json",
+      "sha256": "382e64da83c6b7622290e0bf72381775847bf15f4ba1a8d963111d33e3b68377",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0107756",
+      "ids": [
+        "tt0107756"
+      ],
+      "imdbId": "tt0107756",
+      "name": "Орландо",
+      "type": "movie",
+      "year": "1992",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/5ec1a701579683f9bf827d0cdefdc317400a3ab51cc9eda6003bfaacdeb6bc6f.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3bfa93c84e2fae5244e7326f8d08d97e7b901c7a51ebf8301ea70c7df8a9cf8a.jpg",
+      "description": "XVII век, Лондон. Орландо — юноша-аристократ, андрогинный по моде того времени и серьезно настроенный превратить жизнь, о которой он знает так мало, в искусство, о котором он знает еще меньше.\nОрландо привлекает внимание стареющей королевы Елизаветы I, и ее величество приказывает ему не взрослеть…",
+      "originalName": "Orlando",
+      "aliases": [
+        "Орландо",
+        "Orlando"
+      ],
+      "genres": [
+        "Биография",
+        "Драма",
+        "Фэнтези"
+      ],
+      "imdbRating": "7.1",
+      "runtime": "94 мин",
+      "card": "cards/715a6c19479263bea2afb48029ecde0c55bffedbff03c11859de65cdbff0083c.json",
+      "sha256": "715a6c19479263bea2afb48029ecde0c55bffedbff03c11859de65cdbff0083c",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt34770550",
+      "ids": [
+        "tt34770550"
+      ],
+      "imdbId": "tt34770550",
+      "name": "Битва моторов",
+      "type": "movie",
+      "year": "2026",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/39b9b799f6a1d0b90eb5a2319eece16051d13beb3c4a455113e51a41a3369156.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9d5bfc23fefe204d22b86f95773be494580bbd3ecc84ab2f79ead5cf80ac0eae.jpg",
+      "description": "1908 год. Автолюбитель Андрей Нагель находит поддержку у инженера Дмитрия Бондарева. Вместе они собирают команду единомышленников и приступают к разработке автомобиля «Руссо-Балт». Когда проект оказывается под угрозой, Нагель принимает рискованное решение — доказать жизнеспособность их машины в л…",
+      "originalName": "Race to Monte Carlo",
+      "aliases": [
+        "Битва моторов",
+        "Race to Monte Carlo"
+      ],
+      "genres": [
+        "Драма",
+        "Приключения"
+      ],
+      "imdbRating": "6.8",
+      "runtime": "144 мин",
+      "card": "cards/7561f882854082a11bb9654a7c60f55c978fda274b2de6155392469a5e4dd12d.json",
+      "sha256": "7561f882854082a11bb9654a7c60f55c978fda274b2de6155392469a5e4dd12d",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt38517018",
+      "ids": [
+        "tt38517018"
+      ],
+      "imdbId": "tt38517018",
+      "name": "Химкинские ведьмы",
+      "type": "series",
+      "year": "2025",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/32f3316a0f327b8bd4a91725ea663af8bfb8fe54a3b7f2ff4adb1c4948c985e5.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c8d34001aa335202342126bedccf9f22eee0d884233335974d3ed6eb9ac3af5b.jpg",
+      "description": "Аферистки Марина, Света и Оля успешно выдают себя за медиумов, пока случайно не получают от уличной ведуньи реальный дар. Теперь Марина может слышать мысли, Света — видеть будущее, а Оля — мёртвых. Новые способности превращают жизни девушек в ад, поэтому подруги решают найти того, кто заберёт эти…",
+      "originalName": "Khimki Witches",
+      "aliases": [
+        "Химкинские ведьмы",
+        "Khimki Witches"
+      ],
+      "genres": [
+        "Комедия",
+        "Криминал"
+      ],
+      "imdbRating": "5.8",
+      "card": "cards/a315b568b0375b598af7f0d790a66bc16622731f782919ee37bf22029a6a4948.json",
+      "sha256": "a315b568b0375b598af7f0d790a66bc16622731f782919ee37bf22029a6a4948",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt35866986",
       "ids": [
@@ -4358,8 +4502,8 @@
       ],
       "imdbRating": "6.7",
       "runtime": "111 мин",
-      "card": "cards/19905b0bf33a0d982a54dd971e8995d84e87f6c0242414a6fa98e95f2a28c748.json",
-      "sha256": "19905b0bf33a0d982a54dd971e8995d84e87f6c0242414a6fa98e95f2a28c748",
+      "card": "cards/e44bd0efe2ea0575a0b8319bf89b45074a2bfdf3bebe8afdbef2f1ba2b45488f.json",
+      "sha256": "e44bd0efe2ea0575a0b8319bf89b45074a2bfdf3bebe8afdbef2f1ba2b45488f",
       "localized": true,
       "provider": "github"
     },
@@ -4537,8 +4681,8 @@
       ],
       "imdbRating": "8.2",
       "runtime": "180 мин",
-      "card": "cards/c025fcb87aae4477ce50c78fdd1ae659d8bfb5ede511f01edbc2264b7221d637.json",
-      "sha256": "c025fcb87aae4477ce50c78fdd1ae659d8bfb5ede511f01edbc2264b7221d637",
+      "card": "cards/ff669317356b82c62bf6da00980663d4ef7786dac041156f6eb30e22a2b7cbab.json",
+      "sha256": "ff669317356b82c62bf6da00980663d4ef7786dac041156f6eb30e22a2b7cbab",
       "localized": true,
       "provider": "github"
     },
@@ -5254,8 +5398,8 @@
       ],
       "imdbRating": "8.5",
       "runtime": "89 мин",
-      "card": "cards/093d5398b8d05453926061b3de64dab62f57f4b98b36eb010337b721af17ee1a.json",
-      "sha256": "093d5398b8d05453926061b3de64dab62f57f4b98b36eb010337b721af17ee1a",
+      "card": "cards/f165a6f4258de06558b9fe8e896ec924f9f079d596f3d354e6ca909e118c48d1.json",
+      "sha256": "f165a6f4258de06558b9fe8e896ec924f9f079d596f3d354e6ca909e118c48d1",
       "localized": true,
       "provider": "github"
     },
@@ -5284,8 +5428,8 @@
       ],
       "imdbRating": "7.9",
       "runtime": "116 мин",
-      "card": "cards/310d43b48c6333fa6f8185c9b910a517854d93d369ba89ca1e50243cb431f168.json",
-      "sha256": "310d43b48c6333fa6f8185c9b910a517854d93d369ba89ca1e50243cb431f168",
+      "card": "cards/e625a3795cd6e29c4243283a8ba5171ef2df7b101145d54caec257bd8b06a912.json",
+      "sha256": "e625a3795cd6e29c4243283a8ba5171ef2df7b101145d54caec257bd8b06a912",
       "localized": true,
       "provider": "github"
     },

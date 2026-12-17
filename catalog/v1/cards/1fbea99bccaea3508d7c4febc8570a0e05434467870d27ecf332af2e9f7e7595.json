@@ -1,0 +1,111 @@
+{
+  "id": "tt0459748",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt0459748/img",
+  "background": "https://images.metahub.space/background/medium/tt0459748/img",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Фантастика"
+  ],
+  "runtime": "112 мин",
+  "imdbRating": "6.7",
+  "releaseInfo": "2011",
+  "trailers": [
+    {
+      "source": "ch3KGQg9klc",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Generation П",
+  "description": "Основанный на романе Виктора Пелевина фильм «Generation П» во многом строится на галлюцинациях - включая речь Че Гевары о том, почему и как телевидение разрушает человека. Однако через изменённую реальность проступает кропотливо восстановленная атмосфера Москвы в 90-е годы, на фоне которой и разворачивается действие картины. Вавилен Татарский, нашедший себя в новой жизни в роли сотрудника рекламного агентства, занимается продвижением западных брендов, адаптируя их под «русскую ментальность». Умный и местами чудовищно смешной, насыщенный спецэффектами и откровениями фильм делает простой и понятной сложную историю о том, как бывшие пионеры стали рекламщиками на службе у богини Иштар, а «поколение Пепси» выбрало Coca-Cola.",
+  "aliases": [
+    "Generation П",
+    "Generation P"
+  ],
+  "kpId": 104893,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0459748.json",
+    "https://www.kinopoisk.ru/film/104893/"
+  ],
+  "year": "2011",
+  "imdbId": "tt0459748",
+  "ids": [
+    "tt0459748"
+  ],
+  "originalName": "Generation P",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-17T06:29:38Z",
+  "sources": [
+    {
+      "title": "Generation П (2011) BDRip 1080p | AVC",
+      "magnet": "magnet:?xt=urn:btih:ba3f3debc375dd2dd78da682e82350726aefe99e&dn=Generation.P.2011.BDRip.1080p.Rus.mkv&tr=http://tracker.bitru.org/announce&tr=udp://opentor.org:2710&tr=udp://bt.rutor.org:2710&tr=http://announce.opensharing.org:2710/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=udp://tracker.publicbt.com:80/announce&tr=udp://tracker.openbittorrent.com:80&tr=udp://open.demonii.com:1337&tr=udp://tracker.leechers-paradise.org:6969&tr=udp://tracker.coppersurfer.tk:6969&tr=udp://tracker.blackunicorn.xyz:6969&tr=http://retracker.local/announce&tr=udp://explodie.org:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://code2chicken.nl:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=http://vps02.net.orel.ru:80/announce&tr=http://tracker.files.fm:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · bitru",
+      "bytes": 4692251770,
+      "size": "4.37 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Generation П (2011) BDRip 1080p | AVC"
+    },
+    {
+      "title": "Generation П (Виктор Гинзбург) [2011, Россия, США, фантастика, драма, комедия, Blu-ray Disc 1080p]",
+      "magnet": "magnet:?xt=urn:btih:3C31775B5DFD1320C6932935FE0FA704ECA986F1&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 32974611415,
+      "size": "30.71 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Generation П (Виктор Гинзбург) [2011, Россия, США, фантастика, драма, комедия, Blu-ray Disc 1080p]"
+    },
+    {
+      "title": "Generation П (2011) WEB-DL-HEVC 2160p | 4K | SDR",
+      "magnet": "magnet:?xt=urn:btih:279392963d70f747d33f0a5beb29d5dcb083e1ee&dn=Generation.П.2160p.OKKO.WEB-DL.x265.SDR.mkv&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "4K",
+      "source": "JacRed · megapeer",
+      "bytes": 10082435727,
+      "size": "9.39 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Generation П (2011) WEB-DL-HEVC 2160p | 4K | SDR"
+    },
+    {
+      "title": "Generation П (Виктор Гинзбург) [2011, Россия, США, фантастика, драма, комедия, WEB-DL 2160p, SDR] + Original Rus",
+      "magnet": "magnet:?xt=urn:btih:417897F79B5788CB83819ECEB9AFEC818EE07B48&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=Generation%20%D0%9F%20(%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%20%D0%93%D0%B8%D0%BD%D0%B7%D0%B1%D1%83%D1%80%D0%B3)%20%5B2011%2C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%2C%20%D0%A1%D0%A8%D0%90%2C%20%D1%84%D0%B0%D0%BD%D1%82%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%2C%20WEB-DL%202160p%2C%20SDR%5D%20%2B%20Original%20Rus",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 10426033111,
+      "size": "9.71 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Generation П (Виктор Гинзбург) [2011, Россия, США, фантастика, драма, комедия, WEB-DL 2160p, SDR] + Original Rus"
+    },
+    {
+      "title": "Generation П (Виктор Гинзбург) [2011, Россия, США, фантастика, драма, комедия, BDRip 720p]",
+      "magnet": "magnet:?xt=urn:btih:29D5ECF01D8D805279901D25E214389345F5E049&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=Generation%20%D0%9F%20(%D0%92%D0%B8%D0%BA%D1%82%D0%BE%D1%80%20%D0%93%D0%B8%D0%BD%D0%B7%D0%B1%D1%83%D1%80%D0%B3)%20%5B2011%2C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%2C%20%D0%A1%D0%A8%D0%90%2C%20%D1%84%D0%B0%D0%BD%D1%82%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BA%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%2C%20BDRip%20720p%5D",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 6764573491,
+      "size": "6.30 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Generation П (Виктор Гинзбург) [2011, Россия, США, фантастика, драма, комедия, BDRip 720p]"
+    },
+    {
+      "title": "Generation П (2011) BDRip 720p | Лицензия",
+      "magnet": "magnet:?xt=urn:btih:6a3248fa83d95d331a8186869f443e8eabeca8c4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 6281389670,
+      "size": "5.85 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Generation П (2011) BDRip 720p | Лицензия"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-17T06:29:38Z"
+}

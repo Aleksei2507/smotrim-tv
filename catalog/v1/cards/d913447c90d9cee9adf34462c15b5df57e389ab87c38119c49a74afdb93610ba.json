@@ -1,0 +1,72 @@
+{
+  "id": "tt34770550",
+  "type": "movie",
+  "poster": "https://live.metahub.space/poster/small/tt34770550/img",
+  "background": "https://live.metahub.space/background/medium/tt34770550/img",
+  "genres": [
+    "Драма",
+    "Приключения"
+  ],
+  "runtime": "144 мин",
+  "imdbRating": "6.8",
+  "releaseInfo": "2026",
+  "trailers": [],
+  "name": "Битва моторов",
+  "description": "1908 год. Автолюбитель Андрей Нагель находит поддержку у инженера Дмитрия Бондарева. Вместе они собирают команду единомышленников и приступают к разработке автомобиля «Руссо-Балт». Когда проект оказывается под угрозой, Нагель принимает рискованное решение — доказать жизнеспособность их машины в легендарном Ралли Монако. Это шаг, который может поставить крест на проекте «Руссо-Балт».",
+  "aliases": [
+    "Битва моторов",
+    "Race to Monte Carlo"
+  ],
+  "kpId": 5505674,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt34770550.json",
+    "https://www.kinopoisk.ru/film/5505674/"
+  ],
+  "year": "2026",
+  "imdbId": "tt34770550",
+  "ids": [
+    "tt34770550"
+  ],
+  "originalName": "Race to Monte Carlo",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-17T06:29:38Z",
+  "sources": [
+    {
+      "title": "Битва моторов (2026) WEB-DL 1080p от ExKinoRay",
+      "magnet": "magnet:?xt=urn:btih:7ad220a770f336e9da587dd6bf56aee58fb9597d&dn=Bitva.motorov.2026.WEB-DL.1080p.ExKinoRay.mkv",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 5272072355,
+      "size": "4.91 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Битва моторов (2026) WEB-DL 1080p от ExKinoRay"
+    },
+    {
+      "title": "Битва моторов (2026) WEBRip [H.264/1080p]",
+      "magnet": "magnet:?xt=urn:btih:82FD07EF4D152771102D92E9F2F118302069FF59",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 4402341478,
+      "size": "4.10 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Битва моторов (2026) WEBRip [H.264/1080p]"
+    },
+    {
+      "title": "Битва моторов (Илья Маланин) [2026, Россия, приключения, драма, WEB-DL 2160p, SDR] Original Rus",
+      "magnet": "magnet:?xt=urn:btih:6BF22E64733DEC682CEBDC37463FB2939AD268C5&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 17609365913,
+      "size": "16.40 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Битва моторов (Илья Маланин) [2026, Россия, приключения, драма, WEB-DL 2160p, SDR] Original Rus"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-17T06:29:38Z"
+}
