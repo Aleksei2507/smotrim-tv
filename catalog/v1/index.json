@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797530293,
-  "updatedAt": "2026-12-17T17:54:22Z",
+  "revision": 1797545115,
+  "updatedAt": "2026-12-17T22:00:17Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -149,8 +149,8 @@
         "Криминал"
       ],
       "imdbRating": "5.8",
-      "card": "cards/0c295c820c3c5acac64252ab78654da69940da02679d1fd564888f4fdd1b5ebd.json",
-      "sha256": "0c295c820c3c5acac64252ab78654da69940da02679d1fd564888f4fdd1b5ebd",
+      "card": "cards/2cbc80a2945a81129a0c647df921651ae254c9f0a9ff6425901fff7df67fc474.json",
+      "sha256": "2cbc80a2945a81129a0c647df921651ae254c9f0a9ff6425901fff7df67fc474",
       "localized": true,
       "provider": "github"
     },
@@ -2431,8 +2431,8 @@
         "Криминал"
       ],
       "imdbRating": "6.5",
-      "card": "cards/bc8e9f7d36b9c04409f7fa28bdd999f8d5750d78e8c925c9cfc5a3f4beaa8446.json",
-      "sha256": "bc8e9f7d36b9c04409f7fa28bdd999f8d5750d78e8c925c9cfc5a3f4beaa8446",
+      "card": "cards/7c6d7cbffe79b09e0c98e6f6fc2583c79c99ef00ed04ace275845cab9ac2c111.json",
+      "sha256": "7c6d7cbffe79b09e0c98e6f6fc2583c79c99ef00ed04ace275845cab9ac2c111",
       "localized": true,
       "provider": "github"
     },
@@ -2519,8 +2519,8 @@
       ],
       "imdbRating": "8.7",
       "runtime": "22 мин",
-      "card": "cards/fc2dc10bc71dab341a3a886c6a879021c568dc4219ae59852533626eb87e7ba9.json",
-      "sha256": "fc2dc10bc71dab341a3a886c6a879021c568dc4219ae59852533626eb87e7ba9",
+      "card": "cards/6fd9bc0887fa92d817adc9984e21275ea58fa7985b336a996caa5190428eae9d.json",
+      "sha256": "6fd9bc0887fa92d817adc9984e21275ea58fa7985b336a996caa5190428eae9d",
       "localized": true,
       "provider": "github"
     },
@@ -2667,8 +2667,8 @@
       ],
       "imdbRating": "7.9",
       "runtime": "54 мин",
-      "card": "cards/16bf143d910f6ce1d61c7fb6c7abdf57ccf90955b7130d67327d065180c6b8a4.json",
-      "sha256": "16bf143d910f6ce1d61c7fb6c7abdf57ccf90955b7130d67327d065180c6b8a4",
+      "card": "cards/d52dd57ffbf2fcf5927e0201342c78b8779efbef90dec9ee286cc60f712ec2c3.json",
+      "sha256": "d52dd57ffbf2fcf5927e0201342c78b8779efbef90dec9ee286cc60f712ec2c3",
       "localized": true,
       "provider": "github"
     },
@@ -2786,8 +2786,8 @@
       ],
       "imdbRating": "7.9",
       "runtime": "41 мин",
-      "card": "cards/e02916648c2c4946c87fabf98aea17694450aeb41b505acf6bbda40503f4ab0e.json",
-      "sha256": "e02916648c2c4946c87fabf98aea17694450aeb41b505acf6bbda40503f4ab0e",
+      "card": "cards/34484fdff4b63dd2f9333a4379446137d901d3d3ab4cb687e0aadeb16fee3d28.json",
+      "sha256": "34484fdff4b63dd2f9333a4379446137d901d3d3ab4cb687e0aadeb16fee3d28",
       "localized": true,
       "provider": "github"
     },
@@ -3873,8 +3873,8 @@
         "Реалити-шоу",
         "Телеигра"
       ],
-      "card": "cards/1dac981bf6da8e36ff65f51cadc823df45cf12d0da0e724a2cb9a205b4f3a5ad.json",
-      "sha256": "1dac981bf6da8e36ff65f51cadc823df45cf12d0da0e724a2cb9a205b4f3a5ad",
+      "card": "cards/c1fa935f70fc8ada72d2a6cc4fc527644ceaca25365c488d76276d048bca7637.json",
+      "sha256": "c1fa935f70fc8ada72d2a6cc4fc527644ceaca25365c488d76276d048bca7637",
       "localized": true,
       "provider": "github"
     },
@@ -4949,8 +4949,8 @@
       ],
       "imdbRating": "8.1",
       "runtime": "59 мин",
-      "card": "cards/70c1549afe3e915a347d80cec9af94175755ca6f9149b4b8e695c1d4a82207ba.json",
-      "sha256": "70c1549afe3e915a347d80cec9af94175755ca6f9149b4b8e695c1d4a82207ba",
+      "card": "cards/b6713e3e27b5941873929d74993dec492edd6311aefca960d0fb19608ca09d62.json",
+      "sha256": "b6713e3e27b5941873929d74993dec492edd6311aefca960d0fb19608ca09d62",
       "localized": true,
       "provider": "github"
     },
