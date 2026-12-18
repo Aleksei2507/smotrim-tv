@@ -1,0 +1,666 @@
+{
+  "id": "tt29610775",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e62902844f9c296c7169a877c34f91dbde0e742c8f505f65d912606a8577db39.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/662b666fc500dd1fb2405696e996ad66b30cd8b5ad25aac2014a7da4a2b85c8d.jpg",
+  "genres": [
+    "Комедия"
+  ],
+  "imdbRating": "6.6",
+  "releaseInfo": "2023–",
+  "trailers": [],
+  "name": "Праздники",
+  "description": "Майские праздники с традиционными шашлыками на даче, куда две дочери приезжают со своими женихами. Их ждет ссора во время подготовки к застолью, неожиданные признания, конфликт менталитетов и даже стрельба, но все же Пыжовы собрались вместе, а это значит, что друг другу они по-настоящему дороги.\nКалендарные праздники будут сменяться профессиональными и семейными, а закончится всё годовщиной свадьбы родителей.",
+  "aliases": [
+    "Праздники"
+  ],
+  "kpId": 5401330,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/5401330/"
+  ],
+  "year": "2023",
+  "imdbId": "tt29610775",
+  "ids": [
+    "tt29610775"
+  ],
+  "originalName": "Holidays",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-18T08:09:41Z",
+  "videos": [
+    {
+      "id": "tt29610775:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Первое мая",
+      "description": "",
+      "released": "2023-11-06"
+    },
+    {
+      "id": "tt29610775:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "День ВМФ",
+      "description": "",
+      "released": "2023-11-06"
+    },
+    {
+      "id": "tt29610775:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "День рождения тестя",
+      "description": "",
+      "released": "2023-11-07"
+    },
+    {
+      "id": "tt29610775:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "День отца",
+      "description": "",
+      "released": "2023-11-07"
+    },
+    {
+      "id": "tt29610775:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "День полиции",
+      "description": "",
+      "released": "2023-11-08"
+    },
+    {
+      "id": "tt29610775:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "День Конституции",
+      "description": "",
+      "released": "2023-11-08"
+    },
+    {
+      "id": "tt29610775:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Новый год",
+      "description": "",
+      "released": "2023-11-09"
+    },
+    {
+      "id": "tt29610775:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Старый Новый год",
+      "description": "",
+      "released": "2023-11-09"
+    },
+    {
+      "id": "tt29610775:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Крещение",
+      "description": "",
+      "released": "2023-11-13"
+    },
+    {
+      "id": "tt29610775:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "День святого Валентина",
+      "description": "",
+      "released": "2023-11-13"
+    },
+    {
+      "id": "tt29610775:1:11",
+      "season": 1,
+      "episode": 11,
+      "title": "23 Февраля",
+      "description": "",
+      "released": "2023-11-13"
+    },
+    {
+      "id": "tt29610775:1:12",
+      "season": 1,
+      "episode": 12,
+      "title": "8 Марта",
+      "description": "",
+      "released": "2023-11-14"
+    },
+    {
+      "id": "tt29610775:1:13",
+      "season": 1,
+      "episode": 13,
+      "title": "Масленица",
+      "description": "",
+      "released": "2023-11-14"
+    },
+    {
+      "id": "tt29610775:1:14",
+      "season": 1,
+      "episode": 14,
+      "title": "Пасха",
+      "description": "",
+      "released": "2023-11-14"
+    },
+    {
+      "id": "tt29610775:1:15",
+      "season": 1,
+      "episode": 15,
+      "title": "Майские",
+      "description": "",
+      "released": "2023-11-15"
+    },
+    {
+      "id": "tt29610775:1:16",
+      "season": 1,
+      "episode": 16,
+      "title": "Годовщина свадьбы",
+      "description": "",
+      "released": "2023-11-15"
+    },
+    {
+      "id": "tt29610775:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Смотрины",
+      "description": "",
+      "released": "2024-11-11"
+    },
+    {
+      "id": "tt29610775:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Мальчишник",
+      "description": "",
+      "released": "2024-11-11"
+    },
+    {
+      "id": "tt29610775:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Девичник",
+      "description": "",
+      "released": "2024-11-12"
+    },
+    {
+      "id": "tt29610775:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Свадьба",
+      "description": "",
+      "released": "2024-11-12"
+    },
+    {
+      "id": "tt29610775:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "День учителя",
+      "description": "",
+      "released": "2024-11-13"
+    },
+    {
+      "id": "tt29610775:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Хэллоуин",
+      "description": "",
+      "released": "2024-11-13"
+    },
+    {
+      "id": "tt29610775:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "День матери",
+      "description": "",
+      "released": "2024-11-14"
+    },
+    {
+      "id": "tt29610775:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Новый год",
+      "description": "",
+      "released": "2024-11-14"
+    },
+    {
+      "id": "tt29610775:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "День святого Валентина",
+      "description": "",
+      "released": "2024-11-18"
+    },
+    {
+      "id": "tt29610775:2:10",
+      "season": 2,
+      "episode": 10,
+      "title": "23 февраля",
+      "description": "",
+      "released": "2024-11-18"
+    },
+    {
+      "id": "tt29610775:2:11",
+      "season": 2,
+      "episode": 11,
+      "title": "8 Марта",
+      "description": "",
+      "released": "2024-11-19"
+    },
+    {
+      "id": "tt29610775:2:12",
+      "season": 2,
+      "episode": 12,
+      "title": "Выписка",
+      "description": "",
+      "released": "2024-11-19"
+    },
+    {
+      "id": "tt29610775:2:13",
+      "season": 2,
+      "episode": 13,
+      "title": "Первомай",
+      "description": "",
+      "released": "2024-11-20"
+    },
+    {
+      "id": "tt29610775:2:14",
+      "season": 2,
+      "episode": 14,
+      "title": "Майские",
+      "description": "",
+      "released": "2024-11-20"
+    },
+    {
+      "id": "tt29610775:2:15",
+      "season": 2,
+      "episode": 15,
+      "title": "День рождения тёщи",
+      "description": "",
+      "released": "2024-11-21"
+    },
+    {
+      "id": "tt29610775:2:16",
+      "season": 2,
+      "episode": 16,
+      "title": "Новоселье",
+      "description": "",
+      "released": "2024-11-21"
+    },
+    {
+      "id": "tt29610775:2:17",
+      "season": 2,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": "2024-11-25T00:00:00.000Z"
+    },
+    {
+      "id": "tt29610775:2:18",
+      "season": 2,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": "2024-11-26T00:00:00.000Z"
+    },
+    {
+      "id": "tt29610775:2:19",
+      "season": 2,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": "2024-11-27T00:00:00.000Z"
+    },
+    {
+      "id": "tt29610775:2:20",
+      "season": 2,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": "2024-11-28T00:00:00.000Z"
+    },
+    {
+      "id": "tt29610775:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2025-12-15"
+    },
+    {
+      "id": "tt29610775:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2025-12-15"
+    },
+    {
+      "id": "tt29610775:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2025-12-16"
+    },
+    {
+      "id": "tt29610775:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2025-12-16"
+    },
+    {
+      "id": "tt29610775:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2025-12-17"
+    },
+    {
+      "id": "tt29610775:3:6",
+      "season": 3,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2025-12-17"
+    },
+    {
+      "id": "tt29610775:3:7",
+      "season": 3,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt29610775:3:8",
+      "season": 3,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt29610775:3:9",
+      "season": 3,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2025-12-22"
+    },
+    {
+      "id": "tt29610775:3:10",
+      "season": 3,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2025-12-22"
+    },
+    {
+      "id": "tt29610775:3:11",
+      "season": 3,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2025-12-23"
+    },
+    {
+      "id": "tt29610775:3:12",
+      "season": 3,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2025-12-23"
+    },
+    {
+      "id": "tt29610775:3:13",
+      "season": 3,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2025-12-24"
+    },
+    {
+      "id": "tt29610775:3:14",
+      "season": 3,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2025-12-24"
+    },
+    {
+      "id": "tt29610775:3:15",
+      "season": 3,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2025-12-25"
+    },
+    {
+      "id": "tt29610775:3:16",
+      "season": 3,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2025-12-25"
+    },
+    {
+      "id": "tt29610775:4:1",
+      "season": 4,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-12-14"
+    },
+    {
+      "id": "tt29610775:4:2",
+      "season": 4,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-14"
+    },
+    {
+      "id": "tt29610775:4:3",
+      "season": 4,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-12-15"
+    },
+    {
+      "id": "tt29610775:4:4",
+      "season": 4,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-12-15"
+    },
+    {
+      "id": "tt29610775:4:5",
+      "season": 4,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-12-16"
+    },
+    {
+      "id": "tt29610775:4:6",
+      "season": 4,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-12-16"
+    },
+    {
+      "id": "tt29610775:4:7",
+      "season": 4,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2026-12-17"
+    },
+    {
+      "id": "tt29610775:4:8",
+      "season": 4,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-12-17"
+    },
+    {
+      "id": "tt29610775:4:9",
+      "season": 4,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:10",
+      "season": 4,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:11",
+      "season": 4,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:12",
+      "season": 4,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:13",
+      "season": 4,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:14",
+      "season": 4,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:15",
+      "season": 4,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:16",
+      "season": 4,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:17",
+      "season": 4,
+      "episode": 17,
+      "title": "Серия 17",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:18",
+      "season": 4,
+      "episode": 18,
+      "title": "Серия 18",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:19",
+      "season": 4,
+      "episode": 19,
+      "title": "Серия 19",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt29610775:4:20",
+      "season": 4,
+      "episode": 20,
+      "title": "Серия 20",
+      "description": "",
+      "released": ""
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    },
+    {
+      "number": 4,
+      "name": "Сезон 4"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Праздники [1 сезон: 1-6 серии из 16] (2023) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:9b48639f11cc0302bc53b4688378bd509c84c21a&dn=Prazdniki.S01.WEB-DL.1080p.MrMittens&tr=udp://tracker.openbittorrent.com:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://explodie.org:6969",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 4745938862,
+      "size": "4.42 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Праздники [1 сезон: 1-6 серии из 16] (2023) WEBRip 1080p"
+    },
+    {
+      "title": "Праздники [2 сезон: 1-10 серии] (2024) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:04de593b705e5e48a0489520117f052e9740c211&dn=Prazdniki.S02.2024.WEB-DL.1080p.ExKinoRay&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 8171175280,
+      "size": "7.61 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Праздники [2 сезон: 1-10 серии] (2024) WEBRip 1080p"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-18T05:50:10Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt29610775/img",
+    "background": "https://live.metahub.space/background/medium/tt29610775/img"
+  }
+}
