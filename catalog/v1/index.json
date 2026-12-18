@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797545115,
-  "updatedAt": "2026-12-17T22:00:17Z",
+  "revision": 1797557687,
+  "updatedAt": "2026-12-18T01:28:55Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -2431,8 +2431,8 @@
         "Криминал"
       ],
       "imdbRating": "6.5",
-      "card": "cards/7c6d7cbffe79b09e0c98e6f6fc2583c79c99ef00ed04ace275845cab9ac2c111.json",
-      "sha256": "7c6d7cbffe79b09e0c98e6f6fc2583c79c99ef00ed04ace275845cab9ac2c111",
+      "card": "cards/b1688413307ae8c22c617208e61346ee6bb9fef9dfb40c4218e388bbac128f0e.json",
+      "sha256": "b1688413307ae8c22c617208e61346ee6bb9fef9dfb40c4218e388bbac128f0e",
       "localized": true,
       "provider": "github"
     },
@@ -2608,8 +2608,8 @@
       ],
       "imdbRating": "8.0",
       "runtime": "49 мин",
-      "card": "cards/b478d827e42dfb373ede05b37bc983765d4700c9345dd1f37f8c456bef712703.json",
-      "sha256": "b478d827e42dfb373ede05b37bc983765d4700c9345dd1f37f8c456bef712703",
+      "card": "cards/68911992b926552ba2bb319a799c88eb70ceac67ae6c05e0933d39eb91112363.json",
+      "sha256": "68911992b926552ba2bb319a799c88eb70ceac67ae6c05e0933d39eb91112363",
       "localized": true,
       "provider": "github"
     },
