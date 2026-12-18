@@ -1,0 +1,51 @@
+{
+  "id": "tt0439581",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt0439581/img",
+  "background": "https://images.metahub.space/background/medium/tt0439581/img",
+  "genres": [
+    "Драма",
+    "Детектив",
+    "Фантастика"
+  ],
+  "runtime": "109 мин",
+  "imdbRating": "6.9",
+  "releaseInfo": "2006",
+  "trailers": [],
+  "name": "Гадкие лебеди",
+  "description": "В городе-призраке с интернатом для одаренных детей подрастает племя молодое и пугающе странное, чьими учителями являются мокрецы — то ли мутанты, то ли пришельцы. В городе происходит беспричинное изменение климата, напоминающее вселенский потоп, а вокруг вьются бесчисленные комиссии, спецслужбы и спецагенты, изучающие эту аномалию. Писатель Виктор Банев вынужден вести собственное расследование явления, так как среди детей интерната находится его дочь.",
+  "aliases": [
+    "Гадкие лебеди",
+    "The Ugly Swans"
+  ],
+  "kpId": 197352,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0439581.json",
+    "https://www.kinopoisk.ru/film/197352/"
+  ],
+  "year": "2006",
+  "imdbId": "tt0439581",
+  "ids": [
+    "tt0439581"
+  ],
+  "originalName": "The Ugly Swans",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-18T05:50:10Z",
+  "sources": [
+    {
+      "title": "Гадкие лебеди (Константин Лопушанский) [2006, Россия, Франция, Швейцария, мистический триллер, WEB-DL 1080p] + Sub Eng + Original Rus",
+      "magnet": "magnet:?xt=urn:btih:6BCAAAE7C7E222F3B00B71A837F46161B43DE366&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 4713726607,
+      "size": "4.39 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Гадкие лебеди (Константин Лопушанский) [2006, Россия, Франция, Швейцария, мистический триллер, WEB-DL 1080p] + Sub Eng + Original Rus"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-18T05:50:10Z"
+}

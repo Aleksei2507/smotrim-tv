@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797557687,
-  "updatedAt": "2026-12-18T01:28:55Z",
+  "revision": 1797573104,
+  "updatedAt": "2026-12-18T05:51:42Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,94 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt13686040",
+      "ids": [
+        "tt13686040"
+      ],
+      "imdbId": "tt13686040",
+      "name": "КАРАнтин",
+      "type": "movie",
+      "year": "2021",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2989f158fb321456269831be53a3913df668c139e6a68aae536ec09326d37bf0.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/363fc5ae8fd87d87967c81d6984cac450c9214313cb750a78ea21d7ea2aeb8b0.jpg",
+      "description": "Главный герой фильма, Феликс, пишет дневник. Уже более 20 лет он не выходит из бункера. Его единственные спутники это призраки прошлого. Он пытается найти объяснение роковому ходу событий истории, которое погубило всю землю. Чувство вины не покидает его, так как он считает, что мог бы предотврати…",
+      "originalName": "Quarantine",
+      "aliases": [
+        "КАРАнтин",
+        "Quarantine",
+        "KARAntin"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "imdbRating": "8.8",
+      "runtime": "74 мин",
+      "card": "cards/84a99428346a0f29928f9c9a8d4a652e8cac7fcf5d84ed7b212de6bc3dbc584d.json",
+      "sha256": "84a99428346a0f29928f9c9a8d4a652e8cac7fcf5d84ed7b212de6bc3dbc584d",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt2328813",
+      "ids": [
+        "tt2328813"
+      ],
+      "imdbId": "tt2328813",
+      "name": "Трудно быть богом",
+      "type": "movie",
+      "year": "2013",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e416619539ce779522424ff02fcad38a4767347dcf07bd2de202069d112c8aaa.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/32dd4cbc44434500838c1d661b2096fa6dfe40b3192f8e098518f53c651697fb.jpg",
+      "description": "На планете, погружённой в глухое Средневековье, работают наблюдатели-земляне, которые пытаются бережно подправлять ход событий, не нарушая логического развития истории. Главный герой, дон Румата Эсторский, осознавая свою задачу сохранения нейтралитета, тем не менее, не выдерживает, когда в Аркана…",
+      "originalName": "Hard to Be a God",
+      "aliases": [
+        "Трудно быть богом",
+        "Hard to Be a God"
+      ],
+      "genres": [
+        "Драма",
+        "Фантастика"
+      ],
+      "imdbRating": "6.5",
+      "runtime": "178 мин",
+      "card": "cards/f3dbffd44e38b2a101bdf2bef98c9461ce948470ce1fd9e810026877cce1bc27.json",
+      "sha256": "f3dbffd44e38b2a101bdf2bef98c9461ce948470ce1fd9e810026877cce1bc27",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0439581",
+      "ids": [
+        "tt0439581"
+      ],
+      "imdbId": "tt0439581",
+      "name": "Гадкие лебеди",
+      "type": "movie",
+      "year": "2006",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/d479b5520e24b64c800b416854f747fddbc17c220daea7a0cce0c75d89f8cf0b.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/23516e917860fe5059b553a8ebfb9c2c7f7c1b7f14fa7fd6206902a6d0f283c1.jpg",
+      "description": "В городе-призраке с интернатом для одаренных детей подрастает племя молодое и пугающе странное, чьими учителями являются мокрецы — то ли мутанты, то ли пришельцы. В городе происходит беспричинное изменение климата, напоминающее вселенский потоп, а вокруг вьются бесчисленные комиссии, спецслужбы и…",
+      "originalName": "The Ugly Swans",
+      "aliases": [
+        "Гадкие лебеди",
+        "The Ugly Swans"
+      ],
+      "genres": [
+        "Драма",
+        "Детектив",
+        "Фантастика"
+      ],
+      "imdbRating": "6.9",
+      "runtime": "109 мин",
+      "card": "cards/ecb1bb36e17d4a2cfb9e3db704e184beb470ae634ddbd21fdf5aa71cff76035b.json",
+      "sha256": "ecb1bb36e17d4a2cfb9e3db704e184beb470ae634ddbd21fdf5aa71cff76035b",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt29610775",
       "ids": [
@@ -25,15 +113,14 @@
       "description": "Майские праздники с традиционными шашлыками на даче, куда две дочери приезжают со своими женихами. Их ждет ссора во время подготовки к застолью, неожиданные признания, конфликт менталитетов и даже стрельба, но все же Пыжовы собрались вместе, а это значит, что друг другу они по-настоящему дороги.…",
       "originalName": "Holidays",
       "aliases": [
-        "Праздники",
-        "Holidays"
+        "Праздники"
       ],
       "genres": [
         "Комедия"
       ],
       "imdbRating": "6.6",
-      "card": "cards/faea21806c8de35139e497f5bebbcd43df7dca9281bc5c6fffa7673b0e7a9674.json",
-      "sha256": "faea21806c8de35139e497f5bebbcd43df7dca9281bc5c6fffa7673b0e7a9674",
+      "card": "cards/511c4b4469e413d4e48ffe900b7618b02369c8d759b40a53ca6ec5c649936a8e.json",
+      "sha256": "511c4b4469e413d4e48ffe900b7618b02369c8d759b40a53ca6ec5c649936a8e",
       "localized": true,
       "provider": "github"
     },
@@ -52,8 +139,7 @@
       "description": "Основанный на романе Виктора Пелевина фильм «Generation П» во многом строится на галлюцинациях - включая речь Че Гевары о том, почему и как телевидение разрушает человека. Однако через изменённую реальность проступает кропотливо восстановленная атмосфера Москвы в 90-е годы, на фоне которой и разв…",
       "originalName": "Generation P",
       "aliases": [
-        "Generation П",
-        "Generation P"
+        "Generation П"
       ],
       "genres": [
         "Комедия",
@@ -62,8 +148,8 @@
       ],
       "imdbRating": "6.7",
       "runtime": "112 мин",
-      "card": "cards/382e64da83c6b7622290e0bf72381775847bf15f4ba1a8d963111d33e3b68377.json",
-      "sha256": "382e64da83c6b7622290e0bf72381775847bf15f4ba1a8d963111d33e3b68377",
+      "card": "cards/42d471fdcaef00e842c4abe42182b305c0c5479489f0e8ab7c807cf4f5e8eba4.json",
+      "sha256": "42d471fdcaef00e842c4abe42182b305c0c5479489f0e8ab7c807cf4f5e8eba4",
       "localized": true,
       "provider": "github"
     },
@@ -92,8 +178,8 @@
       ],
       "imdbRating": "7.1",
       "runtime": "94 мин",
-      "card": "cards/715a6c19479263bea2afb48029ecde0c55bffedbff03c11859de65cdbff0083c.json",
-      "sha256": "715a6c19479263bea2afb48029ecde0c55bffedbff03c11859de65cdbff0083c",
+      "card": "cards/3794ff9ba5408edf825eef3e8f022e71fd3bf52dd721a899ce6dc23df3028346.json",
+      "sha256": "3794ff9ba5408edf825eef3e8f022e71fd3bf52dd721a899ce6dc23df3028346",
       "localized": true,
       "provider": "github"
     },
@@ -112,8 +198,7 @@
       "description": "1908 год. Автолюбитель Андрей Нагель находит поддержку у инженера Дмитрия Бондарева. Вместе они собирают команду единомышленников и приступают к разработке автомобиля «Руссо-Балт». Когда проект оказывается под угрозой, Нагель принимает рискованное решение — доказать жизнеспособность их машины в л…",
       "originalName": "Race to Monte Carlo",
       "aliases": [
-        "Битва моторов",
-        "Race to Monte Carlo"
+        "Битва моторов"
       ],
       "genres": [
         "Драма",
@@ -121,8 +206,8 @@
       ],
       "imdbRating": "6.8",
       "runtime": "144 мин",
-      "card": "cards/7561f882854082a11bb9654a7c60f55c978fda274b2de6155392469a5e4dd12d.json",
-      "sha256": "7561f882854082a11bb9654a7c60f55c978fda274b2de6155392469a5e4dd12d",
+      "card": "cards/9a5c9a878657632a3fd9501d49822b04062b6ec9f2210bb8b405f19c5f8bf90d.json",
+      "sha256": "9a5c9a878657632a3fd9501d49822b04062b6ec9f2210bb8b405f19c5f8bf90d",
       "localized": true,
       "provider": "github"
     },
@@ -141,16 +226,15 @@
       "description": "Аферистки Марина, Света и Оля успешно выдают себя за медиумов, пока случайно не получают от уличной ведуньи реальный дар. Теперь Марина может слышать мысли, Света — видеть будущее, а Оля — мёртвых. Новые способности превращают жизни девушек в ад, поэтому подруги решают найти того, кто заберёт эти…",
       "originalName": "Khimki Witches",
       "aliases": [
-        "Химкинские ведьмы",
-        "Khimki Witches"
+        "Химкинские ведьмы"
       ],
       "genres": [
         "Комедия",
         "Криминал"
       ],
       "imdbRating": "5.8",
-      "card": "cards/2cbc80a2945a81129a0c647df921651ae254c9f0a9ff6425901fff7df67fc474.json",
-      "sha256": "2cbc80a2945a81129a0c647df921651ae254c9f0a9ff6425901fff7df67fc474",
+      "card": "cards/84f1b5f8254f233ba96d95ea20ecec2b7ffdcb68e09155b1fabed0eac4981f71.json",
+      "sha256": "84f1b5f8254f233ba96d95ea20ecec2b7ffdcb68e09155b1fabed0eac4981f71",
       "localized": true,
       "provider": "github"
     },
@@ -4741,8 +4825,8 @@
       ],
       "imdbRating": "6.7",
       "runtime": "110 мин",
-      "card": "cards/85ecb1f0f001922c2e3d68726e99873450a8175dc8a7e76aafb9e8e15bee945d.json",
-      "sha256": "85ecb1f0f001922c2e3d68726e99873450a8175dc8a7e76aafb9e8e15bee945d",
+      "card": "cards/4eedfb3cfbda3e34253e522dd6dfbc1793ebd42cf0ae049bcb93ba032c477877.json",
+      "sha256": "4eedfb3cfbda3e34253e522dd6dfbc1793ebd42cf0ae049bcb93ba032c477877",
       "localized": true,
       "provider": "github"
     },

@@ -1,0 +1,88 @@
+{
+  "id": "tt2328813",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt2328813/img",
+  "background": "https://images.metahub.space/background/medium/tt2328813/img",
+  "genres": [
+    "Драма",
+    "Фантастика"
+  ],
+  "runtime": "178 мин",
+  "imdbRating": "6.5",
+  "releaseInfo": "2013",
+  "trailers": [
+    {
+      "source": "11sMDQIgggA",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Трудно быть богом",
+  "description": "На планете, погружённой в глухое Средневековье, работают наблюдатели-земляне, которые пытаются бережно подправлять ход событий, не нарушая логического развития истории. Главный герой, дон Румата Эсторский, осознавая свою задачу сохранения нейтралитета, тем не менее, не выдерживает, когда в Арканаре (одном из городов планеты) захватывает власть «чёрное братство», свергнувшее господство «серых», столь же отвратительных, но не столь кровавых. Румата берётся за меч, чтобы покарать злодеев, и тем самым нарушает все правила и закономерности, вмешиваясь в чужой исторический процесс.",
+  "aliases": [
+    "Трудно быть богом",
+    "Hard to Be a God"
+  ],
+  "kpId": 40783,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt2328813.json",
+    "https://www.kinopoisk.ru/film/40783/"
+  ],
+  "year": "2013",
+  "imdbId": "tt2328813",
+  "ids": [
+    "tt2328813"
+  ],
+  "originalName": "Hard to Be a God",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-18T05:50:10Z",
+  "sources": [
+    {
+      "title": "Трудно быть Богом / Hard to Be a God / Es ist schwer ein Gott zu sein (Алексей Герман) [2013, Россия, фантастика, драма, Blu-ray disc 1080p] [Deu Transfer] Original Rus + Sub Deu",
+      "magnet": "magnet:?xt=urn:btih:E225E13B5CC8A7AFDA358C812AF78A1758539464&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%D0%A2%D1%80%D1%83%D0%B4%D0%BD%D0%BE%20%D0%B1%D1%8B%D1%82%D1%8C%20%D0%91%D0%BE%D0%B3%D0%BE%D0%BC%20%2F%20Hard%20to%20Be%20a%20God%20%2F%20Es%20ist%20schwer%20ein%20Gott%20zu%20sein%20(%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9%20%D0%93%D0%B5%D1%80%D0%BC%D0%B0%D0%BD)%20%5B2013%2C%20%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F%2C%20%D1%84%D0%B0%D0%BD%D1%82%D0%B0%D1%81%D1%82%D0%B8%D0%BA%D0%B0%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20Blu-ray%20disc%201080p%5D%20%5BDeu%20Tran",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 47556025384,
+      "size": "44.29 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Трудно быть Богом / Hard to Be a God / Es ist schwer ein Gott zu sein (Алексей Герман) [2013, Россия, фантастика, драма, Blu-ray disc 1080p] [Deu Transfer] Original Rus + Sub Deu"
+    },
+    {
+      "title": "Трудно быть Богом (Алексей Герман) [2013, Россия, фантастика, драма, Blu-ray disc 1080p] + Sub Eng + Original Rus",
+      "magnet": "magnet:?xt=urn:btih:52344A92528AC4CCF2C37F377DCBADCEAC68C75F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 49241800048,
+      "size": "45.86 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Трудно быть Богом (Алексей Герман) [2013, Россия, фантастика, драма, Blu-ray disc 1080p] + Sub Eng + Original Rus"
+    },
+    {
+      "title": "Трудно быть Богом (Алексей Герман) [2013, Россия, фантастика, драма, WEB-DL 720p]",
+      "magnet": "magnet:?xt=urn:btih:E3AF876EE4304C47758625CEC435A7F03444F1DC&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 6120328396,
+      "size": "5.70 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Трудно быть Богом (Алексей Герман) [2013, Россия, фантастика, драма, WEB-DL 720p]"
+    },
+    {
+      "title": "Трудно быть Богом (2013) WEB-DL [H.264/720p]",
+      "magnet": "magnet:?xt=urn:btih:5C78939F583CF9E8156838A18D3CB562BFD514A0",
+      "quality": "720p",
+      "source": "JacRed · nnmclub",
+      "bytes": 6120328396,
+      "size": "5.70 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Трудно быть Богом (2013) WEB-DL [H.264/720p]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-18T05:50:10Z"
+}

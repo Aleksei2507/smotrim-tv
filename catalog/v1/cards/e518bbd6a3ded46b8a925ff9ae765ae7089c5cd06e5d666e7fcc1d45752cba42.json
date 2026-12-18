@@ -1,0 +1,70 @@
+{
+  "id": "tt13686040",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt13686040/img",
+  "background": "https://images.metahub.space/background/medium/tt13686040/img",
+  "genres": [
+    "Драма"
+  ],
+  "runtime": "74 мин",
+  "imdbRating": "8.8",
+  "releaseInfo": "2021",
+  "trailers": [
+    {
+      "source": "DRypYPQeHvs",
+      "type": "Trailer"
+    },
+    {
+      "source": "9XOcDgKh1Yk",
+      "type": "Trailer"
+    }
+  ],
+  "name": "КАРАнтин",
+  "description": "Главный герой фильма, Феликс, пишет дневник. Уже более 20 лет он не выходит из бункера. Его единственные спутники это призраки прошлого. Он пытается найти объяснение роковому ходу событий истории, которое погубило всю землю. Чувство вины не покидает его, так как он считает, что мог бы предотвратить апокалипсис и гибель близкого человека.",
+  "aliases": [
+    "КАРАнтин",
+    "Quarantine",
+    "KARAntin"
+  ],
+  "kpId": 4419511,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt13686040.json",
+    "https://www.kinopoisk.ru/film/4419511/"
+  ],
+  "year": "2021",
+  "imdbId": "tt13686040",
+  "ids": [
+    "tt13686040"
+  ],
+  "originalName": "Quarantine",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-18T05:50:10Z",
+  "sources": [
+    {
+      "title": "КАРАнтин / KARAntin / Quarantine (Диана Ринго) [2021, Россия, Финляндия, фантастика, драма, артхаус, WEB-DL 1080p] Original Rus + Sub Eng, Deu",
+      "magnet": "magnet:?xt=urn:btih:1995621CB065C4E04D159E85829C8B05E87185EE&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 3285649981,
+      "size": "3.06 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "КАРАнтин / KARAntin / Quarantine (Диана Ринго) [2021, Россия, Финляндия, фантастика, драма, артхаус, WEB-DL 1080p] Original Rus + Sub Eng, Deu"
+    },
+    {
+      "title": "КАРАнтин / KARAntin (Диана Ринго) [2021, Россия, Финляндия, фантастика, драма, артхаус, WEBRip 1080p] [Без хардсаба] Original Rus",
+      "magnet": "magnet:?xt=urn:btih:0E6640C2A59C1BF64D3EF5C3AA4502F71A1D3E1B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 1739461754,
+      "size": "1.62 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "КАРАнтин / KARAntin (Диана Ринго) [2021, Россия, Финляндия, фантастика, драма, артхаус, WEBRip 1080p] [Без хардсаба] Original Rus"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-18T05:50:10Z"
+}
