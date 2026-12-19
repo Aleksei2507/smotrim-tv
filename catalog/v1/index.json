@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797643100,
-  "updatedAt": "2026-12-19T01:15:19Z",
+  "revision": 1797658860,
+  "updatedAt": "2026-12-19T05:41:00Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,126 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt0442730",
+      "ids": [
+        "tt0442730"
+      ],
+      "imdbId": "tt0442730",
+      "name": "Тайны следствия",
+      "type": "series",
+      "year": "2000",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/560a8f2a4a01b92163c383ce1f9a07f3941050203a7fce476af5c6bfd9f03074.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/37c857789b5854cc1706d190418870e39d4040f71982b8bff94f6fa557101faa.jpg",
+      "description": "Истории нелегких будней работников прокуратуры, ежедневно лицом к лицу сталкивающихся с жестоким миром преступности.",
+      "originalName": "Secrecy of the Investigation",
+      "aliases": [
+        "Тайны следствия",
+        "Secrecy of the Investigation"
+      ],
+      "genres": [
+        "Детектив",
+        "Драма",
+        "Криминал"
+      ],
+      "imdbRating": "6.2",
+      "runtime": "45 мин",
+      "card": "cards/4277da1756eac5790b00d95cda091827eb98941427d377627ee5d887cab81b36.json",
+      "sha256": "4277da1756eac5790b00d95cda091827eb98941427d377627ee5d887cab81b36",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt31842126",
+      "ids": [
+        "tt31842126"
+      ],
+      "imdbId": "tt31842126",
+      "name": "Хорошая дочь",
+      "type": "series",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/85c4b5bd0c90db84c47a864eae0f401f9c5275b6e4fcf05341afa48ef51fec64.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e5d3ae8ddc3f60c4a9730a71a26c4f466f837a145f1d682aa34247c3e5958a73.jpg",
+      "description": "Пайквилл, штат Джорджия. Спустя 28 лет Шарлотт и Саманта Куинн не до конца оправились после нападения, которое унесло жизнь их матери. Шарлотт пошла по стопам отца и работает адвокатом в родном городе, тогда как Саманта занимается патентным правом в Нью-Йорке и почти не общается с сестрой.\nКогда…",
+      "originalName": "The Good Daughter",
+      "aliases": [
+        "Хорошая дочь",
+        "The Good Daughter"
+      ],
+      "genres": [
+        "Криминал",
+        "Драма",
+        "Триллер"
+      ],
+      "imdbRating": "",
+      "runtime": "52 мин",
+      "card": "cards/61af20cd01f3d74d37aabe1083e7e2a28f6f1226797bf1d1e74d2493bc76375e.json",
+      "sha256": "61af20cd01f3d74d37aabe1083e7e2a28f6f1226797bf1d1e74d2493bc76375e",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt28535715",
+      "ids": [
+        "tt28535715"
+      ],
+      "imdbId": "tt28535715",
+      "name": "Кит: Во тьме глубин",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f5a29f57bd1124642a494159bea0d0c03f1a56e229ed86cc87460dac868039fa.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fd7a9be29ed1cfddc5658ab171400a11ead181da6ed63b4a0925685ed9fb5e38.jpg",
+      "description": "Калифорния. Молодой аквалангист Джей Гардинер погружается в океан в поисках останков своего отца. Парень оказывается не в том месте, не в то время, и его утягивает за собой гигантский кальмар, которого проглатывает кашалот. Теперь у Джея есть час, чтобы выбраться из кита, пока у него не закончилс…",
+      "originalName": "Whalefall",
+      "aliases": [
+        "Кит: Во тьме глубин",
+        "Whalefall"
+      ],
+      "genres": [
+        "Приключения",
+        "Драма",
+        "Ужасы"
+      ],
+      "imdbRating": 6.6,
+      "runtime": "106 мин",
+      "card": "cards/1574fddc2176b1d05b3f3d8f7e81e0fa27d0bb27434638e07c173d70feee149d.json",
+      "sha256": "1574fddc2176b1d05b3f3d8f7e81e0fa27d0bb27434638e07c173d70feee149d",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt18224594",
+      "ids": [
+        "tt18224594"
+      ],
+      "imdbId": "tt18224594",
+      "name": "Бегущий по лезвию 2099",
+      "type": "series",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3275e190fba610f327aa574ece07bce02905fc4a004241110af476e0d6c97980.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0cc503c68bc6e4507338f833d276e41bcae3aed0597432726ab728ed0c45f8a5.jpg",
+      "description": "американский мини-сериал Prime Video",
+      "originalName": "Blade Runner 2099",
+      "aliases": [
+        "Бегущий по лезвию 2099",
+        "Blade Runner 2099"
+      ],
+      "genres": [
+        "Боевик",
+        "Драма",
+        "Детектив"
+      ],
+      "imdbRating": "",
+      "runtime": "57 мин",
+      "card": "cards/55ca208caf237fa3bac02dc4da40d6f4a43211053cced81111dcf7a5752e99e5.json",
+      "sha256": "55ca208caf237fa3bac02dc4da40d6f4a43211053cced81111dcf7a5752e99e5",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt13686040",
       "ids": [
@@ -26,7 +146,6 @@
       "originalName": "Quarantine",
       "aliases": [
         "КАРАнтин",
-        "Quarantine",
         "KARAntin"
       ],
       "genres": [
@@ -34,8 +153,8 @@
       ],
       "imdbRating": "8.8",
       "runtime": "74 мин",
-      "card": "cards/84a99428346a0f29928f9c9a8d4a652e8cac7fcf5d84ed7b212de6bc3dbc584d.json",
-      "sha256": "84a99428346a0f29928f9c9a8d4a652e8cac7fcf5d84ed7b212de6bc3dbc584d",
+      "card": "cards/7c82367e6ab3c343ea9959b593386702bc2f1f8d688965601a6d747de0d04dc8.json",
+      "sha256": "7c82367e6ab3c343ea9959b593386702bc2f1f8d688965601a6d747de0d04dc8",
       "localized": true,
       "provider": "github"
     },
@@ -54,8 +173,7 @@
       "description": "На планете, погружённой в глухое Средневековье, работают наблюдатели-земляне, которые пытаются бережно подправлять ход событий, не нарушая логического развития истории. Главный герой, дон Румата Эсторский, осознавая свою задачу сохранения нейтралитета, тем не менее, не выдерживает, когда в Аркана…",
       "originalName": "Hard to Be a God",
       "aliases": [
-        "Трудно быть богом",
-        "Hard to Be a God"
+        "Трудно быть богом"
       ],
       "genres": [
         "Драма",
@@ -63,8 +181,8 @@
       ],
       "imdbRating": "6.5",
       "runtime": "178 мин",
-      "card": "cards/f3dbffd44e38b2a101bdf2bef98c9461ce948470ce1fd9e810026877cce1bc27.json",
-      "sha256": "f3dbffd44e38b2a101bdf2bef98c9461ce948470ce1fd9e810026877cce1bc27",
+      "card": "cards/e17f3085fdb9424e3fcb0915c59405a6cd5fb8bdb3693aecc1ed7fe32bcaeaef.json",
+      "sha256": "e17f3085fdb9424e3fcb0915c59405a6cd5fb8bdb3693aecc1ed7fe32bcaeaef",
       "localized": true,
       "provider": "github"
     },
@@ -83,8 +201,7 @@
       "description": "В городе-призраке с интернатом для одаренных детей подрастает племя молодое и пугающе странное, чьими учителями являются мокрецы — то ли мутанты, то ли пришельцы. В городе происходит беспричинное изменение климата, напоминающее вселенский потоп, а вокруг вьются бесчисленные комиссии, спецслужбы и…",
       "originalName": "The Ugly Swans",
       "aliases": [
-        "Гадкие лебеди",
-        "The Ugly Swans"
+        "Гадкие лебеди"
       ],
       "genres": [
         "Драма",
@@ -93,8 +210,8 @@
       ],
       "imdbRating": "6.9",
       "runtime": "109 мин",
-      "card": "cards/ecb1bb36e17d4a2cfb9e3db704e184beb470ae634ddbd21fdf5aa71cff76035b.json",
-      "sha256": "ecb1bb36e17d4a2cfb9e3db704e184beb470ae634ddbd21fdf5aa71cff76035b",
+      "card": "cards/fcd01f0b865a6318dda7244971a19b5b5baeefe78ee0db60b2fa69d9710e4059.json",
+      "sha256": "fcd01f0b865a6318dda7244971a19b5b5baeefe78ee0db60b2fa69d9710e4059",
       "localized": true,
       "provider": "github"
     },
@@ -4884,8 +5001,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "109 мин",
-      "card": "cards/2c1c6cf1186dc88175544c70f44045cbddeba25924785798a628fa8cc3aebe24.json",
-      "sha256": "2c1c6cf1186dc88175544c70f44045cbddeba25924785798a628fa8cc3aebe24",
+      "card": "cards/ced0e8ddfd5efe0dea109133a30599e305d00e2f004d003c7906e878c29bdce5.json",
+      "sha256": "ced0e8ddfd5efe0dea109133a30599e305d00e2f004d003c7906e878c29bdce5",
       "localized": true,
       "provider": "github"
     },
@@ -4914,8 +5031,8 @@
       ],
       "imdbRating": "7.9",
       "runtime": "131 мин",
-      "card": "cards/520770b90942c0bbd34156c06ae859164c20bc96eaf579d67484776e0bbdcc30.json",
-      "sha256": "520770b90942c0bbd34156c06ae859164c20bc96eaf579d67484776e0bbdcc30",
+      "card": "cards/6b5c878088cdbd82e200d3b2a31a3bf7206e3d3fa6aa5d29f840eb4393ed4ff9.json",
+      "sha256": "6b5c878088cdbd82e200d3b2a31a3bf7206e3d3fa6aa5d29f840eb4393ed4ff9",
       "localized": true,
       "provider": "github"
     },
