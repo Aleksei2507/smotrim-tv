@@ -1764,6 +1764,15 @@
         "description": "",
         "released": "2026-12-12",
         "source": "https://api.tvmaze.com/shows/74556/episodes"
+      },
+      {
+        "id": "tt31712367:3:7",
+        "season": 3,
+        "episode": 7,
+        "title": "Выпуск 7. Дуэль. Дорохов VS Чепурченко",
+        "description": "",
+        "released": "2026-12-19",
+        "source": "https://api.tvmaze.com/shows/74556/episodes"
       }
     ],
     "episodeFeeds": [

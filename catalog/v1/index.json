@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797704803,
-  "updatedAt": "2026-12-19T18:22:20Z",
+  "revision": 1797721263,
+  "updatedAt": "2026-12-19T22:59:24Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -1026,8 +1026,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "46 мин",
-      "card": "cards/e9bd0d5fbbdeb327a6d684fbdd8be650b2323ef2bcf7ec5c47f3c0fdae1150eb.json",
-      "sha256": "e9bd0d5fbbdeb327a6d684fbdd8be650b2323ef2bcf7ec5c47f3c0fdae1150eb",
+      "card": "cards/92793148e08a623c4ce74643f800c14a15405ba0c27ac216c3569da3708d3118.json",
+      "sha256": "92793148e08a623c4ce74643f800c14a15405ba0c27ac216c3569da3708d3118",
       "localized": true,
       "provider": "github"
     },
@@ -2310,8 +2310,8 @@
       ],
       "imdbRating": "7.0",
       "runtime": "40 мин",
-      "card": "cards/f2f358969fa8fe5ba0c6f522e953d11d1b0ac871dc1097d0f628a5267ea4cd6a.json",
-      "sha256": "f2f358969fa8fe5ba0c6f522e953d11d1b0ac871dc1097d0f628a5267ea4cd6a",
+      "card": "cards/3397bbc725b5c5cad39c6e6aacbf4ab66c57f96901a66fae5e207f80f9500f3b.json",
+      "sha256": "3397bbc725b5c5cad39c6e6aacbf4ab66c57f96901a66fae5e207f80f9500f3b",
       "localized": true,
       "provider": "github"
     },
@@ -3679,8 +3679,8 @@
       ],
       "imdbRating": "9.0",
       "runtime": "52 мин",
-      "card": "cards/7ce584ac62b9cfe2408799d2e81a2a4fe0c71b695bad19fe32828d1bbe54685e.json",
-      "sha256": "7ce584ac62b9cfe2408799d2e81a2a4fe0c71b695bad19fe32828d1bbe54685e",
+      "card": "cards/cd348fab052e311462c53fa9a90cdfb6f2db306c765957057cc8a8623f0d4e26.json",
+      "sha256": "cd348fab052e311462c53fa9a90cdfb6f2db306c765957057cc8a8623f0d4e26",
       "localized": true,
       "provider": "github"
     },
@@ -3889,8 +3889,8 @@
       ],
       "imdbRating": "7.1",
       "runtime": "43 мин",
-      "card": "cards/8d091f62c6b7d3d36d29a524af018cd83fa876c1f2524906131034922aa9b243.json",
-      "sha256": "8d091f62c6b7d3d36d29a524af018cd83fa876c1f2524906131034922aa9b243",
+      "card": "cards/f0bad270572ec85db2d89190cc9e400c46c076cd57b0ace25e8dbef21084ef27.json",
+      "sha256": "f0bad270572ec85db2d89190cc9e400c46c076cd57b0ace25e8dbef21084ef27",
       "localized": true,
       "provider": "github"
     },
@@ -3951,8 +3951,8 @@
         "Телеигра"
       ],
       "imdbRating": "7.3",
-      "card": "cards/15293c2a5e47d36eed412d80db30f4f2b318bbd9c553f3c39ab581f006d0d971.json",
-      "sha256": "15293c2a5e47d36eed412d80db30f4f2b318bbd9c553f3c39ab581f006d0d971",
+      "card": "cards/02b4c3341db08e8b4e816f8093dade65ed3a550d571f9938d7397864fbc2b42f.json",
+      "sha256": "02b4c3341db08e8b4e816f8093dade65ed3a550d571f9938d7397864fbc2b42f",
       "localized": true,
       "provider": "github"
     },
@@ -4673,8 +4673,8 @@
       ],
       "imdbRating": "8.1",
       "runtime": "53 мин",
-      "card": "cards/8dead0cb6500eab1b289bca74ab3e18c2a920854be8c2639b1c32033471dad99.json",
-      "sha256": "8dead0cb6500eab1b289bca74ab3e18c2a920854be8c2639b1c32033471dad99",
+      "card": "cards/4e2ed0ea3c6500763ef27cf563984fbe4cfa57f4fdd3d4351ef50e8b23413ee8.json",
+      "sha256": "4e2ed0ea3c6500763ef27cf563984fbe4cfa57f4fdd3d4351ef50e8b23413ee8",
       "localized": true,
       "provider": "github"
     },
