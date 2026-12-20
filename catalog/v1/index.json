@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797742529,
-  "updatedAt": "2026-12-20T04:53:42Z",
+  "revision": 1797744877,
+  "updatedAt": "2026-12-20T05:33:40Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -25,8 +25,7 @@
       "description": "Истории нелегких будней работников прокуратуры, ежедневно лицом к лицу сталкивающихся с жестоким миром преступности.",
       "originalName": "Secrecy of the Investigation",
       "aliases": [
-        "Тайны следствия",
-        "Secrecy of the Investigation"
+        "Тайны следствия"
       ],
       "genres": [
         "Детектив",
@@ -35,8 +34,8 @@
       ],
       "imdbRating": "6.2",
       "runtime": "45 мин",
-      "card": "cards/389c1c56b825fb45b6755ad2b01bfaf2447b4b636b72ad9c71f283ad5abe6fd1.json",
-      "sha256": "389c1c56b825fb45b6755ad2b01bfaf2447b4b636b72ad9c71f283ad5abe6fd1",
+      "card": "cards/367b43c31ad256dfea9f6c1f79502c2775630020cbbda632dfc0960b2b37fddc.json",
+      "sha256": "367b43c31ad256dfea9f6c1f79502c2775630020cbbda632dfc0960b2b37fddc",
       "localized": true,
       "provider": "github"
     },
@@ -65,8 +64,8 @@
       ],
       "imdbRating": "",
       "runtime": "52 мин",
-      "card": "cards/508fdf2895e3ecc1fb1ec72f39d8f2cd9bca998192c9cec193ae807f2a78cea9.json",
-      "sha256": "508fdf2895e3ecc1fb1ec72f39d8f2cd9bca998192c9cec193ae807f2a78cea9",
+      "card": "cards/a42d142ac080645cc0a5f3beb8895f24273908489c18f5c3d6f02bb9d63e7dfb.json",
+      "sha256": "a42d142ac080645cc0a5f3beb8895f24273908489c18f5c3d6f02bb9d63e7dfb",
       "localized": true,
       "provider": "github"
     },
@@ -95,8 +94,8 @@
       ],
       "imdbRating": 6.6,
       "runtime": "106 мин",
-      "card": "cards/1574fddc2176b1d05b3f3d8f7e81e0fa27d0bb27434638e07c173d70feee149d.json",
-      "sha256": "1574fddc2176b1d05b3f3d8f7e81e0fa27d0bb27434638e07c173d70feee149d",
+      "card": "cards/33180b8bbf1c54b33f4878ec729ecded8c3fb3454bb7fca235334c2143931e5b.json",
+      "sha256": "33180b8bbf1c54b33f4878ec729ecded8c3fb3454bb7fca235334c2143931e5b",
       "localized": true,
       "provider": "github"
     },
@@ -4497,8 +4496,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "122 мин",
-      "card": "cards/6b273eb52c6ffb9d3573abbd1f030336baa532f4645937f58ed9570bf5425250.json",
-      "sha256": "6b273eb52c6ffb9d3573abbd1f030336baa532f4645937f58ed9570bf5425250",
+      "card": "cards/dc0f09c1576fbd8b875ab226ea2402946c2b113384f7fdfcd8bdeac49fd29c45.json",
+      "sha256": "dc0f09c1576fbd8b875ab226ea2402946c2b113384f7fdfcd8bdeac49fd29c45",
       "localized": true,
       "provider": "github"
     },
