@@ -1,0 +1,278 @@
+{
+  "id": "tt27497448",
+  "type": "series",
+  "poster": "https://images.metahub.space/poster/small/tt27497448/img",
+  "background": "https://images.metahub.space/background/medium/tt27497448/img",
+  "genres": [
+    "Приключения",
+    "Драма",
+    "Фэнтези"
+  ],
+  "runtime": "33 мин",
+  "imdbRating": "8.6",
+  "releaseInfo": "2026–",
+  "trailers": [
+    {
+      "source": "sItUCKJQLTU",
+      "type": "Trailer"
+    },
+    {
+      "source": "UPFRItMOgPo",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Рыцарь Семи Королевств",
+  "description": "Вестерос за 100 лет до борьбы Дейенерис Таргариен за Железный Трон. Наивный и отважный рыцарь сир Дункан Высокий знакомится с мальчиком по имени Эгг, который скрывает тайну своего происхождения. Сделав мальчишку своим оруженосцем, Дункан вместе с ним отправляется в путешествие по континенту, периодически попадая в различные передряги.",
+  "aliases": [
+    "Рыцарь Семи Королевств",
+    "A Knight of the Seven Kingdoms"
+  ],
+  "kpId": 5281617,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt27497448.json",
+    "https://www.kinopoisk.ru/film/5281617/"
+  ],
+  "year": "2026",
+  "imdbId": "tt27497448",
+  "ids": [
+    "tt27497448"
+  ],
+  "originalName": "A Knight of the Seven Kingdoms",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-21T06:10:51Z",
+  "videos": [
+    {
+      "id": "tt27497448:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "Дункан Высокий решает принять участие в рыцарском турнире. Он знакомится с подростком Эггом, который скрывает свое происхождение",
+      "released": "2026-01-18"
+    },
+    {
+      "id": "tt27497448:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "В Эшфорд прибывают Таргариены. Главный герой находит неожиданного поручителя и вместе с Эггом готовится к турниру",
+      "released": "2026-01-25"
+    },
+    {
+      "id": "tt27497448:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "Дункан защищает девушку и вступает в конфликт с принцем. Эгг приходит к нему на помощь и раскрывает свое происхождение",
+      "released": "2026-02-01"
+    },
+    {
+      "id": "tt27497448:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "Рыцарь готовится к суду. Ему предлагают поединок, для которого нужны ещё шесть участников — найти их будет непросто.",
+      "released": "2026-02-08"
+    },
+    {
+      "id": "tt27497448:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "Дунк вступает в бой с Эйрионом Таргариеном. Параллельно он вспоминает, как познакомился с сиром Арланом.",
+      "released": "2026-02-15"
+    },
+    {
+      "id": "tt27497448:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "Суд семерых завершен, все пытаются прийти в себя после поединка. Мейкар Таргариен предлагает рыцарю службу в Летнем Замке.",
+      "released": "2026-02-22"
+    },
+    {
+      "id": "tt27497448:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2027-01-01"
+    },
+    {
+      "id": "tt27497448:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2027-03-01T06:00:00.000Z"
+    },
+    {
+      "id": "tt27497448:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2027-03-08T06:00:00.000Z"
+    },
+    {
+      "id": "tt27497448:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2027-03-15T06:00:00.000Z"
+    },
+    {
+      "id": "tt27497448:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2027-03-22T06:00:00.000Z"
+    },
+    {
+      "id": "tt27497448:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2027-03-29T06:00:00.000Z"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms [01x01 из 06] (2026) WEB-DL 1080p | Syncmer, NewComers, LostFilm, HDrezka Studio, Дубляжная, Кубик в кубе, WStudio, LE-Production, Dragon Studio",
+      "magnet": "magnet:?xt=urn:btih:f25e889c198c826d7dc833dcc6640624010e67ca&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 3801046056,
+      "size": "3.54 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 1,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms [01x01 из 06] (2026) WEB-DL 1080p | Syncmer, NewComers, LostFilm, HDrezka Studio, Дубляжная, Кубик в кубе, WStudio, LE-Production, Dragon Studio"
+    },
+    {
+      "title": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms [01x01-04 из 06] (2026) WEB-DL 1080p | Syncmer, NewComers, LostFilm, HDrezka Studio, Дубляжная, Кубик в кубе, WStudio, LE-Production, TVOË, Dragon Studio",
+      "magnet": "magnet:?xt=urn:btih:f0b857eb443d3b7c1e747297200c6c4bbf0c9f5d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 13529146982,
+      "size": "12.60 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 4,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms [01x01-04 из 06] (2026) WEB-DL 1080p | Syncmer, NewComers, LostFilm, HDrezka Studio, Дубляжная, Кубик в кубе, WStudio, LE-Production, TVOË, Dragon Studio"
+    },
+    {
+      "title": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис, Сара Адина) [2026, США, фэнтези, боевик, драма, приключения, WEB-DL 1080p] MVO (Syncmer) + MVO (Ukr) + Original + Sub (Eng, Chi, Heb, Ron)",
+      "magnet": "magnet:?xt=urn:btih:47B07B529258BBE46E4C7C84A674563BB0D24CAE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%D0%A0%D1%8B%D1%86%D0%B0%D1%80%D1%8C%20%D0%A1%D0%B5%D0%BC%D0%B8%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%20%2F%20A%20Knight%20of%20the%20Seven%20Kingdoms%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-6%20%D0%B8%D0%B7%206%20(%D0%9E%D1%83%D1%8D%D0%BD%20%D0%A5%D0%B0%D1%80%D1%80%D0%B8%D1%81%2C%20%D0%A1%D0%B0%D1%80%D0%B0%20%D0%90%D0%B4%D0%B8%D0%BD%D0%B0)%20%5B2026%2C%20%D0%A1%D0%A8%D0%90%2C%20%D1%84%D1%8D%D0%BD%D1%82%D0%B5%D0%B7%D0%B8%2C%20%D0%B1%D0%BE%D0%B5%D0%B2%D0%B8%D0%BA%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BF%D1%80%D0%B8",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 15290083573,
+      "size": "14.24 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис, Сара Адина) [2026, США, фэнтези, боевик, драма, приключения, WEB-DL 1080p] MVO (Syncmer) + MVO (Ukr) + Original + Sub (Eng, Chi, Heb, Ron)"
+    },
+    {
+      "title": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис, Сара Адина) [2026, США, Фэнтези, боевик, драма, приключения, WEB-DL 1080p] 2 x Dub + 8 x MVO + DVO + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:D7F8B6B5C96480CBF8D90C00D99D1E1B21B159AD&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet&dn=%D0%A0%D1%8B%D1%86%D0%B0%D1%80%D1%8C%20%D0%A1%D0%B5%D0%BC%D0%B8%20%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%81%D1%82%D0%B2%20%2F%20A%20Knight%20of%20the%20Seven%20Kingdoms%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-6%20%D0%B8%D0%B7%206%20(%D0%9E%D1%83%D1%8D%D0%BD%20%D0%A5%D0%B0%D1%80%D1%80%D0%B8%D1%81%2C%20%D0%A1%D0%B0%D1%80%D0%B0%20%D0%90%D0%B4%D0%B8%D0%BD%D0%B0)%20%5B2026%2C%20%D0%A1%D0%A8%D0%90%2C%20%D0%A4%D1%8D%D0%BD%D1%82%D0%B5%D0%B7%D0%B8%2C%20%D0%B1%D0%BE%D0%B5%D0%B2%D0%B8%D0%BA%2C%20%D0%B4%D1%80%D0%B0%D0%BC%D0%B0%2C%20%D0%BF%D1%80%D0%B8",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 20540681093,
+      "size": "19.13 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис, Сара Адина) [2026, США, Фэнтези, боевик, драма, приключения, WEB-DL 1080p] 2 x Dub + 8 x MVO + DVO + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис, Сара Адина) [2026, США, Фэнтези, боевик, драма, приключения, HDR10, Dolby Vision, WEB-DL 2160p, 4k] 7 x MVO + DVO (Кубик в Кубе) + Dub + Ukr MVO + Original + Sub (Rus, Eng, Heb)",
+      "magnet": "magnet:?xt=urn:btih:0B308840AD07FEB1E1802FB3EA3EB43D79249665&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 30429843292,
+      "size": "28.34 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис, Сара Адина) [2026, США, Фэнтези, боевик, драма, приключения, HDR10, Dolby Vision, WEB-DL 2160p, 4k] 7 x MVO + DVO (Кубик в Кубе) + Dub + Ukr MVO + Original + Sub (Rus, Eng, Heb)"
+    },
+    {
+      "title": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис, Сара Адина) [2026, США, Фэнтези, боевик, драма, приключения, SDR, WEB-DL 2160p, 4k] 8 x MVO + DVO (Кубик в Кубе) + 2 x Dub + Ukr MVO + Original + Sub (Rus, Eng, Heb)",
+      "magnet": "magnet:?xt=urn:btih:BBDF9DC5B844B522A7B799AE5D7966A7136E1C80&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 21786221608,
+      "size": "20.29 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис, Сара Адина) [2026, США, Фэнтези, боевик, драма, приключения, SDR, WEB-DL 2160p, 4k] 8 x MVO + DVO (Кубик в Кубе) + 2 x Dub + Ukr MVO + Original + Sub (Rus, Eng, Heb)"
+    },
+    {
+      "title": "Рыцарь Семи Королевств (1 сезон: 1-2 серии из 6) / A Knight of the Seven Kingdoms / 2026 / ДБ, 4 x ПМ, 2 x ЛМ, ПД (Кубик в Кубе), СТ / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:65C78F75BEBD1E119F835348ABF4B65A1621844A",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 3715146711,
+      "size": "3.46 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рыцарь Семи Королевств (1 сезон: 1-2 серии из 6) / A Knight of the Seven Kingdoms / 2026 / ДБ, 4 x ПМ, 2 x ЛМ, ПД (Кубик в Кубе), СТ / WEB-DL (720p)"
+    },
+    {
+      "title": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис) [2026, США, фэнтези, боевик, драма, приключения, WEB-DL 720p] 7 x MVO + DVO (Кубик в Кубе) + Dub (HDrezka, Dragon Money Studio) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:1EA69D5528263DD129F2E0317242A363151D671C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 12122545192,
+      "size": "11.29 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рыцарь Семи Королевств / A Knight of the Seven Kingdoms / Сезон: 1 / Серии: 1-6 из 6 (Оуэн Харрис) [2026, США, фэнтези, боевик, драма, приключения, WEB-DL 720p] 7 x MVO + DVO (Кубик в Кубе) + Dub (HDrezka, Dragon Money Studio) + Original + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-21T06:10:51Z"
+}

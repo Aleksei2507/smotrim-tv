@@ -1,0 +1,85 @@
+{
+  "id": "tt11995650",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt11995650/img",
+  "background": "https://images.metahub.space/background/medium/tt11995650/img",
+  "genres": [
+    "Биография",
+    "Драма"
+  ],
+  "runtime": "128 мин",
+  "imdbRating": 8.2,
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "jq5oCjhQtIc",
+      "type": "Trailer"
+    },
+    {
+      "source": "Kpc4o2J28QE",
+      "type": "Trailer"
+    },
+    {
+      "source": "V_g_Ut0jO-0",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Рокки — это я",
+  "description": "Начинающий актер Сильвестр Сталлоне пишет сценарий о молодом боксере по имени Рокки. Историей заинтересовывается крупная голливудская студия, которая предлагает автору внушительный гонорар. Но Сталлоне готов продать сценарий только при условии, что сам исполнит главную роль. Продюсеры не видят в малоизвестном актере подходящего кандидата и настаивают на другой звезде. Несмотря на финансовые трудности семьи, Сталлоне отказывается от сделки и ищет способ снять фильм на своих условиях.",
+  "aliases": [
+    "Рокки — это я",
+    "I Play Rocky"
+  ],
+  "kpId": 5582129,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt11995650.json",
+    "https://www.kinopoisk.ru/film/5582129/"
+  ],
+  "year": "2026",
+  "imdbId": "tt11995650",
+  "ids": [
+    "tt11995650"
+  ],
+  "originalName": "I Play Rocky",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-21T06:10:51Z",
+  "sources": [
+    {
+      "title": "Рокки — это я / I Play Rocky (Питер Фаррелли / Peter Farrelly) [2026, США, биография, драма, WEB-DL 1080p] Dub (HDrezka Studio) + MVO (HDrezka Studio) + Original Eng + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:63554BD53914A9E51F169EB7DC00556CF2EE4410&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 10973641441,
+      "size": "10.22 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рокки — это я / I Play Rocky (Питер Фаррелли / Peter Farrelly) [2026, США, биография, драма, WEB-DL 1080p] Dub (HDrezka Studio) + MVO (HDrezka Studio) + Original Eng + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Рокки — это я / I Play Rocky (2026) WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, Р | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:fa220441937d1e65242ad3d50c28bd184ce83535&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 24298777477,
+      "size": "22.63 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рокки — это я / I Play Rocky (2026) WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, Р | HDrezka Studio"
+    },
+    {
+      "title": "Рокки — это я / I Play Rocky (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:95912255d4090ff82179d30c0589edd2108b39fe&dn=Rokki-eto-ya-I-Play-Rocky-2026-WEB-DL-720p-ot-New-Team-D-P-HDRezka-Studio&xl=4639467884&tr=http://retracker.local/announce&tr=udp://torrent.by:2710&tr=udp://tracker.torrent.eu.org:451&tr=udp://opentor.net:6969&comment=https://torrent.by/226211/Rokki-eto-ya-I-Play-Rocky-2026-WEB-DL-720p-ot-New-Team-D-P-HDRezka-Studio",
+      "quality": "720p",
+      "source": "JacRed · torrentby",
+      "bytes": 4638564679,
+      "size": "4.32 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Рокки — это я / I Play Rocky (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-21T06:10:51Z"
+}

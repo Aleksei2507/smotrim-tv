@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797815764,
-  "updatedAt": "2026-12-21T01:14:03Z",
+  "revision": 1797833543,
+  "updatedAt": "2026-12-21T06:12:22Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,95 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt5622316",
+      "ids": [
+        "tt5622316"
+      ],
+      "imdbId": "tt5622316",
+      "name": "Избранные",
+      "type": "series",
+      "year": "2017",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0bdebb21fae57269c8c2ba586360eddddc7fa886f0455d3a850dbe5f31324af4.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/020a36685375d5214ab6aa705888a8e70613810c370d68b06eca71ed1f4fbca3.jpg",
+      "description": "Рассказ о жизни Иисуса из Назарета, а также о людях, последовавших за ним.",
+      "originalName": "The Chosen",
+      "aliases": [
+        "Избранные",
+        "The Chosen"
+      ],
+      "genres": [
+        "Биография",
+        "Драма",
+        "История"
+      ],
+      "imdbRating": "9.1",
+      "runtime": "58 мин",
+      "card": "cards/4c451ff3e07c9812756e5ded33d51bea5ed0f4e8d150f99fe8872cb6f09437ef.json",
+      "sha256": "4c451ff3e07c9812756e5ded33d51bea5ed0f4e8d150f99fe8872cb6f09437ef",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt27497448",
+      "ids": [
+        "tt27497448"
+      ],
+      "imdbId": "tt27497448",
+      "name": "Рыцарь Семи Королевств",
+      "type": "series",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7bc6718484a37eee06e2d091784fd99e32614c7753c6b3ee736ba3338ffa1054.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/77970960b8b20513a2becd313d096b619bebb7b3c31ca66b2834717f0165a276.jpg",
+      "description": "Вестерос за 100 лет до борьбы Дейенерис Таргариен за Железный Трон. Наивный и отважный рыцарь сир Дункан Высокий знакомится с мальчиком по имени Эгг, который скрывает тайну своего происхождения. Сделав мальчишку своим оруженосцем, Дункан вместе с ним отправляется в путешествие по континенту, пери…",
+      "originalName": "A Knight of the Seven Kingdoms",
+      "aliases": [
+        "Рыцарь Семи Королевств",
+        "A Knight of the Seven Kingdoms"
+      ],
+      "genres": [
+        "Приключения",
+        "Драма",
+        "Фэнтези"
+      ],
+      "imdbRating": "8.6",
+      "runtime": "33 мин",
+      "card": "cards/23420920c08cec4980e150f9aa15b9f55a72580568fc0a914fe962d312e13719.json",
+      "sha256": "23420920c08cec4980e150f9aa15b9f55a72580568fc0a914fe962d312e13719",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt11995650",
+      "ids": [
+        "tt11995650"
+      ],
+      "imdbId": "tt11995650",
+      "name": "Рокки — это я",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/620dd42cad8594c23e4c5cf523ec08f77edabbe656eb98281c623912cf0e1216.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c564284fccd8224b7afa19fee7eeb10823c918e02ec61deddf0f07228785c5e2.jpg",
+      "description": "Начинающий актер Сильвестр Сталлоне пишет сценарий о молодом боксере по имени Рокки. Историей заинтересовывается крупная голливудская студия, которая предлагает автору внушительный гонорар. Но Сталлоне готов продать сценарий только при условии, что сам исполнит главную роль. Продюсеры не видят в…",
+      "originalName": "I Play Rocky",
+      "aliases": [
+        "Рокки — это я",
+        "I Play Rocky"
+      ],
+      "genres": [
+        "Биография",
+        "Драма"
+      ],
+      "imdbRating": 8.2,
+      "runtime": "128 мин",
+      "card": "cards/5d08a3373ee12b88d05bd92734c83cd104be3ad9bb8cb103f2c2de9e64564821.json",
+      "sha256": "5d08a3373ee12b88d05bd92734c83cd104be3ad9bb8cb103f2c2de9e64564821",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt0442730",
       "ids": [
@@ -4160,10 +4249,10 @@
         "Биография",
         "Драма"
       ],
-      "imdbRating": "7.5",
+      "imdbRating": "7.7",
       "runtime": "126 мин",
-      "card": "cards/c836116ef335ba674f7b45cd63bdf93d68f96797a66b2eab815c4d296fed67a4.json",
-      "sha256": "c836116ef335ba674f7b45cd63bdf93d68f96797a66b2eab815c4d296fed67a4",
+      "card": "cards/d3bd109a5cce403a3d8184720cbe2f1319118dada7ee08149b04547c1a2568a3.json",
+      "sha256": "d3bd109a5cce403a3d8184720cbe2f1319118dada7ee08149b04547c1a2568a3",
       "localized": true,
       "provider": "github"
     },
@@ -4250,8 +4339,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "98 мин",
-      "card": "cards/57b6e0b35ece2d51d5dcdbb4f8246a507bffa6edf3de80d3c662ef3ce29b561a.json",
-      "sha256": "57b6e0b35ece2d51d5dcdbb4f8246a507bffa6edf3de80d3c662ef3ce29b561a",
+      "card": "cards/87dc49da0d91f66a7e4419281832c73ffbb722659f4d991b623b907e007bc57f.json",
+      "sha256": "87dc49da0d91f66a7e4419281832c73ffbb722659f4d991b623b907e007bc57f",
       "localized": true,
       "provider": "github"
     },
@@ -4554,8 +4643,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "103 мин",
-      "card": "cards/aea93694d3f101994c981356a1abf4038191942b5294c8079a85f5366f23a6cb.json",
-      "sha256": "aea93694d3f101994c981356a1abf4038191942b5294c8079a85f5366f23a6cb",
+      "card": "cards/4f7f174d891e22150e3893600ae91a253b1a8c15490e017af88b5e66bdc9d973.json",
+      "sha256": "4f7f174d891e22150e3893600ae91a253b1a8c15490e017af88b5e66bdc9d973",
       "localized": true,
       "provider": "github"
     },
@@ -4643,8 +4732,8 @@
       ],
       "imdbRating": "6.7",
       "runtime": "131 мин",
-      "card": "cards/afd99ecde59c410426ebb32ed6c3abd7c3ba5b9a70bfdcc096d858b17188afbc.json",
-      "sha256": "afd99ecde59c410426ebb32ed6c3abd7c3ba5b9a70bfdcc096d858b17188afbc",
+      "card": "cards/c825760c803b2d5e964625b7af9477c2704db7830ebd98dba749586d10df3763.json",
+      "sha256": "c825760c803b2d5e964625b7af9477c2704db7830ebd98dba749586d10df3763",
       "localized": true,
       "provider": "github"
     },

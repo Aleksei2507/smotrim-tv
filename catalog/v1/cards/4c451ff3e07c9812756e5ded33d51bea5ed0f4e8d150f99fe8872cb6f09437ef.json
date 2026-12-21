@@ -1,0 +1,569 @@
+{
+  "id": "tt5622316",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0bdebb21fae57269c8c2ba586360eddddc7fa886f0455d3a850dbe5f31324af4.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/020a36685375d5214ab6aa705888a8e70613810c370d68b06eca71ed1f4fbca3.jpg",
+  "genres": [
+    "Биография",
+    "Драма",
+    "История"
+  ],
+  "runtime": "58 мин",
+  "imdbRating": "9.1",
+  "releaseInfo": "2017–",
+  "trailers": [
+    {
+      "source": "5CVj41dtkIA",
+      "type": "Trailer"
+    },
+    {
+      "source": "NrMNBwq9BX4",
+      "type": "Trailer"
+    },
+    {
+      "source": "Ppdy563SahA",
+      "type": "Trailer"
+    },
+    {
+      "source": "HtrtlP7WPX8",
+      "type": "Trailer"
+    },
+    {
+      "source": "h3rdKJ34ofc",
+      "type": "Trailer"
+    },
+    {
+      "source": "rzW33vJGslo",
+      "type": "Trailer"
+    },
+    {
+      "source": "XeOcSAGyUHs",
+      "type": "Trailer"
+    },
+    {
+      "source": "8wQd0z4_QKA",
+      "type": "Trailer"
+    },
+    {
+      "source": "QSHhJpG2-Xg",
+      "type": "Trailer"
+    },
+    {
+      "source": "3NgjDVItTVQ",
+      "type": "Trailer"
+    },
+    {
+      "source": "Bn_5uH5kUAU",
+      "type": "Trailer"
+    },
+    {
+      "source": "sepQGPzT7Kw",
+      "type": "Trailer"
+    },
+    {
+      "source": "mkobAqU1OUk",
+      "type": "Trailer"
+    },
+    {
+      "source": "wisX-CEjoxc",
+      "type": "Trailer"
+    },
+    {
+      "source": "OzbnoMVQAzg",
+      "type": "Trailer"
+    },
+    {
+      "source": "377bA3KAcF8",
+      "type": "Trailer"
+    },
+    {
+      "source": "nheJmQ6uYQY",
+      "type": "Trailer"
+    },
+    {
+      "source": "Y7z868kEl5s",
+      "type": "Trailer"
+    },
+    {
+      "source": "FzwUnb5l0WI",
+      "type": "Trailer"
+    },
+    {
+      "source": "X-AJdKty74M",
+      "type": "Trailer"
+    },
+    {
+      "source": "J_8JGUa64Gc",
+      "type": "Trailer"
+    },
+    {
+      "source": "cZQn-LHGQSc",
+      "type": "Trailer"
+    },
+    {
+      "source": "K1-FoFj8Jbo",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Избранные",
+  "description": "Рассказ о жизни Иисуса из Назарета, а также о людях, последовавших за ним.",
+  "aliases": [
+    "Избранные",
+    "The Chosen"
+  ],
+  "kpId": 1228882,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt5622316.json",
+    "https://www.kinopoisk.ru/film/1228882/"
+  ],
+  "year": "2017",
+  "imdbId": "tt5622316",
+  "ids": [
+    "tt5622316"
+  ],
+  "originalName": "The Chosen",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-21T06:12:22Z",
+  "videos": [
+    {
+      "id": "tt5622316:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2019-04-21"
+    },
+    {
+      "id": "tt5622316:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2019-04-19"
+    },
+    {
+      "id": "tt5622316:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2019-04-19"
+    },
+    {
+      "id": "tt5622316:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2019-04-19"
+    },
+    {
+      "id": "tt5622316:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2019-11-26"
+    },
+    {
+      "id": "tt5622316:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2019-11-26"
+    },
+    {
+      "id": "tt5622316:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2019-11-26"
+    },
+    {
+      "id": "tt5622316:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2019-11-26"
+    },
+    {
+      "id": "tt5622316:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2021-04-04"
+    },
+    {
+      "id": "tt5622316:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2021-04-13"
+    },
+    {
+      "id": "tt5622316:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2021-04-13"
+    },
+    {
+      "id": "tt5622316:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2021-05-11"
+    },
+    {
+      "id": "tt5622316:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2021-05-23"
+    },
+    {
+      "id": "tt5622316:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2021-06-23"
+    },
+    {
+      "id": "tt5622316:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2021-06-30"
+    },
+    {
+      "id": "tt5622316:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2021-07-11"
+    },
+    {
+      "id": "tt5622316:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2021-12-01"
+    },
+    {
+      "id": "tt5622316:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2022-12-11"
+    },
+    {
+      "id": "tt5622316:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2022-12-18"
+    },
+    {
+      "id": "tt5622316:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2022-12-25"
+    },
+    {
+      "id": "tt5622316:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2023-01-01"
+    },
+    {
+      "id": "tt5622316:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2023-01-08"
+    },
+    {
+      "id": "tt5622316:3:6",
+      "season": 3,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2023-01-15"
+    },
+    {
+      "id": "tt5622316:3:7",
+      "season": 3,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2023-02-05"
+    },
+    {
+      "id": "tt5622316:3:8",
+      "season": 3,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2023-02-07"
+    },
+    {
+      "id": "tt5622316:4:1",
+      "season": 4,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-06-02"
+    },
+    {
+      "id": "tt5622316:4:2",
+      "season": 4,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-06-06"
+    },
+    {
+      "id": "tt5622316:4:3",
+      "season": 4,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-06-09"
+    },
+    {
+      "id": "tt5622316:4:4",
+      "season": 4,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-06-13"
+    },
+    {
+      "id": "tt5622316:4:5",
+      "season": 4,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-06-16"
+    },
+    {
+      "id": "tt5622316:4:6",
+      "season": 4,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2024-06-20"
+    },
+    {
+      "id": "tt5622316:4:7",
+      "season": 4,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2024-06-23"
+    },
+    {
+      "id": "tt5622316:4:8",
+      "season": 4,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2024-06-30"
+    },
+    {
+      "id": "tt5622316:5:1",
+      "season": 5,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2025-06-15"
+    },
+    {
+      "id": "tt5622316:5:2",
+      "season": 5,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2025-06-15"
+    },
+    {
+      "id": "tt5622316:5:3",
+      "season": 5,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2025-06-22"
+    },
+    {
+      "id": "tt5622316:5:4",
+      "season": 5,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2025-06-22"
+    },
+    {
+      "id": "tt5622316:5:5",
+      "season": 5,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2025-06-22"
+    },
+    {
+      "id": "tt5622316:5:6",
+      "season": 5,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2025-06-29"
+    },
+    {
+      "id": "tt5622316:5:7",
+      "season": 5,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2025-06-29"
+    },
+    {
+      "id": "tt5622316:5:8",
+      "season": 5,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2025-06-29"
+    },
+    {
+      "id": "tt5622316:6:1",
+      "season": 6,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-11-15"
+    },
+    {
+      "id": "tt5622316:6:2",
+      "season": 6,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-11-15"
+    },
+    {
+      "id": "tt5622316:6:3",
+      "season": 6,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-11-15"
+    },
+    {
+      "id": "tt5622316:6:4",
+      "season": 6,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-11-22"
+    },
+    {
+      "id": "tt5622316:6:5",
+      "season": 6,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-11-29"
+    },
+    {
+      "id": "tt5622316:6:6",
+      "season": 6,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-12-06"
+    },
+    {
+      "id": "tt5622316:7:1",
+      "season": 7,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2028-03-31"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    },
+    {
+      "number": 4,
+      "name": "Сезон 4"
+    },
+    {
+      "number": 5,
+      "name": "Сезон 5"
+    },
+    {
+      "number": 6,
+      "name": "Сезон 6"
+    },
+    {
+      "number": 7,
+      "name": "Сезон 7"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Избранные / The Chosen (2026) [Сезон 6, Серии 1-6 из 6] [RuDub] [1080p]",
+      "magnet": "magnet:?xt=urn:btih:7531a60898714c27fa0f2a5676c4d6ae47c898f3&dn=The.Chosen.s06.HD1080p.WEBRip.Rus.RuDub.tv",
+      "quality": "1080p",
+      "source": "JacRed · rudub",
+      "bytes": 22795538923,
+      "size": "21.23 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 6,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Избранные / The Chosen (2026) [Сезон 6, Серии 1-6 из 6] [RuDub] [1080p]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-21T06:10:51Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt5622316/img",
+    "background": "https://images.metahub.space/background/medium/tt5622316/img"
+  }
+}
