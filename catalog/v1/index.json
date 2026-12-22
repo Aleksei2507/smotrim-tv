@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797922810,
-  "updatedAt": "2026-12-22T07:00:08Z",
+  "revision": 1797929550,
+  "updatedAt": "2026-12-22T08:50:03Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -243,8 +243,8 @@
       ],
       "imdbRating": "8.2",
       "runtime": "55 мин",
-      "card": "cards/4262420adf7724af3d1064333fa04c83b2654eb0f9984c22e8b42bc530b8d2a9.json",
-      "sha256": "4262420adf7724af3d1064333fa04c83b2654eb0f9984c22e8b42bc530b8d2a9",
+      "card": "cards/d9f2ce2be4771e4c0ed4ef8e7a1e493d89704b7e2c4ef8ea8e692507ea8893e3.json",
+      "sha256": "d9f2ce2be4771e4c0ed4ef8e7a1e493d89704b7e2c4ef8ea8e692507ea8893e3",
       "localized": true,
       "provider": "github"
     },
@@ -1090,8 +1090,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "60 мин",
-      "card": "cards/c90213bb189bd29559734e9cd5b2bdff5f51c3f436edb416ccf5f07e2015aa5c.json",
-      "sha256": "c90213bb189bd29559734e9cd5b2bdff5f51c3f436edb416ccf5f07e2015aa5c",
+      "card": "cards/171d9ff1298fbb2ae6af72c8de61d6acf7d863184102acd6f6e93290a99f6f9c.json",
+      "sha256": "171d9ff1298fbb2ae6af72c8de61d6acf7d863184102acd6f6e93290a99f6f9c",
       "localized": true,
       "provider": "github"
     },
@@ -4400,8 +4400,8 @@
         "Реалити-шоу",
         "Телеигра"
       ],
-      "card": "cards/e7bbb773052ba6bb7422b0cf618dc827216a37731ec0b1d733c604f05d4a2988.json",
-      "sha256": "e7bbb773052ba6bb7422b0cf618dc827216a37731ec0b1d733c604f05d4a2988",
+      "card": "cards/bf2cd815f4b63dad5001126c2575c2e8db86ca01210079b09c763e02cfef3e42.json",
+      "sha256": "bf2cd815f4b63dad5001126c2575c2e8db86ca01210079b09c763e02cfef3e42",
       "localized": true,
       "provider": "github"
     },
@@ -5418,8 +5418,8 @@
       ],
       "imdbRating": "7.8",
       "runtime": "52 мин",
-      "card": "cards/549c36aadc341605dfe3f9102dc6b45b6f4fd7ee5feb01721072be1b9b899620.json",
-      "sha256": "549c36aadc341605dfe3f9102dc6b45b6f4fd7ee5feb01721072be1b9b899620",
+      "card": "cards/887541d857451471fef9b70fc1d9e34881e911eacc1970a6c63af5e552da7e47.json",
+      "sha256": "887541d857451471fef9b70fc1d9e34881e911eacc1970a6c63af5e552da7e47",
       "localized": true,
       "provider": "github"
     },
