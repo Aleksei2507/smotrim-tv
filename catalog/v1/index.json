@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1797905326,
-  "updatedAt": "2026-12-22T02:06:50Z",
+  "revision": 1797922810,
+  "updatedAt": "2026-12-22T07:00:08Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,244 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt34385689",
+      "ids": [
+        "tt34385689"
+      ],
+      "imdbId": "tt34385689",
+      "name": "Бумажный тигр",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6e0c1fb759cfcdf81df7fe34c88d4d4bd0b77187df5ccfc4190f9140309ccd95.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/d0f6390c2f56b38d24f6a096417707cfd5a880059e2634a276a8bd48e55cc805.jpg",
+      "description": "Нью-Йорк, 1986 год. Бывший коп Гарри и его брат, инженер Айзек, изо всех сил стремятся преуспеть в жизни и в итоге случайно оказываются втянуты в рискованную схему. Пытаясь проложить себе путь через опасный мир коррупции и насилия, братья вскоре попадают в поле зрения жестокой русской мафии, из-з…",
+      "originalName": "Paper Tiger",
+      "aliases": [
+        "Бумажный тигр",
+        "Paper Tiger"
+      ],
+      "genres": [
+        "Криминал",
+        "Драма",
+        "Триллер"
+      ],
+      "imdbRating": "6.9",
+      "runtime": "115 мин",
+      "card": "cards/d312025b988668b740b4e6516e35637d275cb9ca40a1a13a0c6a6f0b7c975cad.json",
+      "sha256": "d312025b988668b740b4e6516e35637d275cb9ca40a1a13a0c6a6f0b7c975cad",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt36482679",
+      "ids": [
+        "tt36482679"
+      ],
+      "imdbId": "tt36482679",
+      "name": "Единственный карманник в Нью-Йорке",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/871881dd137ff0808a48a95dd32551db48b4a88c8faf7e88cc069e8681fef3cc.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3085d072ef951ef9a117a67933f0e6ecd3212d06960936085fa74f14aaab3f86.jpg",
+      "description": "Нью-Йорк. Очередная кража опытного карманника Гарри идёт не по плану. Гарри становится целью криминального авторитета, и теперь ему необходимо вернуть одну из украденных вещей — USB-ключ для криптокошелька. Однако карманник уже сбыл ключ, и теперь он пускается в гонку со временем, чтобы спасти се…",
+      "originalName": "The Only Living Pickpocket in New York",
+      "aliases": [
+        "Единственный карманник в Нью-Йорке",
+        "The Only Living Pickpocket in New York"
+      ],
+      "genres": [
+        "Криминал",
+        "Фантастика",
+        "Триллер"
+      ],
+      "imdbRating": 7.3,
+      "runtime": "89 мин",
+      "card": "cards/86ddd43e7e2301e00523a3c885c8b96337d08466d3f0ac1e73e06d5a4011c5f7.json",
+      "sha256": "86ddd43e7e2301e00523a3c885c8b96337d08466d3f0ac1e73e06d5a4011c5f7",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt20969586",
+      "ids": [
+        "tt20969586"
+      ],
+      "imdbId": "tt20969586",
+      "name": "Громовержцы*",
+      "type": "movie",
+      "year": "2025",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4a99d47eb197c26080b01f97a98576ade7e1fb0073d2569c620344802634d9d5.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/26123196f7a54050c55dda79c6ed0b1c7e0822f4f106ab6208f1210737459a9b.jpg",
+      "description": "Бывшие преступники и несостоявшиеся герои по одиночке работают на Валентину Аллегру Де Фонтейн, главу ЦРУ. Валентина отправляет на задания Елену Белову, Джона Уокера, Аву Старр и Антонию Дрейкову заметать следы незаконных экспериментов над людьми. Однажды Валентина посылает их всех на один секрет…",
+      "originalName": "Thunderbolts*",
+      "aliases": [
+        "Громовержцы*",
+        "Thunderbolts*"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Криминал"
+      ],
+      "imdbRating": "7.1",
+      "runtime": "127 мин",
+      "card": "cards/f0134f717aeb6db6452d86b0a9c7c00066ccc7efb3bba581f4e1656290d8c9ca.json",
+      "sha256": "f0134f717aeb6db6452d86b0a9c7c00066ccc7efb3bba581f4e1656290d8c9ca",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0338348",
+      "ids": [
+        "tt0338348"
+      ],
+      "imdbId": "tt0338348",
+      "name": "Полярный экспресс",
+      "type": "movie",
+      "year": "2004",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9b4486ecee54afbd7884a764b871a73c151fdee85302a2d270bd8bc93d0b0659.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8f40688ffb9df32af2d0706d04a9edb703ae779fd8fd34f75f65c543f1b8f69b.jpg",
+      "description": "Неожиданно в канун Рождества мальчик, не веривший в существование Санта-Клауса, получает возможность отправиться к нему в гости на Северный полюс. Во время путешествия на поезде «Полярный экспресс» юный герой находит новых друзей и получает полезный урок.",
+      "originalName": "The Polar Express",
+      "aliases": [
+        "Полярный экспресс",
+        "The Polar Express"
+      ],
+      "genres": [
+        "Мультфильм",
+        "Приключения",
+        "Семейный"
+      ],
+      "imdbRating": "6.6",
+      "runtime": "100 мин",
+      "card": "cards/e95df2f39e9c461ad6e752d81711af1c660be8d19aa07fd571393ab5a2111770.json",
+      "sha256": "e95df2f39e9c461ad6e752d81711af1c660be8d19aa07fd571393ab5a2111770",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0096061",
+      "ids": [
+        "tt0096061"
+      ],
+      "imdbId": "tt0096061",
+      "name": "Новая рождественская сказка",
+      "type": "movie",
+      "year": "1988",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/88edfa239f428f0fb4273e3ba2498f7937041924d575c6b48f86640f43ea87c5.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/db75b5ac496767a78caacc6e488863cf8bc5e31b43e6493915e4dc84434d8b49.jpg",
+      "description": "Наступило Рождество. Но, к сожалению, волшебная сила этого чудесного праздника не в силах растопить лед в сердцах некоторых абсолютно черствых и самодовольных личностей. К числу подобных неисправимых типов относится магнат Фрэнк Кросс.\n\nВ эту рождественскую ночь перевоспитанием Фрэнка займутся сп…",
+      "originalName": "Scrooged",
+      "aliases": [
+        "Новая рождественская сказка",
+        "Scrooged"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Фэнтези"
+      ],
+      "imdbRating": "6.9",
+      "runtime": "101 мин",
+      "card": "cards/35f6208e33f551872e770709893832aa11653a93c6377af3ec70e2e46219b36c.json",
+      "sha256": "35f6208e33f551872e770709893832aa11653a93c6377af3ec70e2e46219b36c",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt4729430",
+      "ids": [
+        "tt4729430"
+      ],
+      "imdbId": "tt4729430",
+      "name": "Клаус",
+      "type": "movie",
+      "year": "2019",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/241f870c78a900a2e133a6b61318b750841addfa226eec3a4b290759e1080f17.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/62f6a2e316787e99b847c290a1f054319781a695aa0e2795862d55a35584bfa6.jpg",
+      "description": "Владелец почтовой империи, чтобы научить ленивого отпрыска по имени Джеспер уму-разуму, отправляет его на крайний север в город Смиренсбург. Тот должен организовать там почтовое отделение и за год обработать не менее 6000 писем. Прибыв на место, парень оказывается в зоне боевых действий: два семе…",
+      "originalName": "Klaus",
+      "aliases": [
+        "Клаус",
+        "Klaus"
+      ],
+      "genres": [
+        "Мультфильм",
+        "Приключения",
+        "Комедия"
+      ],
+      "imdbRating": "8.2",
+      "runtime": "97 мин",
+      "card": "cards/1488c22b171eacada50554b215425d7f3392bcbd5b097dad598f0bdc0f62b2a9.json",
+      "sha256": "1488c22b171eacada50554b215425d7f3392bcbd5b097dad598f0bdc0f62b2a9",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt30144839",
+      "ids": [
+        "tt30144839"
+      ],
+      "imdbId": "tt30144839",
+      "name": "Битва за битвой",
+      "type": "movie",
+      "year": "2025",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f32328aa4a87efb91acb532716f453ba5be75ba84e0fe69296fb86063aeedf83.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/472c03b1403aecbd8699546da54558189a4b824e1c6940a572610ac292a3cc03.jpg",
+      "description": "В 2000-х Пэт Калхун вместе со своей девушкой состоял в леворадикальной экстремистской группировке, и когда во время одного из их налётов произошло убийство, боевые товарищи были вынуждены порознь пуститься в бега. 16 лет спустя мужчина живёт в Южной Калифорнии под именем Боб Фергюсон и воспитывае…",
+      "originalName": "One Battle After Another",
+      "aliases": [
+        "Битва за битвой",
+        "One Battle After Another"
+      ],
+      "genres": [
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": "7.6",
+      "runtime": "162 мин",
+      "card": "cards/e1c4cc9087fd59f8cbb3c33c861fb686cdc44be8568c20079dcc6a53d65d5752.json",
+      "sha256": "e1c4cc9087fd59f8cbb3c33c861fb686cdc44be8568c20079dcc6a53d65d5752",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt14186672",
+      "ids": [
+        "tt14186672"
+      ],
+      "imdbId": "tt14186672",
+      "name": "Лэндмен",
+      "type": "series",
+      "year": "2024",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c07b5c2eed8b607b4d46a261f5ed94191efd06cffd8cd510f2d1bbb6d1a40126.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0dc9c94ed94fcd528756e54497e8b724e1e701f19fb4dd26b640670b4d18ba72.jpg",
+      "description": "Мидленд-Одесса, Техас. Лэндмен Томми Норрис работает на нефтяную компанию M-TEX Oil. Каждый день ему приходится решать различные проблемы, разбираясь с мексиканскими картелями, полицейскими, федералами, конкурирующими компаниями и землевладельцами, а также с бывшей женой и двумя взрослыми детьми.",
+      "originalName": "Landman",
+      "aliases": [
+        "Лэндмен",
+        "Landman"
+      ],
+      "genres": [
+        "Криминал",
+        "Драма"
+      ],
+      "imdbRating": "8.2",
+      "runtime": "55 мин",
+      "card": "cards/4262420adf7724af3d1064333fa04c83b2654eb0f9984c22e8b42bc530b8d2a9.json",
+      "sha256": "4262420adf7724af3d1064333fa04c83b2654eb0f9984c22e8b42bc530b8d2a9",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt5622316",
       "ids": [
@@ -35,8 +273,8 @@
       ],
       "imdbRating": "9.1",
       "runtime": "58 мин",
-      "card": "cards/4c451ff3e07c9812756e5ded33d51bea5ed0f4e8d150f99fe8872cb6f09437ef.json",
-      "sha256": "4c451ff3e07c9812756e5ded33d51bea5ed0f4e8d150f99fe8872cb6f09437ef",
+      "card": "cards/3c6f797dadcccb907b36019dd240a1d926c7da08ab3df1772d056d1866597e89.json",
+      "sha256": "3c6f797dadcccb907b36019dd240a1d926c7da08ab3df1772d056d1866597e89",
       "localized": true,
       "provider": "github"
     },
@@ -65,8 +303,8 @@
       ],
       "imdbRating": "8.6",
       "runtime": "33 мин",
-      "card": "cards/23420920c08cec4980e150f9aa15b9f55a72580568fc0a914fe962d312e13719.json",
-      "sha256": "23420920c08cec4980e150f9aa15b9f55a72580568fc0a914fe962d312e13719",
+      "card": "cards/e7b50f1f688f62bb4bf927fc52eb6bcb5c7a3c79210acb4dca2bfa54cd963cbd.json",
+      "sha256": "e7b50f1f688f62bb4bf927fc52eb6bcb5c7a3c79210acb4dca2bfa54cd963cbd",
       "localized": true,
       "provider": "github"
     },
@@ -94,8 +332,8 @@
       ],
       "imdbRating": 8.2,
       "runtime": "128 мин",
-      "card": "cards/5d08a3373ee12b88d05bd92734c83cd104be3ad9bb8cb103f2c2de9e64564821.json",
-      "sha256": "5d08a3373ee12b88d05bd92734c83cd104be3ad9bb8cb103f2c2de9e64564821",
+      "card": "cards/f571c48b36eeee0ce98d7839cdb717b3578fabc495c7beb6e0e0543548b06601.json",
+      "sha256": "f571c48b36eeee0ce98d7839cdb717b3578fabc495c7beb6e0e0543548b06601",
       "localized": true,
       "provider": "github"
     },
@@ -5266,8 +5504,8 @@
       ],
       "imdbRating": "9.3",
       "runtime": "142 мин",
-      "card": "cards/0f189d7c6a7dc91122ccface2a86efde4b4a1b70fcc4f7475e9169f9a5e38d8d.json",
-      "sha256": "0f189d7c6a7dc91122ccface2a86efde4b4a1b70fcc4f7475e9169f9a5e38d8d",
+      "card": "cards/3cc0571e19be426c9248d98558980c123350981946b7bcb764e7168b7612fc7c.json",
+      "sha256": "3cc0571e19be426c9248d98558980c123350981946b7bcb764e7168b7612fc7c",
       "localized": true,
       "provider": "github"
     },

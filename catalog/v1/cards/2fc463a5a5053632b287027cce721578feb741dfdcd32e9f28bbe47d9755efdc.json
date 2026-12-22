@@ -1,0 +1,60 @@
+{
+  "id": "tt36482679",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt36482679/img",
+  "background": "https://images.metahub.space/background/medium/tt36482679/img",
+  "genres": [
+    "Криминал",
+    "Фантастика",
+    "Триллер"
+  ],
+  "runtime": "89 мин",
+  "imdbRating": 7.3,
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "Q2Yl1GxxjgE",
+      "type": "Trailer"
+    },
+    {
+      "source": "iXA7BmrBBxs",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Единственный карманник в Нью-Йорке",
+  "description": "Нью-Йорк. Очередная кража опытного карманника Гарри идёт не по плану. Гарри становится целью криминального авторитета, и теперь ему необходимо вернуть одну из украденных вещей — USB-ключ для криптокошелька. Однако карманник уже сбыл ключ, и теперь он пускается в гонку со временем, чтобы спасти себя и жену, которая стала заложницей бандитов.",
+  "aliases": [
+    "Единственный карманник в Нью-Йорке",
+    "The Only Living Pickpocket in New York"
+  ],
+  "kpId": 11095476,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt36482679.json",
+    "https://www.kinopoisk.ru/film/11095476/"
+  ],
+  "year": "2026",
+  "imdbId": "tt36482679",
+  "ids": [
+    "tt36482679"
+  ],
+  "originalName": "The Only Living Pickpocket in New York",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-22T06:58:41Z",
+  "sources": [
+    {
+      "title": "Единственный карманник в Нью-Йорке / The Only Living Pickpocket in New York (2026) WEB-DL [H.264/1080p] [MVO]",
+      "magnet": "magnet:?xt=urn:btih:5CA7EAB5179316E76AA769D3D01A82E149754E0A",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 7108170874,
+      "size": "6.62 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Единственный карманник в Нью-Йорке / The Only Living Pickpocket in New York (2026) WEB-DL [H.264/1080p] [MVO]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-22T06:58:41Z"
+}
