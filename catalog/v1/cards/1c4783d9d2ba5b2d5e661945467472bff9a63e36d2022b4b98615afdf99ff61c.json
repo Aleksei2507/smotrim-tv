@@ -1,0 +1,96 @@
+{
+  "id": "tt34385689",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6e0c1fb759cfcdf81df7fe34c88d4d4bd0b77187df5ccfc4190f9140309ccd95.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/d0f6390c2f56b38d24f6a096417707cfd5a880059e2634a276a8bd48e55cc805.jpg",
+  "genres": [
+    "Криминал",
+    "Драма",
+    "Триллер"
+  ],
+  "runtime": "115 мин",
+  "imdbRating": "6.9",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "dUxQ3ltEEwU",
+      "type": "Trailer"
+    },
+    {
+      "source": "MLwTyQOhBkw",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Бумажный тигр",
+  "description": "Нью-Йорк, 1986 год. Бывший коп Гарри и его брат, инженер Айзек, изо всех сил стремятся преуспеть в жизни и в итоге случайно оказываются втянуты в рискованную схему. Пытаясь проложить себе путь через опасный мир коррупции и насилия, братья вскоре попадают в поле зрения жестокой русской мафии, из-за чего их крепкая связь начинает рушиться, а предательство становится не таким уж немыслимым.",
+  "aliases": [
+    "Бумажный тигр",
+    "Paper Tiger"
+  ],
+  "kpId": 7420147,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/7420147/"
+  ],
+  "year": "2026",
+  "imdbId": "tt34385689",
+  "ids": [
+    "tt34385689"
+  ],
+  "originalName": "Paper Tiger",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-23T06:27:52Z",
+  "sources": [
+    {
+      "title": "Бумажный тигр / Paper Tiger (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:6c3ddfc5c6f723249302423bba891be2acfdfa5e&dn=Paper.Tiger.2026.1080p.AMZN-New-Team.mkv",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 9352291287,
+      "size": "8.71 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Бумажный тигр / Paper Tiger (2026) WEB-DL 1080p от New-Team | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Бумажный тигр / Paper Tiger (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:7a8bf1bead438fec6aa28d907cca597051b6b549&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 22419729285,
+      "size": "20.88 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Бумажный тигр / Paper Tiger (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Бумажный тигр / Paper Tiger (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:9cf635a18eccfb0022db412309c52d807af10e3f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 13862006947,
+      "size": "12.91 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Бумажный тигр / Paper Tiger (2026) UHD WEB-DL 2160p | 4K | SDR | D, P | HDrezka Studio"
+    },
+    {
+      "title": "Бумажный тигр / Paper Tiger (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:9d7bfb3810db477a12a513ce1f9bd85ee006b4b1&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 4660039516,
+      "size": "4.34 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Бумажный тигр / Paper Tiger (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-23T06:27:52Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt34385689/img",
+    "background": "https://images.metahub.space/background/medium/tt34385689/img"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "id": "tt0096061",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/88edfa239f428f0fb4273e3ba2498f7937041924d575c6b48f86640f43ea87c5.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/db75b5ac496767a78caacc6e488863cf8bc5e31b43e6493915e4dc84434d8b49.jpg",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Фэнтези"
+  ],
+  "runtime": "101 мин",
+  "imdbRating": "6.9",
+  "releaseInfo": "1988",
+  "trailers": [
+    {
+      "source": "3YjrsSEEreY",
+      "type": "Trailer"
+    },
+    {
+      "source": "tJOXGSYPTLE",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Новая рождественская сказка",
+  "description": "Наступило Рождество. Но, к сожалению, волшебная сила этого чудесного праздника не в силах растопить лед в сердцах некоторых абсолютно черствых и самодовольных личностей. К числу подобных неисправимых типов относится магнат Фрэнк Кросс.\n\nВ эту рождественскую ночь перевоспитанием Фрэнка займутся специально подобранные для этого существа. Призрак прошлого — веселый таксист из ада; призрак настоящего — современная задорная фея без комплексов, использующая методы рукопашного боя, и ужасный немногословный посланник будущего с черепом вместо лица.",
+  "aliases": [
+    "Новая рождественская сказка",
+    "Scrooged"
+  ],
+  "kpId": 9262,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/9262/"
+  ],
+  "year": "1988",
+  "imdbId": "tt0096061",
+  "ids": [
+    "tt0096061"
+  ],
+  "originalName": "Scrooged",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-23T06:27:52Z",
+  "sources": [
+    {
+      "title": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, Фэнтези, Драма, Комедия, BDRip 1080p] MVO(СТС, Lostfilm) + AVO(Петербуржец, Михалев, Горчаков) + Original + Sub(Eng)",
+      "magnet": "magnet:?xt=urn:btih:6574A2E0F2669BAE2A7FCB8FDC611384D8F73C8C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 18242873589,
+      "size": "16.99 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, Фэнтези, Драма, Комедия, BDRip 1080p] MVO(СТС, Lostfilm) + AVO(Петербуржец, Михалев, Горчаков) + Original + Sub(Eng)"
+    },
+    {
+      "title": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, Фэнтези, Драма, Комедия, BDRemux 1080p] MVO(СТС, Lostfilm) + AVO(Петербуржец, Михалев, Горчаков) + Original + Sub(Eng)",
+      "magnet": "magnet:?xt=urn:btih:A96D652859409DF98F3E95AC151A5502A411FBB6&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 35562329210,
+      "size": "33.12 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, Фэнтези, Драма, Комедия, BDRemux 1080p] MVO(СТС, Lostfilm) + AVO(Петербуржец, Михалев, Горчаков) + Original + Sub(Eng)"
+    },
+    {
+      "title": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, США, фэнтези, комедия, драма, WEB-DL 2160p, HDR10, HDR10+] 4х MVO (СТС, LostFilm, НТВ+, Премьер Мультимедиа) + 3x AVO (Алексей Михалев, Василий Горчаков, Владимир Козлов) + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:6FE5112A0B9A52DCAE0C4735ABA0926A8E9AE4B6&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 13657996001,
+      "size": "12.72 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, США, фэнтези, комедия, драма, WEB-DL 2160p, HDR10, HDR10+] 4х MVO (СТС, LostFilm, НТВ+, Премьер Мультимедиа) + 3x AVO (Алексей Михалев, Василий Горчаков, Владимир Козлов) + Sub Rus, Eng + Original Eng"
+    },
+    {
+      "title": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, США, фэнтези, комедия, драма, UHD BDRemux 2160p, HDR10, Dolby Vision] 4х MVO (НТВ+, СТС, LostFilm, Премьер Мультимедиа) + 3x AVO (Алексей Михалев, Василий Горчаков, Владимир Козлов) + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:B208D549638CB4C6E2816D62D254E555DF7877D7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 59882581524,
+      "size": "55.77 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, США, фэнтези, комедия, драма, UHD BDRemux 2160p, HDR10, Dolby Vision] 4х MVO (НТВ+, СТС, LostFilm, Премьер Мультимедиа) + 3x AVO (Алексей Михалев, Василий Горчаков, Владимир Козлов) + Sub Rus, Eng + Original Eng"
+    },
+    {
+      "title": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, Фэнтези, Драма, Комедия, BDRip 720p] MVO(СТС, Lostfilm) + AVO(Петербуржец, Михалев, Горчаков) + Original + Sub(Eng)",
+      "magnet": "magnet:?xt=urn:btih:11DDEB2AB760BF61823EADD6DCA8886361905E9E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 8321499136,
+      "size": "7.75 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Новая рождественская сказка / Scrooged (Ричард Доннер / Richard Donner) [1988, Фэнтези, Драма, Комедия, BDRip 720p] MVO(СТС, Lostfilm) + AVO(Петербуржец, Михалев, Горчаков) + Original + Sub(Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-22T06:58:41Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0096061/img",
+    "background": "https://images.metahub.space/background/medium/tt0096061/img"
+  }
+}

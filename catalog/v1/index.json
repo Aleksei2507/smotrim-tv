@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798005444,
-  "updatedAt": "2026-12-23T05:55:13Z",
+  "revision": 1798007548,
+  "updatedAt": "2026-12-23T06:32:26Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,93 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt37196475",
+      "ids": [
+        "tt37196475"
+      ],
+      "imdbId": "tt37196475",
+      "name": "Король Фриско",
+      "type": "series",
+      "year": "2027",
+      "origin": "unknown",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/03cf43b851aa870300dc26ae2797b99ef78a437d9ce2fe645e929077bbda0cc6.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/12b6bf3c0055dd22d5ddc48593009a79c569f78aa5cb5c20a1ebac5ab6c14cd5.jpg",
+      "description": "американский сериал Paramount+",
+      "originalName": "Frisco King",
+      "aliases": [
+        "Король Фриско",
+        "Frisco King"
+      ],
+      "genres": [
+        "Криминал",
+        "Драма"
+      ],
+      "imdbRating": "",
+      "runtime": "40 мин",
+      "card": "cards/bfeabd7f9433907f3457e98ac1494db6fe46ddee9df41f80866a7037809196f5.json",
+      "sha256": "bfeabd7f9433907f3457e98ac1494db6fe46ddee9df41f80866a7037809196f5",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt6031072",
+      "ids": [
+        "tt6031072"
+      ],
+      "imdbId": "tt6031072",
+      "name": "Гномы и горный король",
+      "type": "movie",
+      "year": "1993",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4a72888152d585ed8b41fecbab1079e3839f74b9fdafd6f0e4e28cbfea7c641e.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/78683c9701239678a9d80295277ac5e85db2a2ed86566a43bed67530620adac6.jpg",
+      "description": "Фантазия на темы Эдварда Грига: «Утро», «Шествие гномов» и «В пещере Горного короля».",
+      "originalName": "The Gnomes and the Mountain King",
+      "aliases": [
+        "Гномы и горный король",
+        "The Gnomes and the Mountain King"
+      ],
+      "genres": [
+        "Мультфильм",
+        "Фэнтези"
+      ],
+      "imdbRating": "6.8",
+      "runtime": "7 мин",
+      "card": "cards/320f640d4616323f1949d321c08b8ad6fb05b13e8bc2b1544bd29fefb6d97c6e.json",
+      "sha256": "320f640d4616323f1949d321c08b8ad6fb05b13e8bc2b1544bd29fefb6d97c6e",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt36881756",
+      "ids": [
+        "tt36881756"
+      ],
+      "imdbId": "tt36881756",
+      "name": "Третий лишний",
+      "type": "series",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cb28e2a3ea12756c756fdd194ecd449a6250beacecc3aa55f05fe4d4b0780282.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/09f83c468dee3082a6aadcadb485f81c804b0a081b80d0350ebe7f912cb88574.jpg",
+      "description": "американский мультсериал (2026)",
+      "originalName": "Ted: The Animated Series",
+      "aliases": [
+        "Третий лишний",
+        "Ted: The Animated Series"
+      ],
+      "genres": [
+        "Мультфильм",
+        "Комедия"
+      ],
+      "imdbRating": "",
+      "runtime": "23 мин",
+      "card": "cards/234ce2ce57ea2292923c90a6582b00ed25d0cd15b52916ee7a22447c0ef90ed0.json",
+      "sha256": "234ce2ce57ea2292923c90a6582b00ed25d0cd15b52916ee7a22447c0ef90ed0",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt34385689",
       "ids": [
@@ -35,8 +122,8 @@
       ],
       "imdbRating": "6.9",
       "runtime": "115 мин",
-      "card": "cards/d312025b988668b740b4e6516e35637d275cb9ca40a1a13a0c6a6f0b7c975cad.json",
-      "sha256": "d312025b988668b740b4e6516e35637d275cb9ca40a1a13a0c6a6f0b7c975cad",
+      "card": "cards/1c4783d9d2ba5b2d5e661945467472bff9a63e36d2022b4b98615afdf99ff61c.json",
+      "sha256": "1c4783d9d2ba5b2d5e661945467472bff9a63e36d2022b4b98615afdf99ff61c",
       "localized": true,
       "provider": "github"
     },
@@ -65,8 +152,8 @@
       ],
       "imdbRating": 7.3,
       "runtime": "89 мин",
-      "card": "cards/86ddd43e7e2301e00523a3c885c8b96337d08466d3f0ac1e73e06d5a4011c5f7.json",
-      "sha256": "86ddd43e7e2301e00523a3c885c8b96337d08466d3f0ac1e73e06d5a4011c5f7",
+      "card": "cards/f322b6ca681a3d11710dbda0e921cfe8f6a57bc73ce08a201e8573228ad275db.json",
+      "sha256": "f322b6ca681a3d11710dbda0e921cfe8f6a57bc73ce08a201e8573228ad275db",
       "localized": true,
       "provider": "github"
     },
@@ -95,8 +182,8 @@
       ],
       "imdbRating": "7.1",
       "runtime": "127 мин",
-      "card": "cards/f0134f717aeb6db6452d86b0a9c7c00066ccc7efb3bba581f4e1656290d8c9ca.json",
-      "sha256": "f0134f717aeb6db6452d86b0a9c7c00066ccc7efb3bba581f4e1656290d8c9ca",
+      "card": "cards/e5bf84d4a86f041cd1cc64444fe01b39537188d969b5f4e1070febbe9bae93b2.json",
+      "sha256": "e5bf84d4a86f041cd1cc64444fe01b39537188d969b5f4e1070febbe9bae93b2",
       "localized": true,
       "provider": "github"
     },
@@ -125,8 +212,8 @@
       ],
       "imdbRating": "6.6",
       "runtime": "100 мин",
-      "card": "cards/e95df2f39e9c461ad6e752d81711af1c660be8d19aa07fd571393ab5a2111770.json",
-      "sha256": "e95df2f39e9c461ad6e752d81711af1c660be8d19aa07fd571393ab5a2111770",
+      "card": "cards/57d40758260fd46d2c1d373871558a608df62e4c3b73c303af0754037325fac6.json",
+      "sha256": "57d40758260fd46d2c1d373871558a608df62e4c3b73c303af0754037325fac6",
       "localized": true,
       "provider": "github"
     },
@@ -155,8 +242,8 @@
       ],
       "imdbRating": "6.9",
       "runtime": "101 мин",
-      "card": "cards/35f6208e33f551872e770709893832aa11653a93c6377af3ec70e2e46219b36c.json",
-      "sha256": "35f6208e33f551872e770709893832aa11653a93c6377af3ec70e2e46219b36c",
+      "card": "cards/28ee8373347996863e642272325046806f605e8def1b948573133b0419047223.json",
+      "sha256": "28ee8373347996863e642272325046806f605e8def1b948573133b0419047223",
       "localized": true,
       "provider": "github"
     },
@@ -243,8 +330,8 @@
       ],
       "imdbRating": "8.2",
       "runtime": "55 мин",
-      "card": "cards/d9f2ce2be4771e4c0ed4ef8e7a1e493d89704b7e2c4ef8ea8e692507ea8893e3.json",
-      "sha256": "d9f2ce2be4771e4c0ed4ef8e7a1e493d89704b7e2c4ef8ea8e692507ea8893e3",
+      "card": "cards/1318e414b5684b023b46353c958ae8daaa2faf9415c18c1461af2d3a13d78ec1.json",
+      "sha256": "1318e414b5684b023b46353c958ae8daaa2faf9415c18c1461af2d3a13d78ec1",
       "localized": true,
       "provider": "github"
     },

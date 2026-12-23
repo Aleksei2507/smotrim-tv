@@ -1,0 +1,100 @@
+{
+  "id": "tt0338348",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9b4486ecee54afbd7884a764b871a73c151fdee85302a2d270bd8bc93d0b0659.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8f40688ffb9df32af2d0706d04a9edb703ae779fd8fd34f75f65c543f1b8f69b.jpg",
+  "genres": [
+    "Мультфильм",
+    "Приключения",
+    "Семейный"
+  ],
+  "runtime": "100 мин",
+  "imdbRating": "6.6",
+  "releaseInfo": "2004",
+  "trailers": [
+    {
+      "source": "f0oyHtZiJJs",
+      "type": "Trailer"
+    },
+    {
+      "source": "eHvSH2EoLLc",
+      "type": "Trailer"
+    },
+    {
+      "source": "F8_GUrqe5tc",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Полярный экспресс",
+  "description": "Неожиданно в канун Рождества мальчик, не веривший в существование Санта-Клауса, получает возможность отправиться к нему в гости на Северный полюс. Во время путешествия на поезде «Полярный экспресс» юный герой находит новых друзей и получает полезный урок.",
+  "aliases": [
+    "Полярный экспресс",
+    "The Polar Express"
+  ],
+  "kpId": 3755,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/3755/"
+  ],
+  "year": "2004",
+  "imdbId": "tt0338348",
+  "ids": [
+    "tt0338348"
+  ],
+  "originalName": "The Polar Express",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-23T06:27:52Z",
+  "sources": [
+    {
+      "title": "Полярный экспресс / The Polar Express (Роберт Земекис / Robert Zemeckis) [2004, США, фэнтези, приключения, семейный, мультфильм, BDRemux 1080p] Dub + DVO (Tycoon) + MVO (Киномания) + 2x AVO (Королев, Рудой) + 2xUKR + ENG + Sub",
+      "magnet": "magnet:?xt=urn:btih:923000BDC28920E6B1064F53D8BB364E4F4A788E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 16363825397,
+      "size": "15.24 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Полярный экспресс / The Polar Express (Роберт Земекис / Robert Zemeckis) [2004, США, фэнтези, приключения, семейный, мультфильм, BDRemux 1080p] Dub + DVO (Tycoon) + MVO (Киномания) + 2x AVO (Королев, Рудой) + 2xUKR + ENG + Sub"
+    },
+    {
+      "title": "Полярный экспресс / The Polar Express (Роберт Земекис / Robert Zemeckis) [2004, США, фэнтези, приключения, семейный, мультфильм, UHD BDRemux 2160p, HDR10, HDR10+, Dolby Vision] [Hybrid] Dub + MVO + DVO + 3 x AVO + 2x Ukr + Original (Eng) + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:00FE865CE09A5938DF817AD9FB262DFBBC226B15&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 40480066764,
+      "size": "37.70 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Полярный экспресс / The Polar Express (Роберт Земекис / Robert Zemeckis) [2004, США, фэнтези, приключения, семейный, мультфильм, UHD BDRemux 2160p, HDR10, HDR10+, Dolby Vision] [Hybrid] Dub + MVO + DVO + 3 x AVO + 2x Ukr + Original (Eng) + Sub (Rus, Ukr, Eng)"
+    },
+    {
+      "title": "Полярный экспресс / The Polar Express (Роберт Земекис / Robert Zemeckis) [2004, США, фэнтези, приключения, семейный, мультфильм, WEB-DL 2160p, HDR10, HDR10+, Dolby Vision] [Hybrid] Dub + MVO + DVO + 3 x AVO + 2x Ukr + Original (Eng) + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:7E7687DAFF2AA7FD3CE7CC699A3C2A4ADD6FE8BD&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 20852066222,
+      "size": "19.42 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Полярный экспресс / The Polar Express (Роберт Земекис / Robert Zemeckis) [2004, США, фэнтези, приключения, семейный, мультфильм, WEB-DL 2160p, HDR10, HDR10+, Dolby Vision] [Hybrid] Dub + MVO + DVO + 3 x AVO + 2x Ukr + Original (Eng) + Sub (Rus, Ukr, Eng)"
+    },
+    {
+      "title": "Полярный экспресс / The Polar Express (Роберт Земекис / Robert Zemeckis) [2004, США, фэнтези, приключения, семейный, мультфильм, BDRip 720p] Dub + DVO (Tycoon) + MVO (Киномания) + 2x AVO (Королев, Рудой) + 2xUkr + Eng + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:8AD19FE88A02BA39DFEAE3C794575900566A23A5&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 5454608465,
+      "size": "5.08 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Полярный экспресс / The Polar Express (Роберт Земекис / Robert Zemeckis) [2004, США, фэнтези, приключения, семейный, мультфильм, BDRip 720p] Dub + DVO (Tycoon) + MVO (Киномания) + 2x AVO (Королев, Рудой) + 2xUkr + Eng + Sub (Rus, Ukr, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-22T06:58:41Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0338348/img",
+    "background": "https://images.metahub.space/background/medium/tt0338348/img"
+  }
+}

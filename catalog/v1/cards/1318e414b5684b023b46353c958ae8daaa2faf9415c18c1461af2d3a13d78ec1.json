@@ -1,0 +1,545 @@
+{
+  "id": "tt14186672",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c07b5c2eed8b607b4d46a261f5ed94191efd06cffd8cd510f2d1bbb6d1a40126.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/0dc9c94ed94fcd528756e54497e8b724e1e701f19fb4dd26b640670b4d18ba72.jpg",
+  "genres": [
+    "Криминал",
+    "Драма"
+  ],
+  "runtime": "55 мин",
+  "imdbRating": "8.2",
+  "releaseInfo": "2024–",
+  "trailers": [
+    {
+      "source": "wXzhEhCOlnM",
+      "type": "Trailer"
+    },
+    {
+      "source": "7zxh49-bsIk",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Лэндмен",
+  "description": "Мидленд-Одесса, Техас. Лэндмен Томми Норрис работает на нефтяную компанию M-TEX Oil. Каждый день ему приходится решать различные проблемы, разбираясь с мексиканскими картелями, полицейскими, федералами, конкурирующими компаниями и землевладельцами, а также с бывшей женой и двумя взрослыми детьми.",
+  "aliases": [
+    "Лэндмен",
+    "Landman"
+  ],
+  "kpId": 4909559,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/4909559/"
+  ],
+  "year": "2024",
+  "imdbId": "tt14186672",
+  "ids": [
+    "tt14186672"
+  ],
+  "originalName": "Landman",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-23T06:27:52Z",
+  "videos": [
+    {
+      "id": "tt14186672:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Лэндмен",
+      "description": "Томми, посредник нефтяной компании, узнаёт об афере наркокартеля. Его сын Купер лезет на вышку, а дочь Эйнсли приезжает в гости.",
+      "released": "2024-11-17"
+    },
+    {
+      "id": "tt14186672:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Мечтатели и лузеры",
+      "description": "После аварии в Техас прибывает циничная и принципиальная юристка Ребекка. Томми сообщает страшную новость семье своих коллег.",
+      "released": "2024-11-17"
+    },
+    {
+      "id": "tt14186672:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Ад начинается с порога",
+      "description": "На голову Томми сваливается его бывшая жена Анджела. Ребекка познаёт суровый бизнес, а Купер знакомится с молодой вдовой Арианой.",
+      "released": "2024-11-24"
+    },
+    {
+      "id": "tt14186672:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Горечь второго шанса",
+      "description": "Томми впечатлён подготовкой Ребекки и приглашает её в бар. Купер продолжает работать, несмотря на постоянную опасность.",
+      "released": "2024-12-01"
+    },
+    {
+      "id": "tt14186672:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Там, где дом",
+      "description": "Ариана просит Купера о помощи. Наркобанда прижимает Томми очередным предостережением, а Анджела устраивает ужин.",
+      "released": "2024-12-08"
+    },
+    {
+      "id": "tt14186672:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Берегись второго удара",
+      "description": "Томми едет к Монти, главе нефтяной компании. Анджела сталкивается с юристом в доме своего супруга Виктора.",
+      "released": "2024-12-15"
+    },
+    {
+      "id": "tt14186672:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Все пути ведут в пропасть",
+      "description": "Монти идёт на риск и делает серьёзное денежное вложение. Анджела и Эйнсли заезжают в дом престарелых и устраивают праздник.",
+      "released": "2024-12-22"
+    },
+    {
+      "id": "tt14186672:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Эта неуклюжая жизнь",
+      "description": "Ребекка угрожает Куперу, но он не намерен идти на уступки. Монти встречается с губернатором, а Томми и Анджела выясняют отношения.",
+      "released": "2024-12-29"
+    },
+    {
+      "id": "tt14186672:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Волчье логово",
+      "description": "Монти выходит к Томми с важным предложением. Ариана хочет взять паузу в отношениях с Купером, но он не готов сдаваться.",
+      "released": "2025-01-05"
+    },
+    {
+      "id": "tt14186672:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Осколки надежды",
+      "description": "Томми обсуждает условия сделки с женой Монти и попадает в ловушку наркокартеля. Купер заключает договор с землевладельцем.",
+      "released": "2025-01-12"
+    },
+    {
+      "id": "tt14186672:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2025-11-16"
+    },
+    {
+      "id": "tt14186672:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2025-11-23"
+    },
+    {
+      "id": "tt14186672:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2025-11-30"
+    },
+    {
+      "id": "tt14186672:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2025-12-07"
+    },
+    {
+      "id": "tt14186672:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2025-12-14"
+    },
+    {
+      "id": "tt14186672:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt14186672:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt14186672:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt14186672:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt14186672:2:10",
+      "season": 2,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt14186672:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": null
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Лэндмен / Землевладелец / Landman [S01] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:301955a2ec502c8dc7f847c15e1b0109419c5a7a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 48522393026,
+      "size": "45.19 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [S01] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [S01] (2024) WEB-DL 1080p | P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:d964d7f42104ff023b69cc44539a458bb1b3f183&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 40082782289,
+      "size": "37.33 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [S01] (2024) WEB-DL 1080p | P | HDRezka Studio"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-02 из 10] (2024) WEB-DL 1080p | P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:1ddf520228d5264ee5f9a572d3fe62cb8f0ef820&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 8461085573,
+      "size": "7.88 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-02 из 10] (2024) WEB-DL 1080p | P | HDRezka Studio"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-02 из 10] (2024) WEB-DL 1080p | HDrezka Studio, NewComers, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:6851aed9d3d08ebd2a50260b8ff467d484b18d5c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 9105330667,
+      "size": "8.48 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-02 из 10] (2024) WEB-DL 1080p | HDrezka Studio, NewComers, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-03 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:6d8f7f5b679bc9612db4d6233a75d4650d98b26d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 14377403023,
+      "size": "13.39 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 3,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-03 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-03 из 10] (2024) WEB-DL 1080p | P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:c52607390e80ace08d854674fedb15c65e9dc7cf&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 12541304504,
+      "size": "11.68 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 3,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-03 из 10] (2024) WEB-DL 1080p | P | HDRezka Studio"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-04 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:8173804eaa274a062471c993315c3b46d7642973&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 18178449080,
+      "size": "16.93 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 4,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-04 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-05 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:900735f0a360ba5faaf40e19fb666aeb88d4f912&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 23622320128,
+      "size": "22.00 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-05 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-06 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:2619c256a0f289a57a3dd05664d5e7282f31e28f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 27466315857,
+      "size": "25.58 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-06 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-07 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:e62499043f4d9908a53022594ef0054a6e2bd9a3&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 31621696716,
+      "size": "29.45 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 7,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-07 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-08 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:7b8ef6af1e9e9caf206bbfa410547fa4598dc9db&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 36850819399,
+      "size": "34.32 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-08 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-08 из 10] (2024) WEB-DL 1080p | P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:b1c12d1353bc1cba018c6d37a8a56ee164d7c123&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 30709016166,
+      "size": "28.60 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-08 из 10] (2024) WEB-DL 1080p | P | HDRezka Studio"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [01x01-09 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production",
+      "magnet": "magnet:?xt=urn:btih:398ddc1fd6e8c9add3b9ccb39a82f0ff854e1550&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 40834401566,
+      "size": "38.03 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 9,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [01x01-09 из 10] (2024) WEB-DL 1080p | HDrezka Studio, LostFilm, TVShows, NewComers, Кубик в Кубе, Red Head Sound, LE-Production"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman / Сезон: 1 / Серии: 1-10 из 10 (Стефен Т. Кэй, Майкл Фридман, Тейлор Шеридан) [2024, США, Драма, WEB-DL 1080p] 6 x MVO (HDrezka Studio, LostFilm, TVShows, NewComers, Red Head Sound, LE-Production) + 2 x DVO (Кубик в Кубе, Viruse Project) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:520180BA61E9F0F4EA1FFFC4205E6E0D72BDFBBC&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet&dn=%D0%9B%D1%8D%D0%BD%D0%B4%D0%BC%D0%B5%D0%BD%20%2F%20%D0%97%D0%B5%D0%BC%D0%BB%D0%B5%D0%B2%D0%BB%D0%B0%D0%B4%D0%B5%D0%BB%D0%B5%D1%86%20%2F%20Landman%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-10%20%D0%B8%D0%B7%2010%20(%D0%A1%D1%82%D0%B5%D1%84%D0%B5%D0%BD%20%D0%A2.%20%D0%9A%D1%8D%D0%B9%2C%20%D0%9C%D0%B0%D0%B9%D0%BA%D0%BB%20%D0%A4%D1%80%D0%B8%D0%B4%D0%BC%D0%B0%D0%BD%2C%20%D0%A2%D0%B5%D0%B9%D0%BB%D0%BE%D1%80%20%D0%A8%D0%B5%D1%80%D0%B8%D0%B4%D0%B0%D0%BD)%20%5B2024%2C%20%D0%A1%D0%A8%D0%90%2C%20%D0%94%D1%80%D0%B0%D0%BC%D0%B0%2C%20WEB-DL%201080p%5D%206%20x%20M",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 54932631715,
+      "size": "51.16 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman / Сезон: 1 / Серии: 1-10 из 10 (Стефен Т. Кэй, Майкл Фридман, Тейлор Шеридан) [2024, США, Драма, WEB-DL 1080p] 6 x MVO (HDrezka Studio, LostFilm, TVShows, NewComers, Red Head Sound, LE-Production) + 2 x DVO (Кубик в Кубе, Viruse Project) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman / Сезон: 1 / Серии: 1-10 из 10 (Стефен Т. Кэй, Майкл Фридман, Тейлор Шеридан) [2024, США, Драма, SDR, WEB-DL 2160p, 4k] MVO (NewComers, TVShows, LostFilm, HDRezka, Red Head Sound, LE-Production) + DVO (Кубик в Кубе, Viruse Project) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:DF7F637D365F6060C1A7DDA6C65BDE8DDAEE2CAC&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 79392470466,
+      "size": "73.94 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman / Сезон: 1 / Серии: 1-10 из 10 (Стефен Т. Кэй, Майкл Фридман, Тейлор Шеридан) [2024, США, Драма, SDR, WEB-DL 2160p, 4k] MVO (NewComers, TVShows, LostFilm, HDRezka, Red Head Sound, LE-Production) + DVO (Кубик в Кубе, Viruse Project) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman / Сезон: 1 / Серии: 1-10 из 10 (Стефен Т. Кэй) [2024, США, драма, WEB-DL 720p] DVO (Кубик в Кубе) + 6 x MVO + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:A05F914F4E42D864E89E9A9572F4FE65063BF31D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 26392574033,
+      "size": "24.58 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman / Сезон: 1 / Серии: 1-10 из 10 (Стефен Т. Кэй) [2024, США, драма, WEB-DL 720p] DVO (Кубик в Кубе) + 6 x MVO + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman [S02] (2025) WEB-DL 1080p от Scarabey | P | Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:7662dc133cd4f37bb75e53dc7cdf89751ac045d8&dn=%D0%9B%D1%8D%D0%BD%D0%B4%D0%BC%D0%B5%D0%BD_2_%D1%81%D0%B5%D0%B7%D0%BE%D0%BD_RHS",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 43669079982,
+      "size": "40.67 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman [S02] (2025) WEB-DL 1080p от Scarabey | P | Red Head Sound"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman / Сезон: 2 / Серии: 1-10 из 10 (Стефен Т. Кэй, Майкл Фридман, Тейлор Шеридан) [2025, США, драма, WEB-DL 1080p] 7 x MVO (Novamedia, NewComers, TVShows, LostFilm, HDrezka Studio, Red Head Sound, LE-Production) + DVO (Кубик в Кубе) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:C684A21E96A0BF11DCB2F03BD1D8F7B6DFDF88B0&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 54191749857,
+      "size": "50.47 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman / Сезон: 2 / Серии: 1-10 из 10 (Стефен Т. Кэй, Майкл Фридман, Тейлор Шеридан) [2025, США, драма, WEB-DL 1080p] 7 x MVO (Novamedia, NewComers, TVShows, LostFilm, HDrezka Studio, Red Head Sound, LE-Production) + DVO (Кубик в Кубе) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Лэндмен / Landman (2025) WEB-DL [H.264/1080p] (сезон 2, серии 1-10 из 10) LostFilm, TVShows, HDrezka Studio, Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:65E9C33F352B2193E70BA451A28E5900D7E472F7",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 44130788966,
+      "size": "41.10 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Landman (2025) WEB-DL [H.264/1080p] (сезон 2, серии 1-10 из 10) LostFilm, TVShows, HDrezka Studio, Red Head Sound"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman / Сезон: 2 / Серии: 1-10 из 10 (Стефен Т. Кэй, Майкл Фридман) [2025, США, Драма, SDR, WEB-DL 2160p, 4k] 7 x MVO (HDrezka Studio, Novamedia, NewComers, TVShows, LostFilm, Red Head Sound, LE-Production) + DVO (Кубик в Кубе) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:8C5B3D1D4ACA60EB14AE3F0CAB9BED581E8BAC1A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 77942919004,
+      "size": "72.59 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman / Сезон: 2 / Серии: 1-10 из 10 (Стефен Т. Кэй, Майкл Фридман) [2025, США, Драма, SDR, WEB-DL 2160p, 4k] 7 x MVO (HDrezka Studio, Novamedia, NewComers, TVShows, LostFilm, Red Head Sound, LE-Production) + DVO (Кубик в Кубе) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Лэндмен / Землевладелец / Landman / Сезон: 2 / Серии: 1-10 из 10 (Стефен Т. Кэй) [2025, США, драма, WEB-DL 720p] DVO (Кубик в Кубе) + 7 x MVO + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:78682A32F0C53304DA3823985E2E9E89AC473B69&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 30794915512,
+      "size": "28.68 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Лэндмен / Землевладелец / Landman / Сезон: 2 / Серии: 1-10 из 10 (Стефен Т. Кэй) [2025, США, драма, WEB-DL 720p] DVO (Кубик в Кубе) + 7 x MVO + Original + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-23T06:27:52Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt14186672/img",
+    "background": "https://images.metahub.space/background/medium/tt14186672/img"
+  }
+}
