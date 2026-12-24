@@ -1,0 +1,341 @@
+{
+  "id": "tt36881756",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/cb28e2a3ea12756c756fdd194ecd449a6250beacecc3aa55f05fe4d4b0780282.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/09f83c468dee3082a6aadcadb485f81c804b0a081b80d0350ebe7f912cb88574.jpg",
+  "genres": [
+    "Мультфильм",
+    "Комедия"
+  ],
+  "runtime": "23 мин",
+  "imdbRating": "",
+  "releaseInfo": "2026–",
+  "trailers": [
+    {
+      "source": "5cK2fXepkoU",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Третий лишний",
+  "description": "американский мультсериал (2026)",
+  "origin": "other",
+  "aliases": [
+    "Третий лишний",
+    "Ted: The Animated Series"
+  ],
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt36881756.json",
+    "https://www.wikidata.org/wiki/Q141634600"
+  ],
+  "metadataLicense": "CC0 (Wikidata labels and descriptions)",
+  "imdbId": "tt36881756",
+  "ids": [
+    "tt36881756"
+  ],
+  "originalName": "Ted: The Animated Series",
+  "year": "2026",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-24T06:38:26Z",
+  "videos": [
+    {
+      "id": "tt36881756:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-12-17"
+    },
+    {
+      "id": "tt36881756:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-17"
+    },
+    {
+      "id": "tt36881756:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": "tt36881756:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": "tt36881756:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": "tt36881756:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": "tt36881756:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": "tt36881756:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-12-17T11:00:00.000Z"
+    },
+    {
+      "id": "tt36881756:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": null
+    },
+    {
+      "id": "tt36881756:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": null
+    },
+    {
+      "id": "tt36881756:1:11",
+      "season": 1,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": null
+    },
+    {
+      "id": "tt36881756:1:12",
+      "season": 1,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": null
+    },
+    {
+      "id": "tt36881756:1:13",
+      "season": 1,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": null
+    },
+    {
+      "id": "tt36881756:1:14",
+      "season": 1,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": null
+    },
+    {
+      "id": "tt36881756:1:15",
+      "season": 1,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": null
+    },
+    {
+      "id": "tt36881756:1:16",
+      "season": 1,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": null
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Третий лишний / Ted [1 сезон] (2024) WEB-DL 1080p | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:f52d88938769f33e2281a6e784e0a277e93ee4b1&dn=Третий лишний 2024.web. Ton&tr=udp://tracker.openbittorrent.com:6969&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 17899276206,
+      "size": "16.67 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Ted [1 сезон] (2024) WEB-DL 1080p | HDrezka Studio"
+    },
+    {
+      "title": "Третий лишний (1 сезон: 1-5 серия из 7) / Ted / 2024 / ПМ (HDrezka Studio) / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:15A4B4E9C5ECE187BF55CEF7152C78ECD8409C11",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 13314398617,
+      "size": "12.40 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний (1 сезон: 1-5 серия из 7) / Ted / 2024 / ПМ (HDrezka Studio) / WEB-DL (1080p)"
+    },
+    {
+      "title": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, Комедия, WEB-DL 1080p] MVO (HDRezka Studio) + MVO (LostFilm) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:A1010DFC9F627FC541E59CC5EE19BA5D0106E1D4&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 18049600061,
+      "size": "16.81 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 7,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, Комедия, WEB-DL 1080p] MVO (HDRezka Studio) + MVO (LostFilm) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, Комедия, WEB-DL 1080p] 3 x MVO (HDRezka Studio, LostFilm, TVShows) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:8709F24E00C41E64BE15015EA24E6933712B98B8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%D0%A2%D1%80%D0%B5%D1%82%D0%B8%D0%B9%20%D0%BB%D0%B8%D1%88%D0%BD%D0%B8%D0%B9%20%2F%20%D0%A2%D0%B5%D0%B4%20%2F%20Ted%20%2F%20%D0%A1%D0%B5%D0%B7%D0%BE%D0%BD%3A%201%20%2F%20%D0%A1%D0%B5%D1%80%D0%B8%D0%B8%3A%201-7%20%D0%B8%D0%B7%207%20(%D0%A1%D0%B5%D1%82%20%D0%9C%D0%B0%D0%BA%D1%84%D0%B0%D1%80%D0%BB%D0%B5%D0%B9%D0%BD)%20%5B2024%2C%20%D0%A1%D0%A8%D0%90%2C%20%D0%9A%D0%BE%D0%BC%D0%B5%D0%B4%D0%B8%D1%8F%2C%20WEB-DL%201080p%5D%203%20x%20MVO%20(HDRezka%20Studio%2C%20LostFilm%2C%20TVShows)",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 19542101196,
+      "size": "18.20 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 7,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, Комедия, WEB-DL 1080p] 3 x MVO (HDRezka Studio, LostFilm, TVShows) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Третий лишний / Тед / Ted: The Animated Series / Сезон: 1 / Серии: 1-8 из 8 (Сет Макфарлейн) [2026, США, Комедия, WEB-DL 1080p] Dub (HDRezka Studio), 4 x MVO (WinMedia, HDRezka Studio, Red Head Sound, LostFilm) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:276B332F5FD496E9FA2DFB4056286C09F9CBE760&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 6141803233,
+      "size": "5.72 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Тед / Ted: The Animated Series / Сезон: 1 / Серии: 1-8 из 8 (Сет Макфарлейн) [2026, США, Комедия, WEB-DL 1080p] Dub (HDRezka Studio), 4 x MVO (WinMedia, HDRezka Studio, Red Head Sound, LostFilm) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Третий лишний / Ted [S01] (2024) WEB-DL-HEVC 2160p | 4K | SDR | P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:c0083444cf84177f5db1b5ce2d5f75ce145c410a&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 33221572034,
+      "size": "30.94 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Ted [S01] (2024) WEB-DL-HEVC 2160p | 4K | SDR | P | HDRezka Studio"
+    },
+    {
+      "title": "Третий лишний / Ted [S01] (2024) WEB-DL-HEVC 2160p | 4K | SDR | P | HDRezka Studio, LostFilm, TVShows",
+      "magnet": "magnet:?xt=urn:btih:d39e2ae0a725c24386d3dca8fa29cf016064218a&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 34864397025,
+      "size": "32.47 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Ted [S01] (2024) WEB-DL-HEVC 2160p | 4K | SDR | P | HDRezka Studio, LostFilm, TVShows"
+    },
+    {
+      "title": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, комедия, HEVC, SDR, WEB-DL 2160p, 4k] MVO (HDRezka) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:B6C5929AABD6689DED8FAA60283A15BE23DD08EB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 33221572034,
+      "size": "30.94 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 7,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, комедия, HEVC, SDR, WEB-DL 2160p, 4k] MVO (HDRezka) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Третий лишний / Ted [S01] (2024) WEB-DL 720p | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:7e60e1c757c80e334c52ac029f9612dbe406f6a8&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 11123965296,
+      "size": "10.36 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Ted [S01] (2024) WEB-DL 720p | HDrezka Studio"
+    },
+    {
+      "title": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, комедия, WEB-DL 720p] MVO (HDRezka) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:6DDDCD671201A947FA41721D6D5E534D7F273548&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 11531987189,
+      "size": "10.74 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 7,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, комедия, WEB-DL 720p] MVO (HDRezka) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, комедия, WEB-DL 720p] MVO (LostFilm) + MVO (TVShows) + MVO (HDrezka) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:B71939F124C72AAAB6311C5294EBF13FA61A0280&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 13174812180,
+      "size": "12.27 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 7,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Третий лишний / Тед / Ted / Сезон: 1 / Серии: 1-7 из 7 (Сет Макфарлейн) [2024, США, комедия, WEB-DL 720p] MVO (LostFilm) + MVO (TVShows) + MVO (HDrezka) + Original + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-24T06:38:26Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt36881756/img",
+    "background": "https://images.metahub.space/background/medium/tt36881756/img"
+  }
+}

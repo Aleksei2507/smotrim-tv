@@ -1,0 +1,103 @@
+{
+  "id": "tt4729430",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/241f870c78a900a2e133a6b61318b750841addfa226eec3a4b290759e1080f17.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/62f6a2e316787e99b847c290a1f054319781a695aa0e2795862d55a35584bfa6.jpg",
+  "genres": [
+    "Мультфильм",
+    "Приключения",
+    "Комедия"
+  ],
+  "runtime": "97 мин",
+  "imdbRating": "8.2",
+  "releaseInfo": "2019",
+  "trailers": [
+    {
+      "source": "taE3PwurhYM",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Клаус",
+  "description": "Владелец почтовой империи, чтобы научить ленивого отпрыска по имени Джеспер уму-разуму, отправляет его на крайний север в город Смиренсбург. Тот должен организовать там почтовое отделение и за год обработать не менее 6000 писем. Прибыв на место, парень оказывается в зоне боевых действий: два семейных клана, так уж исторически сложилось, питают взаимную ненависть и свято чтут многовековую традицию при любой возможности мутузить друг друга и делать пакости. Разумеется, в такой обстановке не до писем, и почтовое отделение давно превратилось в курятник. Уже практически отчаявшись, Джеспер посещает лесного отшельника по имени Клаус, и их знакомство положит начало удивительным событиям.",
+  "aliases": [
+    "Клаус",
+    "Klaus"
+  ],
+  "kpId": 957887,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/957887/"
+  ],
+  "year": "2019",
+  "imdbId": "tt4729430",
+  "ids": [
+    "tt4729430"
+  ],
+  "originalName": "Klaus",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-24T06:38:26Z",
+  "sources": [
+    {
+      "title": "Клаус / Klaus (2019) WEB-DL 1080p | Невафильм",
+      "magnet": "magnet:?xt=urn:btih:de485e309988de426e1a07efc80e1a7ea0d5dabc&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 3897682821,
+      "size": "3.63 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Клаус / Klaus (2019) WEB-DL 1080p | Невафильм"
+    },
+    {
+      "title": "Клаус / Klaus (Серджо Паблос / Sergio Pablos) [2019, Испания, Великобритания, мультфильм, семейный, фэнтези, комедия, приключения, WEB-DL 1080p] Dub (Невафильм) + Original Eng + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:AAE37FAFDA0FE50B8DE12179BA50652CACB6970D&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 3425236418,
+      "size": "3.19 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Клаус / Klaus (Серджо Паблос / Sergio Pablos) [2019, Испания, Великобритания, мультфильм, семейный, фэнтези, комедия, приключения, WEB-DL 1080p] Dub (Невафильм) + Original Eng + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Клаус / Klaus (2019) WEBRip-HEVC 2160p | HDR | Невафильм",
+      "magnet": "magnet:?xt=urn:btih:09656b62e7286d5e7f472940a559b3a4583ed7d4&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 6624987054,
+      "size": "6.17 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Клаус / Klaus (2019) WEBRip-HEVC 2160p | HDR | Невафильм"
+    },
+    {
+      "title": "Клаус / Klaus (2019) WEBRip 720p | Невафильм",
+      "magnet": "magnet:?xt=urn:btih:e1ac57193a3062ec304dec77c8e9dc248fe5b6df&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 2222645575,
+      "size": "2.07 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Клаус / Klaus (2019) WEBRip 720p | Невафильм"
+    },
+    {
+      "title": "Клаус / Klaus (Серджо Паблос / Sergio Pablos) [2019, Испания, Великобритания, США, Австрия, мультфильм, семейный, фэнтези, комедия, приключения, WEB-DLRip 720p] Dub (Невафильм) + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:2E17186E3DF3E3CA10FFE53D1755604E1863BFCC&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 4176855695,
+      "size": "3.89 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Клаус / Klaus (Серджо Паблос / Sergio Pablos) [2019, Испания, Великобритания, США, Австрия, мультфильм, семейный, фэнтези, комедия, приключения, WEB-DLRip 720p] Dub (Невафильм) + Original (Eng) + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-22T06:58:41Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt4729430/img",
+    "background": "https://images.metahub.space/background/medium/tt4729430/img"
+  }
+}

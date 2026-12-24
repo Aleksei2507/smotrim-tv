@@ -1,0 +1,52 @@
+{
+  "id": "tt6031072",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4a72888152d585ed8b41fecbab1079e3839f74b9fdafd6f0e4e28cbfea7c641e.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/78683c9701239678a9d80295277ac5e85db2a2ed86566a43bed67530620adac6.jpg",
+  "genres": [
+    "Мультфильм",
+    "Фэнтези"
+  ],
+  "runtime": "7 мин",
+  "imdbRating": "6.8",
+  "releaseInfo": "1993",
+  "trailers": [],
+  "name": "Гномы и горный король",
+  "description": "Фантазия на темы Эдварда Грига: «Утро», «Шествие гномов» и «В пещере Горного короля».",
+  "aliases": [
+    "Гномы и горный король"
+  ],
+  "kpId": 493154,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/493154/"
+  ],
+  "year": "1993",
+  "imdbId": "tt6031072",
+  "ids": [
+    "tt6031072"
+  ],
+  "originalName": "The Gnomes and the Mountain King",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-24T06:38:26Z",
+  "sources": [
+    {
+      "title": "Гномы и Горный Король (Инесса Ковалевская) [1993, Россия, рисованный мультфильм, короткометражка, WEB-DL 1080p]",
+      "magnet": "magnet:?xt=urn:btih:F8C9F0B3F448E7E67C8A0E31246127B08E5CAC3F&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 215272652,
+      "size": "0.20 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Гномы и Горный Король (Инесса Ковалевская) [1993, Россия, рисованный мультфильм, короткометражка, WEB-DL 1080p]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-23T06:27:52Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt6031072/img",
+    "background": "https://live.metahub.space/background/medium/tt6031072/img"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798092893,
-  "updatedAt": "2026-12-24T06:12:59Z",
+  "revision": 1798094398,
+  "updatedAt": "2026-12-24T06:38:26Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -54,8 +54,7 @@
       "description": "Фантазия на темы Эдварда Грига: «Утро», «Шествие гномов» и «В пещере Горного короля».",
       "originalName": "The Gnomes and the Mountain King",
       "aliases": [
-        "Гномы и горный король",
-        "The Gnomes and the Mountain King"
+        "Гномы и горный король"
       ],
       "genres": [
         "Мультфильм",
@@ -63,8 +62,8 @@
       ],
       "imdbRating": "6.8",
       "runtime": "7 мин",
-      "card": "cards/320f640d4616323f1949d321c08b8ad6fb05b13e8bc2b1544bd29fefb6d97c6e.json",
-      "sha256": "320f640d4616323f1949d321c08b8ad6fb05b13e8bc2b1544bd29fefb6d97c6e",
+      "card": "cards/653143bb6ac54de2642765b2a9d59666d4f658d260de5c3cf215a34c2cd46a5a.json",
+      "sha256": "653143bb6ac54de2642765b2a9d59666d4f658d260de5c3cf215a34c2cd46a5a",
       "localized": true,
       "provider": "github"
     },
@@ -92,8 +91,8 @@
       ],
       "imdbRating": "",
       "runtime": "23 мин",
-      "card": "cards/10b8448bfdf7639a517b00902829a0e76a744f19aa9bd88d37681cc2298076b4.json",
-      "sha256": "10b8448bfdf7639a517b00902829a0e76a744f19aa9bd88d37681cc2298076b4",
+      "card": "cards/f373e22af1e0c070966a3c1e623bd5d7a04b17d28a93036f91edd546c287e11c.json",
+      "sha256": "f373e22af1e0c070966a3c1e623bd5d7a04b17d28a93036f91edd546c287e11c",
       "localized": true,
       "provider": "github"
     },
@@ -272,8 +271,8 @@
       ],
       "imdbRating": "8.2",
       "runtime": "97 мин",
-      "card": "cards/1488c22b171eacada50554b215425d7f3392bcbd5b097dad598f0bdc0f62b2a9.json",
-      "sha256": "1488c22b171eacada50554b215425d7f3392bcbd5b097dad598f0bdc0f62b2a9",
+      "card": "cards/43d44a416964460306a64f40784a373015644251be93509dd2f07c15ef048b36.json",
+      "sha256": "43d44a416964460306a64f40784a373015644251be93509dd2f07c15ef048b36",
       "localized": true,
       "provider": "github"
     },
@@ -301,8 +300,8 @@
       ],
       "imdbRating": "7.6",
       "runtime": "162 мин",
-      "card": "cards/e1c4cc9087fd59f8cbb3c33c861fb686cdc44be8568c20079dcc6a53d65d5752.json",
-      "sha256": "e1c4cc9087fd59f8cbb3c33c861fb686cdc44be8568c20079dcc6a53d65d5752",
+      "card": "cards/4fd69cd128ce77306e2c9262463635dd809c55f20e8f5d5028e6480fce24aa78.json",
+      "sha256": "4fd69cd128ce77306e2c9262463635dd809c55f20e8f5d5028e6480fce24aa78",
       "localized": true,
       "provider": "github"
     },
@@ -6072,8 +6071,8 @@
       ],
       "imdbRating": "9.5",
       "runtime": "49 мин",
-      "card": "cards/4b53c1be43e98b495d775fca7d1e93a428654f48085d743e7ca3842596d8fb83.json",
-      "sha256": "4b53c1be43e98b495d775fca7d1e93a428654f48085d743e7ca3842596d8fb83",
+      "card": "cards/f17b32ed160aa40afc6d2910a0fcabab463bbea23ddf79a143df2145ed2ea53e.json",
+      "sha256": "f17b32ed160aa40afc6d2910a0fcabab463bbea23ddf79a143df2145ed2ea53e",
       "localized": true,
       "provider": "github"
     },
