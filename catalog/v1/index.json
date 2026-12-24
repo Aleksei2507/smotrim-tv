@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798055914,
-  "updatedAt": "2026-12-23T19:56:27Z",
+  "revision": 1798071530,
+  "updatedAt": "2026-12-24T00:17:00Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -649,8 +649,8 @@
         "Комедия"
       ],
       "imdbRating": "6.6",
-      "card": "cards/ff8756d953ccae81c8d34e833c8a99811c284ad1a53ef344cb2ece1b6b7cf6e4.json",
-      "sha256": "ff8756d953ccae81c8d34e833c8a99811c284ad1a53ef344cb2ece1b6b7cf6e4",
+      "card": "cards/92db4f4bc72624726dd63a027d08cf81d219bf1c782a1b8bd65a9fbe0d712ab5.json",
+      "sha256": "92db4f4bc72624726dd63a027d08cf81d219bf1c782a1b8bd65a9fbe0d712ab5",
       "localized": true,
       "provider": "github"
     },
