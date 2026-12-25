@@ -1,0 +1,112 @@
+{
+  "id": "tt0059550",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/246baad8dc6f5b42cec68d2d26a3f8dcf3d33a450a3fa4e5231cb930ad5f0ccf.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/a046020203e4bed91894ccadfcf374032b8677c62f5c440815a6626397d64bd9.jpg",
+  "genres": [
+    "Комедия",
+    "Криминал",
+    "Драма"
+  ],
+  "runtime": "95 мин",
+  "imdbRating": "8.4",
+  "releaseInfo": "1965",
+  "trailers": [
+    {
+      "source": "hrvzSFKqifk",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Операция «Ы» и другие приключения Шурика",
+  "origin": "ru",
+  "description": "Три комедийные истории о студенте Шурике: стройка, экзамен и попытка ограбления склада.",
+  "imdbId": "tt0059550",
+  "ids": [
+    "tt0059550"
+  ],
+  "originalName": "Operation 'Y' & Other Shurik's Adventures",
+  "aliases": [
+    "Операция «Ы» и другие приключения Шурика",
+    "Operation 'Y' & Other Shurik's Adventures"
+  ],
+  "year": "1965",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-25T06:53:01Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0059550.json"
+  ],
+  "sources": [
+    {
+      "title": "Операция «Ы» и другие приключения Шурика (1965) BDRip 1080p от KORSARS | Remastered AI",
+      "magnet": "magnet:?xt=urn:btih:cea2b27c867db5b54b289f10d4505acc6e20e169&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 4574140170,
+      "size": "4.26 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Операция «Ы» и другие приключения Шурика (1965) BDRip 1080p от KORSARS | Remastered AI"
+    },
+    {
+      "title": "Операция «Ы» и другие приключения Шурика (Леонид Гайдай) [1965, СССР, мелодрама, комедия, криминал, BDRip 1080p]",
+      "magnet": "magnet:?xt=urn:btih:A7C4CCA342EB52100E1C740A36A0ABD177C64C86&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 8815420375,
+      "size": "8.21 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Операция «Ы» и другие приключения Шурика (Леонид Гайдай) [1965, СССР, мелодрама, комедия, криминал, BDRip 1080p]"
+    },
+    {
+      "title": "Операция «Ы» и другие приключения Шурика (Леонид Гайдай) [1965, СССР, комедия, WEB-DL 2160p, SDR] Original (Rus) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:B9D284AC2CC0E1F4AF2711F9F6CA23B129B2D6CF&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 14173392076,
+      "size": "13.20 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Операция «Ы» и другие приключения Шурика (Леонид Гайдай) [1965, СССР, комедия, WEB-DL 2160p, SDR] Original (Rus) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Операция «Ы» и другие приключения Шурика / 1965 / РУ / WEBRip (2160p)",
+      "magnet": "magnet:?xt=urn:btih:B57106EB4833789F873A37123BBB5D133C745D1D",
+      "quality": "4K",
+      "source": "JacRed · kinozal",
+      "bytes": 7977901752,
+      "size": "7.43 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Операция «Ы» и другие приключения Шурика / 1965 / РУ / WEBRip (2160p)"
+    },
+    {
+      "title": "Операция «Ы» и другие приключения Шурика (Леонид Гайдай) [1965, СССР, комедия, BDRip 720p] + Sub Rus",
+      "magnet": "magnet:?xt=urn:btih:CFE12C0E5BE9AE19CB7262C4331497ADFCBBD19C&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 3253437726,
+      "size": "3.03 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Операция «Ы» и другие приключения Шурика (Леонид Гайдай) [1965, СССР, комедия, BDRip 720p] + Sub Rus"
+    },
+    {
+      "title": "Операция «Ы» и другие приключения Шурика (1965) BDRip 720p от New-Team",
+      "magnet": "magnet:?xt=urn:btih:6b3881190d8fbdd22642de9cf76984e7a7673434&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 2340757176,
+      "size": "2.18 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Операция «Ы» и другие приключения Шурика (1965) BDRip 720p от New-Team"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-25T06:53:01Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0059550/img",
+    "background": "https://images.metahub.space/background/medium/tt0059550/img"
+  }
+}
