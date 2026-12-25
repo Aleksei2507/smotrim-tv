@@ -1,0 +1,169 @@
+{
+  "id": "tt37196475",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/03cf43b851aa870300dc26ae2797b99ef78a437d9ce2fe645e929077bbda0cc6.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/12b6bf3c0055dd22d5ddc48593009a79c569f78aa5cb5c20a1ebac5ab6c14cd5.jpg",
+  "genres": [
+    "Криминал",
+    "Драма"
+  ],
+  "runtime": "40 мин",
+  "imdbRating": "",
+  "releaseInfo": "2027–",
+  "trailers": [
+    {
+      "source": "s3EPaBCzwXM",
+      "type": "Trailer"
+    },
+    {
+      "source": "wAFHBHXUzWE",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Король Фриско",
+  "description": "американский сериал Paramount+",
+  "origin": "unknown",
+  "aliases": [
+    "Король Фриско",
+    "Frisco King"
+  ],
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt37196475.json",
+    "https://www.wikidata.org/wiki/Q139592499"
+  ],
+  "metadataLicense": "CC0 (Wikidata labels and descriptions)",
+  "imdbId": "tt37196475",
+  "ids": [
+    "tt37196475"
+  ],
+  "originalName": "Frisco King",
+  "year": "2027",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-25T13:39:20Z",
+  "videos": [
+    {
+      "id": "tt37196475:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-12-18"
+    },
+    {
+      "id": "tt37196475:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-18"
+    },
+    {
+      "id": "tt37196475:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-12-25"
+    },
+    {
+      "id": "tt37196475:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt37196475:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt37196475:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt37196475:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt37196475:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": ""
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Король Фриско / Frisco King / Сезон: 1 / Серии: 1-2 из 8 (Майкл Фридман, Кристина Ворос) [2026, США, Драма, криминал, WEB-DL 1080p] MVO (HDRezka Studio) + Dub (HDRezka Studio) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:B73FFAED5D4451E2F5A7763D63EA040080B1D0FB&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 6786048327,
+      "size": "6.32 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Король Фриско / Frisco King / Сезон: 1 / Серии: 1-2 из 8 (Майкл Фридман, Кристина Ворос) [2026, США, Драма, криминал, WEB-DL 1080p] MVO (HDRezka Studio) + Dub (HDRezka Studio) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Король Фриско / Frisco King (2026) [Сезон 1, Серии 1-2 из 8] [RuDub] [1080p]",
+      "magnet": "magnet:?xt=urn:btih:3e4a7e3b89b5e8eafa113dfc5c2f94c3fdf6f19b&dn=Frisco.King.s01.HD1080p.WEBRip.Rus.RuDub.tv",
+      "quality": "1080p",
+      "source": "JacRed · rudub",
+      "bytes": 4874787880,
+      "size": "4.54 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Король Фриско / Frisco King (2026) [Сезон 1, Серии 1-2 из 8] [RuDub] [1080p]"
+    },
+    {
+      "title": "Король Фриско / Frisco King / Сезон: 1 / Серии: 1-2 из 8 (Майкл Фридман, Кристина Ворос) [2026, США, Драма, криминал, HDR10, HDR10+, Dolby Vision, WEB-DL 2160p, 4k] MVO (HDRezka Studio) + Dub (HDRezka Studio) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:5254754C3E124628FC69AB6E3F6505FAC272EA23&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 16181289287,
+      "size": "15.07 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Король Фриско / Frisco King / Сезон: 1 / Серии: 1-2 из 8 (Майкл Фридман, Кристина Ворос) [2026, США, Драма, криминал, HDR10, HDR10+, Dolby Vision, WEB-DL 2160p, 4k] MVO (HDRezka Studio) + Dub (HDRezka Studio) + Original + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-23T06:27:52Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt37196475/img",
+    "background": "https://images.metahub.space/background/medium/tt37196475/img"
+  }
+}
