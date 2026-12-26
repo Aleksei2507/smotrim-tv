@@ -72,6 +72,15 @@ final class HomeFeed {
     static JSONObject resolveAction(Context c,JSONObject action)throws Exception {
         String kind=action.optString("kind"),key=action.optString("key");
         if(kind.equals("tv"))return action;
+        if(kind.equals("episodes")||kind.equals("next")){
+            JSONArray updates=CinemaLibrary.rows(c,kind);
+            for(int i=0;i<updates.length();i++){
+                JSONObject e=updates.getJSONObject(i);
+                if((kind.equals("next")||e.optBoolean("subscribed"))&&opaqueKey(kind,e.getString("key")).equals(key))
+                    return new JSONObject().put("kind",kind).put("id",e.getString("id")).put("season",e.getInt("season")).put("episode",e.getInt("episode"));
+            }
+            return null;
+        }
         JSONArray rows=read(c).optJSONArray(kind);if(rows!=null)for(int i=0;i<rows.length();i++){
             JSONObject row=rows.optJSONObject(i);if(row!=null&&opaqueKey(kind,row.optString("key")).equals(key))return new JSONObject().put("kind",kind).put("key",row.optString("key"));
         }

@@ -44,7 +44,10 @@ public final class PeopleCatalog {
             JSONObject old=people.get(id);if(old!=null){if(old.optString("photo").isEmpty())old.put("photo",photo);if(billing>0&&(old.optInt("billingOrder")==0||billing<old.optInt("billingOrder")))old.put("billingOrder",billing);continue;}
             people.put(id,new JSONObject().put("id",id).put("name",name).put("originalName",label(row,"originalName")).put("imdbId",imdb.matches("nm[0-9]{5,12}")?imdb:"").put("photo",photo).put("billingOrder",billing));
         }
-        return new JSONObject().put("people",new JSONArray(people.values())).put("provider","Wikidata").put("schema",2);
+        JSONObject first=rows.optJSONObject(0);
+        String workLabel=first==null?"":label(first,"workLabel");
+        return new JSONObject().put("people",new JSONArray(people.values())).put("provider","Wikidata").put("schema",3)
+                .put("workLabel",workLabel.length()<=200?workLabel:"");
     }
     static JSONObject filmographyResponse(JSONObject raw)throws Exception{
         Map<String,JSONObject> titles=new LinkedHashMap<>();JSONArray rows=rows(raw);
@@ -61,7 +64,7 @@ public final class PeopleCatalog {
     }
     public JSONObject cast(JSONObject item,boolean refresh)throws Exception{
         String identity=titleIdentity(item),key="cast-"+identity.replaceAll("[^A-Za-z0-9]","");
-        String query="SELECT DISTINCT ?person ?personLabel ?originalName ?imdb ?image ?order WHERE { ?work "+identity+"; (wdt:P161|wdt:P725) ?person. OPTIONAL { ?person wdt:P345 ?imdb } OPTIONAL { ?person wdt:P18 ?image } OPTIONAL { ?work (p:P161|p:P725) ?credit. ?credit (ps:P161|ps:P725) ?person; pq:P1545 ?order } OPTIONAL { ?person rdfs:label ?originalName FILTER(LANG(?originalName)=\"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"ru,en\" } } LIMIT 301";
+        String query="SELECT DISTINCT ?workLabel ?person ?personLabel ?originalName ?imdb ?image ?order WHERE { ?work "+identity+"; (wdt:P161|wdt:P725) ?person. OPTIONAL { ?person wdt:P345 ?imdb } OPTIONAL { ?person wdt:P18 ?image } OPTIONAL { ?work (p:P161|p:P725) ?credit. ?credit (ps:P161|ps:P725) ?person; pq:P1545 ?order } OPTIONAL { ?person rdfs:label ?originalName FILTER(LANG(?originalName)=\"en\") } SERVICE wikibase:label { bd:serviceParam wikibase:language \"ru,en\" } } LIMIT 301";
         return load(key,query,false,refresh);
     }
     public JSONObject filmography(String id,boolean refresh)throws Exception{
@@ -72,7 +75,7 @@ public final class PeopleCatalog {
     private JSONObject load(String key,String query,boolean filmography,boolean refresh)throws Exception{
         File file=new File(directory,key+".json");JSONObject saved=null;
         try{if(file.length()>0&&file.length()<=2*1024*1024)saved=new JSONObject(new String(Files.readAllBytes(file.toPath()),StandardCharsets.UTF_8));}catch(Exception ignored){}
-        if(!refresh&&saved!=null&&(filmography||saved.optInt("schema")>=2)&&System.currentTimeMillis()-file.lastModified()<TTL)return saved;
+        if(!refresh&&saved!=null&&(filmography||saved.optInt("schema")>=3)&&System.currentTimeMillis()-file.lastModified()<TTL)return saved;
         try{
             JSONObject result=filmography?filmographyResponse(transport.query(query)):castResponse(transport.query(query));
             save(file,result);return result;

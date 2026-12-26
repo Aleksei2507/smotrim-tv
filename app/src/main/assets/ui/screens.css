@@ -1,0 +1,162 @@
+/* Shared frame below the fixed navigation on the 1920 × 1080 TV stage. */
+#tv:not([data-screen=player]){
+ background:radial-gradient(ellipse at 75% 15%,#593c453d,transparent 58%),radial-gradient(ellipse at 22% 0%,#183648,#10141e 55%,#06070a 95%);
+}
+#tv .main,#tv .main.catalog,#tv .main.collection,#tv .source-panel{left:68px;right:68px;top:150px;width:auto}
+#tv .hints{left:68px;right:68px;bottom:32px;color:#c0c6ce}
+#tv .hints kbd{border-color:#ffffff50;border-radius:10px;color:#fff}
+/* Keep static artwork and the modal sheet separate from the repaint behind a focus ring.
+   Only these surfaces need a layer, never a layer per button. */
+#tv .feature-bg,#tv .show-bg,#tv .overlay>.sheet{transform:translateZ(0)}
+#tv .section-heading .page-title{font-size:calc(46px * var(--text-scale));letter-spacing:-1px}
+#tv .main .button,#tv .main .chip,#tv .source-panel .button{
+ background:var(--glass);border-radius:48px;box-shadow:var(--rim);border:1px solid #ffffff24;
+}
+#tv .main .selected,#tv .main .button.primary,#tv .main .button[aria-pressed=true]{
+ background:linear-gradient(145deg,#fff3,#ffffff16);box-shadow:var(--rim);
+}
+#tv .main .button.primary:not(.focused){color:#fff}
+#tv .search-calm .search-canvas{margin-inline:auto}
+#tv[data-screen=settings] .main{max-width:1410px;margin-inline:auto}
+#tv[data-screen=settings] .settings-list{max-width:none}
+#tv .main .button.focused,#tv .main .chip.focused,#tv .source-panel .button.focused,#tv .guide-row.focused{
+ background:var(--pearl);color:#11151b;box-shadow:0 6px 26px #03050b55;outline:3px solid #fffc;outline-offset:4px;
+}
+#tv .main .focused small{color:inherit}
+#tv .main .catalog-notice,#tv .main .catalog-language-notice{margin:0;line-height:1.28}
+#tv .main .glass-play svg{flex:none}
+#tv .main .cast-inline{flex-wrap:nowrap;gap:16px}
+#tv .main .cast-person{min-width:0;display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;height:64px;line-height:50px;padding:6px 22px}
+#tv .main .cast-head{vertical-align:middle;margin:-4px 12px 0 -12px}
+#tv .main .cast-more{flex:none}
+#tv .main .cast-status{color:#d8dce2}
+#tv .main .section-search span{max-width:500px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+
+/* Watch history */
+.history-page,.broadcast{display:flex;flex-direction:column}
+#tv .history-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-content:start;gap:32px 26px;min-height:0;max-height:none;flex:1;margin:14px -12px 0;padding:14px 12px;scrollbar-width:none}
+#tv .past-card{display:flex;flex-direction:column;min-width:0;padding:0;outline:0;gap:5px}
+.past-art{position:relative;display:block;width:100%;aspect-ratio:16/9;overflow:hidden;border-radius:24px;background:var(--glass);box-shadow:var(--rim);margin-bottom:10px}
+.past-art:after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:inset 0 1px 2px #fff4;background:linear-gradient(transparent 46%,#0009)}
+.past-tag{position:absolute;bottom:26px;left:18px;border:1px solid #ffffff45;border-radius:40px;background:#0c101ac9;z-index:1;display:flex;align-items:center;gap:9px;padding:7px 15px;font-size:calc(19px * var(--text-scale))}
+#tv .past-tag svg{width:21px;height:21px}
+.past-art .watch-progress{position:absolute;z-index:1;bottom:12px;left:19px;right:19px;height:5px}
+.past-card strong,.past-card small{padding:0 4px;line-height:1.28;max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.past-card strong{font-size:calc(27px * var(--text-scale));font-weight:600}
+.past-card small{font-size:calc(21px * var(--text-scale));color:#c4cbd7}
+#tv .past-card.focused{background:none;color:white;transform:scale(1.012)}
+.past-card.focused .past-art{outline:5px solid var(--focus);outline-offset:4px}
+.past-card.focused .past-tag{color:#13151a;background:var(--pearl)}
+
+/* Channel browser and live programme */
+#tv .broadcast .section-heading .button,#tv .broadcast .page-bar .button,#tv .broadcast .chip{height:60px;font-size:calc(23px * var(--text-scale));padding:0 24px;white-space:nowrap}
+#tv .broadcast .section-heading .voice-button{width:60px;padding:0;justify-content:center}
+#tv .broadcast .page-bar{margin:14px 0 26px}
+#tv .tv-layout{grid-template-columns:680px minmax(0,1fr);gap:38px;flex:1;min-height:0}
+#tv .guide-list{height:auto;min-height:0;margin:-12px;padding:12px}
+#tv .guide-row{width:100%;display:flex!important;align-items:center;gap:18px;height:112px;margin:0 0 12px;border-radius:25px;border:1px solid #ffffff12;background:#ffffff09}
+#tv .guide-row.selected:not(.focused){background:var(--glass);box-shadow:var(--rim);border-color:#fff5}
+#tv .guide-row.focused{transform:none}
+.guide-row .guide-name{flex:1;min-width:0;gap:21px}
+.station-icon,.station-emblem{display:grid;place-items:center;flex:none;width:84px;height:72px;background:#e6eeff10;border-radius:18px}
+.focused .station-icon{background:#1b2334}
+#tv .station-icon img{width:72px;height:60px;background:none}
+#tv .station-icon .channel-logo{background:none;color:#fff}
+#tv .station-copy strong,#tv .station-copy small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.3}
+.station-copy strong{font-size:calc(26px * var(--text-scale));font-weight:600}
+.station-copy small{font-size:calc(20px * var(--text-scale));font-weight:400;margin-top:3px;opacity:.76}
+#tv .guide-row>svg{width:25px;opacity:.7;flex:none}
+#tv .tv-preview{
+ display:flex;flex-direction:column;justify-content:space-between;min-width:0;min-height:0;gap:14px;
+ padding:42px 50px;border-radius:40px;border:1px solid #ffffff36;box-shadow:var(--rim);
+ background:radial-gradient(ellipse at 0 0,#70a6c837,transparent 68%),radial-gradient(ellipse at right top,#bf8b7b33,transparent 65%),var(--glass);
+}
+.station-hero{display:flex;align-items:center;gap:36px}
+.station-emblem{width:206px;height:156px;border:1px solid #fff3;border-radius:32px;background:#10131a77;box-shadow:var(--rim)}
+#tv .station-emblem img{width:166px;height:116px;object-fit:contain;background:none}
+.station-emblem .channel-initial{font-size:78px;font-weight:600}
+.station-title{min-width:0}
+#tv .station-title .live-pill{position:static;display:inline-flex;font-size:calc(19px * var(--text-scale));border-radius:30px;background:#180f1436;color:#ffefe8;letter-spacing:.3px}
+#tv .station-title .live-pill:before{width:11px;height:11px;background:#ff8369;box-shadow:0 0 14px #ff704d77}
+#tv .station-title h2,#tv .station-title p,#tv .now-next small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:block}
+#tv .station-title h2{margin:12px 0 6px;font-weight:600;letter-spacing:-1px;font-size:calc(44px * var(--text-scale))}
+#tv .station-title p{margin:0;line-height:1.2;font-size:calc(21px * var(--text-scale));color:#d1d6e0}
+#tv .now-next{margin:0;min-height:0;gap:14px;justify-content:center}
+.air-meta{display:flex;justify-content:space-between;font-size:calc(22px * var(--text-scale));color:#d1d5dc}
+#tv .now-next strong{font-size:calc(33px * var(--text-scale));font-weight:550;line-height:1.2}
+.air-progress{border-radius:20px;height:7px;overflow:hidden;background:#ffffff38;margin:3px 0}
+.air-progress i{height:100%;display:block;border-radius:inherit;background:#fff8ec}
+#tv .now-next small{color:#c8ced8;font-size:calc(22px * var(--text-scale))}
+#tv .station-actions{gap:16px;flex-wrap:nowrap}
+#tv .station-actions .button,#tv .station-actions .glass-play{justify-content:center;height:76px;padding:0 24px;font-size:calc(24px * var(--text-scale));gap:12px}
+#tv .station-actions .glass-play{background:#ffffff35;padding:0 36px}
+#tv .station-actions .glass-play.focused{background:var(--pearl)}
+
+/* Film hero */
+#tv .feature-page{display:flex;flex-direction:column;justify-content:flex-end;bottom:60px}
+#tv .feature-page .detail-copy{position:relative;inset:auto;width:auto;z-index:auto}
+#tv .feature-page h1{max-width:1220px;margin:17px 0 20px;letter-spacing:-2px;font-weight:650;font-size:80px;line-height:1.08;max-height:none;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2}
+#tv .feature-page h1.long-title{font-size:64px}
+#tv .feature-page .kicker,#tv .feature-page .spot-meta{max-width:1180px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;line-height:1.35}
+#tv .feature-page .spot-meta{margin:0;gap:24px}
+#tv .feature-page .spot-meta span{overflow:hidden;text-overflow:ellipsis}
+#tv .feature-page .synopsis{font-size:calc(27px * var(--text-scale));line-height:1.36;max-width:1100px;max-height:none;-webkit-line-clamp:3;margin:24px 0 0;color:#e5e6e9;text-shadow:0 2px 6px #0009}
+#tv .feature-page .catalog-notice{margin:10px 0;max-width:1160px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#tv .feature-page .catalog-language-notice{margin:12px 0 0;max-width:1440px}
+#tv .feature-page .catalog-language-notice span{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#tv .feature-page .catalog-language-notice .button{flex:none}
+#tv .feature-page .detail-copy:has(.catalog-language-notice) .synopsis{-webkit-line-clamp:2}
+#tv .feature-page .title-actions{gap:18px;margin:34px 0 0;flex-wrap:nowrap;align-items:center}
+#tv .feature-page .title-actions .button{height:80px;font-size:calc(25px * var(--text-scale));padding:0 30px}
+#tv .feature-page .spot-progress{margin-top:22px}
+#tv .feature-page .detail-info{position:static;display:block;margin-top:45px;padding:0;border:none}
+#tv .feature-page .cast-block{display:flex;gap:24px;align-items:center;min-height:64px}
+#tv .feature-page .cast-block>small{font-size:calc(23px * var(--text-scale));color:#dfe3eb;white-space:nowrap;margin:0}
+#tv .film-notes{overflow:auto;max-height:520px;font-size:calc(26px * var(--text-scale));line-height:1.46;color:#dfe4ec;padding:0 18px;margin-bottom:26px;border-radius:20px}
+#tv .film-notes.focused,#tv .guide-programs.focused{outline:2px solid #fff9;outline-offset:3px}
+#tv .guide-programs{border-radius:24px;padding:12px;background:#070a1038}
+#tv .programme{padding:18px 22px;gap:30px}
+#tv .programme.on-air{background:var(--glass);box-shadow:var(--rim);border-radius:18px}
+#tv .programme.on-air span{color:#ffe0cc}
+#tv .programme span{min-width:6.7em;font-variant-numeric:tabular-nums}
+#tv .guide-sheet .actions{flex-wrap:nowrap}
+#tv .guide-sheet .button{border-radius:48px;justify-content:center}
+#tv .film-notes small{display:block;color:#bbc4d0;margin-bottom:12px}
+
+/* Seasons and episodes */
+#tv .episode-sheet .chip,#tv .episode-sheet>.button{border-radius:44px;background:var(--glass);box-shadow:var(--rim)}
+#tv .episode-sheet .chip.selected{border:1px solid #fff9}
+#tv .episode-sheet .episode-row{border-radius:24px;box-shadow:var(--rim);min-width:0}
+#tv .episode-sheet .episode-row[data-initial=true]:not(.focused){border:1px solid #fff9}
+#tv .episode-sheet .focused{background:var(--pearl);color:#11151b}
+#tv .episode-sheet .episode-row>span:last-child{padding:7px 14px;border:1px solid #ffffff38;background:#8b9db525;border-radius:32px}
+#tv .show-bg{opacity:.52}
+#tv .show-bg:after{background:linear-gradient(180deg,#0b101696,transparent 28%,#080b11f5 80%),linear-gradient(90deg,#0c101afa,transparent 75%)}
+#tv .series-detail{gap:19px}
+#tv .series-summary{align-items:center;gap:32px}
+#tv .series-summary .series-cover{position:relative;height:216px;border-radius:24px;box-shadow:0 12px 32px #0006;overflow:hidden}
+#tv .series-summary h1{letter-spacing:-1px;font-size:52px;margin:12px 0 16px}
+#tv .series-summary .kicker{font-size:calc(21px * var(--text-scale))}
+#tv .series-description{color:#d9dce1;line-height:1.3}
+#tv .series-summary-actions{gap:14px}
+#tv .series-summary-actions .button{justify-content:center;text-align:center;min-width:0}
+#tv .series-cast{min-height:64px}
+#tv .series-browser{grid-template-columns:290px minmax(0,1fr);gap:26px;margin:0 -12px}
+#tv .series-seasons,#tv .catalog-episodes{scrollbar-width:none}
+#tv .series-seasons .button{justify-content:center;border-left:0;white-space:nowrap;padding:0 10px}
+#tv .series-seasons .button.selected:not(.focused){border:1px solid #fffb;box-shadow:var(--rim)}
+#tv .catalog-episode{gap:20px;margin-bottom:18px;align-items:center}
+#tv .catalog-episode-play{display:flex;align-items:center;flex-direction:row;justify-content:flex-start;gap:26px;padding:19px 28px;border-radius:28px;min-height:118px}
+.episode-badge{flex:none;position:relative;overflow:hidden;border-radius:50%;width:70px;height:70px;display:grid;place-items:center;background:#fff2;font-size:28px}
+.focused .episode-badge{background:#13151a;color:#fff}
+.episode-badge img{position:absolute;width:100%;height:100%;object-fit:cover;opacity:.5}
+#tv .episode-badge svg{position:relative;width:32px;height:32px}
+.episode-copy{display:flex;flex-direction:column;min-width:0;gap:5px}
+#tv .episode-copy strong{font-weight:600}
+#tv .episode-copy small:empty{display:none}
+#tv .episode-copy .watch-progress{width:265px;height:5px;margin-top:6px}
+#tv .focused .episode-copy .watch-progress{background:#0002}
+#tv .focused .episode-copy .watch-progress i{background:#262a31}
+#tv .episode-mark{justify-content:center}
+#tv .episode-mark[aria-pressed=true]:not(.focused){border-color:#ffffff8c}
+

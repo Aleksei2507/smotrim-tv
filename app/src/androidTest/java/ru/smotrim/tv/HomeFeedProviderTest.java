@@ -14,6 +14,21 @@ public class HomeFeedProviderTest {
     Context context;String before;
     @Before public void setup(){context=InstrumentationRegistry.getInstrumentation().getTargetContext();before=context.getSharedPreferences("home-feed",0).getString("snapshot","{}");}
     @After public void restore(){HomeFeed.publish(context,before);}
+    @Test public void subscriptionsResolveOnlyCurrentOpaqueActions()throws Exception{
+        android.content.SharedPreferences prefs=context.getSharedPreferences("cinema",0);
+        String previous=prefs.getString("updates","[]"),oldNext=prefs.getString("next","[]");
+        try{
+            JSONObject row=new JSONObject().put("id","tt1234567").put("season",2).put("episode",5).put("key","tt1234567:2:5").put("title","Шоу").put("subscribed",true);
+            String array=new org.json.JSONArray().put(row).toString();
+            prefs.edit().putString("updates",array).putString("next",array).apply();
+            JSONObject action=new JSONObject().put("kind","episodes").put("key",HomeFeed.opaqueKey("episodes","tt1234567:2:5"));
+            assertEquals(5,HomeFeed.resolveAction(context,action).getInt("episode"));
+            assertNull(HomeFeed.resolveAction(context,new JSONObject().put("kind","next").put("key",action.getString("key"))));
+            assertEquals(2,HomeFeed.resolveAction(context,new JSONObject().put("kind","next").put("key",HomeFeed.opaqueKey("next","tt1234567:2:5"))).getInt("season"));
+            prefs.edit().putString("updates","[]").apply();
+            assertNull(HomeFeed.resolveAction(context,action));
+        }finally{prefs.edit().putString("updates",previous).putString("next",oldNext).apply();}
+    }
     @Test public void opaqueKeysResolveLocallyAndFeedIsReadOnly() throws Exception {
         HomeFeed.publish(context,"{\"history\":[{\"key\":\"private-history-key\",\"title\":\"Фильм\",\"position\":123000,\"duration\":500000}],\"channels\":[{\"key\":\"https://stream.invalid/token\",\"title\":\"Канал\"}]}");
         try(Cursor cursor=context.getContentResolver().query(HomeFeed.URI,null,null,null,null)){

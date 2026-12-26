@@ -45,7 +45,7 @@ public class MainActivity extends Activity {
     private void receiveHomeAction(Intent intent) {
         if(intent==null||!"ru.smotrim.tv.OPEN_HOME_ITEM".equals(intent.getAction()))return;
         String kind=intent.getStringExtra("kind"),key=intent.getStringExtra("key");
-        if(!Arrays.asList("history","channels","tv").contains(kind)||key!=null&&key.length()>512)return;
+        if(!Arrays.asList("history","channels","tv","episodes","next").contains(kind)||key!=null&&key.length()>512)return;
         try{pendingHomeAction=new JSONObject().put("kind",kind).put("key",key==null?"":key);}catch(JSONException ignored){}
         deliverHomeAction();
     }
@@ -59,7 +59,7 @@ public class MainActivity extends Activity {
         Sources.setSearchTransport(new SearchVpn(getApplicationContext())::get);
         if(state==null)receiveHomeAction(getIntent());
         else try{String saved=state.getString("home-action");if(saved!=null)pendingHomeAction=new JSONObject(saved);}catch(JSONException ignored){}
-        try{githubCatalog=new GithubCatalog(new File(getFilesDir(),"github-catalog"),path->{try(InputStream in=getAssets().open("catalog/v1/"+path)){return readStream(in).getBytes(StandardCharsets.UTF_8);}});}catch(IOException ignored){}
+        try{githubCatalog=CinemaLibrary.catalog(this);}catch(IOException ignored){}
         pendingPlaybackRestore=state==null?null:PlaybackSnapshot.restore(state.getString(PlaybackSnapshot.STATE_KEY));
         updates=new ApkUpdates(this,new ApkUpdates.Listener(){
             public void changed(JSONObject state){event("update",state);}
@@ -160,6 +160,7 @@ public class MainActivity extends Activity {
                         String url="https://api.introdb.app/segments?imdb_id="+imdb+(isMovie?"&is_movie=true":"&season="+season+"&episode="+episode);
                         answer=new JSONObject(new String(Sources.fetch(url,64*1024),StandardCharsets.UTF_8));break;
                     }
+                    case "cinema-feed": answer=CinemaLibrary.request(MainActivity.this,a,value->post(()->event("cinema-ready",value)));break;
                     case "catalog-state": answer=catalogState();break;
                     case "github-refresh": {boolean changed=githubCatalog!=null&&githubCatalog.refresh(a.optBoolean("force"));answer=new JSONObject().put("changed",changed).put("providers",catalogState());break;}
                     case "catalog-sources": answer=githubCatalog==null?new JSONObject().put("items",new JSONArray()):githubCatalog.sources(a.getJSONObject("item"),a.optInt("season",-1),a.optInt("episode",0));break;
@@ -190,6 +191,7 @@ public class MainActivity extends Activity {
         });}
         @JavascriptInterface public void play(String json){post(()->{try{startPlayback(new JSONObject(json));}catch(Exception e){event("error",message(e));}});}
         @JavascriptInterface public void trailer(String videoId){post(()->{if(!TrailerLauncher.open(MainActivity.this,videoId))event("toast","Не удалось открыть трейлер. Установите или включите YouTube на телевизоре.");});}
+        @JavascriptInterface public void previewTrailer(String id){post(()->startTrailer(id));}
         @JavascriptInterface public void command(String cmd){post(()->commandPlayer(cmd));}
         @JavascriptInterface public void input(String kind){post(()->showInput(kind,kind.equals("epg")?getSharedPreferences("iptv",MODE_PRIVATE).getString("epg",ProgrammeGuide.DEFAULT_URL):""));}
         @JavascriptInterface public void inputSearch(String kind,String value){if(kind.equals("search")||kind.equals("search-channel"))post(()->showInput(kind,value));}
@@ -264,9 +266,117 @@ public class MainActivity extends Activity {
         });
     }
     private int availableBufferMb(int requested){ActivityManager manager=(ActivityManager)getSystemService(ACTIVITY_SERVICE);if(manager==null)return TorrentBufferPolicy.MIN_MB;ActivityManager.MemoryInfo memory=new ActivityManager.MemoryInfo();manager.getMemoryInfo(memory);return TorrentBufferPolicy.effective(requested,memory.totalMem,memory.availMem,memory.threshold,memory.lowMemory);}
+    private android.media.audiofx.DynamicsProcessing nightEffect;
+    private FramePreview preview;
+    private WebView trailer;
+    private void stopTrailer(){
+        WebView old=trailer;trailer=null;
+        if(old!=null){root.removeView(old);old.stopLoading();old.destroy();}
+    }
+    // Remote video lives in a separate, non-interactive WebView with no Native bridge.
+    @android.annotation.SuppressLint("SetJavaScriptEnabled")
+    private void startTrailer(String id){
+        stopTrailer();
+        if(id==null||!id.matches("[A-Za-z0-9_-]{11}")||!resumed||now!=null||root.getWidth()<1)return;
+        WebView clip=new WebView(this);trailer=clip;
+        clip.setFocusable(false);clip.setFocusableInTouchMode(false);clip.setAlpha(0f);clip.setBackgroundColor(Color.BLACK);
+        clip.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS);
+        WebSettings settings=clip.getSettings();settings.setAllowFileAccess(false);settings.setAllowContentAccess(false);
+        settings.setMixedContentMode(WebSettings.MIXED_CONTENT_NEVER_ALLOW);settings.setJavaScriptEnabled(true);
+        settings.setMediaPlaybackRequiresUserGesture(false);settings.setDomStorageEnabled(true);
+        clip.setWebViewClient(new WebViewClient(){
+            @Override public boolean shouldOverrideUrlLoading(WebView w,WebResourceRequest r){return r.isForMainFrame()||!"https".equals(r.getUrl().getScheme());}
+            @Override public boolean onRenderProcessGone(WebView view,RenderProcessGoneDetail detail){if(trailer==view)stopTrailer();return true;}
+        });
+        int width=root.getWidth()*34/100;
+        FrameLayout.LayoutParams lp=new FrameLayout.LayoutParams(width,width*9/16,Gravity.END|Gravity.TOP);
+        lp.setMarginEnd(root.getWidth()/25);lp.topMargin=root.getHeight()/5;root.addView(clip,lp);
+        String host="https://www.youtube-nocookie.com";
+        String html="<style>*{margin:0;border:0}iframe{width:100%;height:100%}</style>"+
+            "<iframe allow='autoplay' src='"+host+"/embed/"+id+"?autoplay=1&mute=1&playsinline=1&controls=0&enablejsapi=1'></iframe>"+
+            "<script>var f=document.querySelector('iframe'),state=-1;setInterval(function(){f.contentWindow.postMessage(JSON.stringify({event:'listening',id:1}),'"+host+"')},500);"+
+            "addEventListener('message',function(e){if(e.origin!=='"+host+"')return;try{var v=JSON.parse(e.data);if(v.info&&typeof v.info.playerState==='number')state=v.info.playerState}catch(_){}})</script>";
+        clip.loadDataWithBaseURL("https://ru.smotrim.tv/",html,"text/html","UTF-8",null);
+        ui.postDelayed(new Runnable(){
+            int ticks=0;
+            @Override public void run(){
+                if(trailer!=clip)return;
+                clip.evaluateJavascript("window.state",value->{
+                    if(trailer!=clip)return;
+                    if("1".equals(value))clip.setAlpha(1f);
+                    if("0".equals(value)||++ticks>=60||ticks>=14&&clip.getAlpha()==0f)stopTrailer();
+                    else ui.postDelayed(this,500);
+                });
+            }
+        },500);
+    }
+    private void releaseNight(){
+        if(nightEffect!=null){nightEffect.release();nightEffect=null;}
+    }
+    private void updateNight(int session){
+        releaseNight();
+        if(session<=0||!getSharedPreferences("playback",MODE_PRIVATE).getBoolean("night",false))return;
+        try{
+            android.media.audiofx.DynamicsProcessing.Config config=new android.media.audiofx.DynamicsProcessing.Config.Builder(
+                android.media.audiofx.DynamicsProcessing.VARIANT_FAVOR_TIME_RESOLUTION,2,false,0,true,1,false,0,true).build();
+            nightEffect=new android.media.audiofx.DynamicsProcessing(0,session,config);
+            android.media.audiofx.DynamicsProcessing.MbcBand band=nightEffect.getMbcBandByChannelIndex(0,0);
+            band.setEnabled(true);band.setAttackTime(12);band.setReleaseTime(230);band.setThreshold(-21);band.setRatio(3);band.setPostGain(5);
+            nightEffect.setMbcBandAllChannelsTo(0,band);
+            if(nightEffect.setEnabled(true)!=0)throw new IllegalStateException();
+        }catch(RuntimeException unsupported){
+            releaseNight();event("toast","Этот аудиовыход не поддерживает ночной звук");
+        }
+    }
+    private String trackKey(){
+        JSONObject movie=now==null?null:now.optJSONObject("movie");
+        return movie==null||movie.optString("id").isEmpty()?null:"track:"+movie.optString("id");
+    }
+    private String trackIdentity(Format f){
+        return f.label==null||f.label.trim().isEmpty()?"":(f.language==null?"":f.language)+"|"+f.label.trim();
+    }
+    private boolean hasFile(int file){
+        if(pendingFiles==null||file<0)return false;
+        for(int i=0;i<pendingFiles.length();i++)if(pendingFiles.optJSONObject(i).optInt("index",-1)==file)return true;
+        return false;
+    }
+    private void prepareExtra(String cmd){
+        final TorrentEngine current=torrent;
+        if(current==null||now==null||player==null||current.isClosed())return;
+        int file=now.optInt("fileIndex",-1);if(!hasFile(file))return;
+        try{
+            if(cmd.startsWith("preload:")){
+                int next=Integer.parseInt(cmd.substring(8));
+                if(file==next||!hasFile(next)||!player.isPlaying()||player.getTotalBufferedDuration()<8000)return;
+                network.execute(()->{try{current.auxiliaryRead(next,0,new byte[2097152],0,2097152,4500);}catch(Exception ignored){}});
+                return;
+            }
+            final long target=Long.parseLong(cmd.substring(10));
+            if(target<0||target>player.getDuration()||preview!=null)return;
+            final int generation=playbackGeneration;
+            FramePreview frame=preview=new FramePreview(current,file,current.size());
+            network.execute(()->{
+                try{
+                    String jpeg=frame.jpeg(target);
+                    if(jpeg!=null)ui.post(()->{if(generation==playbackGeneration)try{event("thumbnail",new JSONObject().put("target",target).put("jpeg",jpeg));}catch(JSONException ignored){}});
+                }catch(Exception ignored){}finally{ui.post(()->{if(preview==frame)preview=null;});}
+            });
+        }catch(NumberFormatException ignored){}
+    }
+
     private void startPlayback(JSONObject item)throws Exception {
+        stopTrailer();
+        final boolean reuse=torrent!=null&&!torrent.isClosed()&&torrent.failure()==null&&now!=null&&
+            "torrent".equals(item.optString("kind"))&&item.optJSONObject("seriesEpisode")!=null&&
+            now.optString("url").equals(item.optString("url"))&&hasFile(item.optInt("fileIndex",-1))&&now.optInt("fileIndex",-1)!=item.optInt("fileIndex");
+        TorrentEngine saved=torrent;JSONArray choicesBefore=pendingFiles;
+        if(reuse)torrent=null;
         stopPlayback(false,false);now=item;pendingPlaybackRestore=null;resumePlaybackOnForeground=!item.optBoolean("paused");resumePosition=Math.max(0,item.optLong("position"));final int generation=playbackGeneration;
         getWindow().addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON);
+        if(reuse){
+            torrent=saved;pendingFiles=choicesBefore;selectingFile=true;
+            event("files",pendingFiles);event("choose-files",pendingFiles);return;
+        }
         if("torrent".equals(item.optString("kind"))){
             int requested=selectedBufferMb();boolean disk="disk".equals(selectedBufferStorage());
             int bufferMb=disk?TorrentBufferPolicy.diskEffective(requested,getFilesDir().getUsableSpace()):availableBufferMb(requested);
@@ -321,6 +431,21 @@ public class MainActivity extends Activity {
         player.setTrackSelectionParameters(PlaybackTracks.apply(this,player.getTrackSelectionParameters()));
         video.setPlayer(player);final ExoPlayer created=player;final int generation=playbackGeneration;final boolean live=source==null;
         player.addListener(new Player.Listener(){
+            private boolean restored;
+            @Override public void onAudioSessionIdChanged(int session){if(player==created)updateNight(session);}
+            @Override public void onTracksChanged(Tracks tracks){
+                if(restored||player!=created||trackKey()==null)return;
+                String preferred=getSharedPreferences("playback",MODE_PRIVATE).getString(trackKey(),"");
+                if(preferred.isEmpty()){restored=true;return;}
+                for(Tracks.Group group:tracks.getGroups())if(group.getType()==C.TRACK_TYPE_AUDIO){
+                    restored=true;
+                    for(int i=0;i<group.length;i++)if(group.isTrackSupported(i)&&preferred.equals(trackIdentity(group.getTrackFormat(i)))){
+                        if(!group.isTrackSelected(i))created.setTrackSelectionParameters(created.getTrackSelectionParameters().buildUpon()
+                                .setOverrideForType(new TrackSelectionOverride(group.getMediaTrackGroup(),i)).build());
+                        return;
+                    }
+                }
+            }
             @Override public void onPlayWhenReadyChanged(boolean playWhenReady,int reason){if(player==created&&playWhenReady&&!resumed)created.pause();}
             @Override public void onPlayerError(PlaybackException error){
                 if(player!=created||live)return;
@@ -346,6 +471,11 @@ public class MainActivity extends Activity {
         if(source!=null){player.setMediaSource(source);if(resumePosition>0)player.seekTo(resumePosition);player.prepare();player.setPlayWhenReady(resumed&&resumePlaybackOnForeground);}
     }
     private void commandPlayer(String cmd){
+        if(cmd.startsWith("night:")){
+            getSharedPreferences("playback",MODE_PRIVATE).edit().putBoolean("night",cmd.equals("night:on")).apply();
+            updateNight(player==null?0:player.getAudioSessionId());return;
+        }
+        if(cmd.startsWith("thumbnail:")||cmd.startsWith("preload:")){prepareExtra(cmd);return;}
         if(cmd.equals("stop")){stopPlayback(true);return;}
         if(cmd.startsWith("video:")){String mode=cmd.substring(6);if(now!=null&&Arrays.asList("full","mini","hidden").contains(mode))setVideoMode(mode);return;}
         if(cmd.startsWith("sleep:")){try{int minutes=Integer.parseInt(cmd.substring(6));if(now==null)return;sleepTimer.set(minutes,SystemClock.elapsedRealtime());publishSleep();}catch(IllegalArgumentException ignored){}return;}
@@ -383,6 +513,11 @@ public class MainActivity extends Activity {
         if(labels.size()==1){event("toast",type==C.TRACK_TYPE_AUDIO?"Звуковые дорожки ещё не доступны":"В этом видео нет доступных субтитров");return;}
         new AlertDialog.Builder(this).setTitle(type==C.TRACK_TYPE_AUDIO?"Звуковая дорожка":"Субтитры").setSingleChoiceItems(labels.toArray(new String[0]),selected,(d,which)->{
             d.dismiss();if(player==null||player!=choosing)return;TrackSelectionParameters.Builder b=player.getTrackSelectionParameters().buildUpon().clearOverridesOfType(type).setTrackTypeDisabled(type,type==C.TRACK_TYPE_TEXT&&which==0);
+            if(type==C.TRACK_TYPE_AUDIO&&trackKey()!=null){
+                TrackSelectionOverride o=overrides.get(which);
+                String identity=o==null?"":trackIdentity(o.mediaTrackGroup.getFormat(o.trackIndices.get(0)));
+                getSharedPreferences("playback",MODE_PRIVATE).edit().putString(trackKey(),identity).apply();
+            }
             String language=languages.get(which);PlaybackTracks.remember(this,type,language,which>0);
             if(type==C.TRACK_TYPE_AUDIO&&!language.isEmpty())b.setPreferredAudioLanguage(language.equals("auto")?null:language);
             if(type==C.TRACK_TYPE_TEXT&&which>0&&!language.isEmpty())b.setPreferredTextLanguage(language);
@@ -414,7 +549,18 @@ public class MainActivity extends Activity {
             JSONObject status=torrent==null?new JSONObject():torrent.status();
             status.put("playing",player!=null&&player.isPlaying()).put("loading",player==null||player.getPlaybackState()==Player.STATE_BUFFERING);
             status.put("preparing",player==null).put("playWhenReady",player==null?resumePlaybackOnForeground:player.getPlayWhenReady());
-            if(player!=null)status.put("position",player.getCurrentPosition()).put("duration",Math.max(0,player.getDuration())).put("buffered",player.getBufferedPosition());
+            if(player!=null){
+                status.put("position",player.getCurrentPosition()).put("duration",Math.max(0,player.getDuration())).put("buffered",player.getBufferedPosition());
+                androidx.media3.common.Format picture=player.getVideoFormat(),sound=player.getAudioFormat();
+                if(picture!=null){
+                    status.put("videoWidth",picture.width).put("videoHeight",picture.height);
+                    if(picture.colorInfo!=null){
+                        int transfer=picture.colorInfo.colorTransfer;
+                        status.put("hdr",transfer==androidx.media3.common.C.COLOR_TRANSFER_ST2084||transfer==androidx.media3.common.C.COLOR_TRANSFER_HLG);
+                    }
+                }
+                if(sound!=null)status.put("audioLang",sound.language).put("audioChannels",sound.channelCount);
+            }
             status.put("sleepRemaining",sleepTimer.remaining(SystemClock.elapsedRealtime())).put("sleepEpisode",sleepTimer.afterEpisode());
             if(resumed)event("playback",status);
         }catch(Exception ignored){}}
@@ -422,6 +568,7 @@ public class MainActivity extends Activity {
     }};
     private void stopPlayback(boolean notify){stopPlayback(notify,true);}
     private void stopPlayback(boolean notify,boolean reportPosition){
+        releaseNight();if(preview!=null){preview.close();preview=null;}
         playbackGeneration++;selectingFile=false;pendingFiles=new JSONArray();pendingPlaybackRestore=null;if(notify)sleepTimer.clear();
         if(livePlayback!=null){livePlayback.close();livePlayback=null;}
         TorrentEngine old=torrent;torrent=null;if(old!=null)old.cancel();
@@ -452,6 +599,7 @@ public class MainActivity extends Activity {
         return super.dispatchKeyEvent(e);
     }
     @Override protected void onPause(){
+        stopTrailer();
         js("window.cancelHeldOk&&window.cancelHeldOk()");
         resumed=false;backgrounded=true;
         if(now!=null&&player!=null){resumePlaybackOnForeground=player.getPlayWhenReady();player.pause();event("position",player.getCurrentPosition());}
@@ -474,5 +622,5 @@ public class MainActivity extends Activity {
         if(snapshot!=null)state.putString(PlaybackSnapshot.STATE_KEY,snapshot.toString());
         super.onSaveInstanceState(state);
     }
-    @Override protected void onDestroy(){stopPlayback(false);destroyed=true;webGeneration++;if(recoveryDialog!=null){recoveryDialog.dismiss();recoveryDialog=null;}if(updates!=null)updates.close();ui.removeCallbacks(ticker);if(web!=null){web.removeJavascriptInterface("Native");web.destroy();web=null;}network.shutdownNow();torrentWork.shutdownNow();cleanup.shutdown();super.onDestroy();}
+    @Override protected void onDestroy(){stopTrailer();stopPlayback(false);destroyed=true;webGeneration++;if(recoveryDialog!=null){recoveryDialog.dismiss();recoveryDialog=null;}if(updates!=null)updates.close();ui.removeCallbacks(ticker);if(web!=null){web.removeJavascriptInterface("Native");web.destroy();web=null;}network.shutdownNow();torrentWork.shutdownNow();cleanup.shutdown();super.onDestroy();}
 }

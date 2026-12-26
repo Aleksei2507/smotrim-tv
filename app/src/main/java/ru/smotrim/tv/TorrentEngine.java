@@ -116,6 +116,26 @@ public final class TorrentEngine implements AutoCloseable {
         }}throw new IOException("Файл не найден");
     }
     public long size(){return fileSize;}
+
+    /** Independent reader. Never seek the decoder's HTTP connection for speculative work. */
+    int auxiliaryRead(int id,long offset,byte[] buffer,int start,int length,int timeout)throws IOException{
+        check();
+        if(offset<0||length<=0||length>2097152||hash==null)throw new IOException("Invalid preview range");
+        HttpURLConnection c=(HttpURLConnection)new URL(base+"/stream?link="+hash+"&index="+id+"&play").openConnection();
+        requests.add(c);
+        try{
+            check();c.setConnectTimeout(500);c.setReadTimeout(timeout);c.setInstanceFollowRedirects(false);
+            c.setRequestProperty("Authorization",authorization);c.setRequestProperty("Range","bytes="+offset+"-"+(offset+length-1));
+            if(c.getResponseCode()!=206||!String.valueOf(c.getHeaderField("Content-Range")).startsWith("bytes "+offset+"-"))throw new IOException("Preview range unavailable");
+            try(InputStream in=c.getInputStream()){
+                int used=0;long until=System.nanoTime()+timeout*1000000L;
+                while(used<length&&System.nanoTime()<until){
+                    check();int n=in.read(buffer,start+used,length-used);if(n<0)break;used+=n;
+                }
+                return used==0?-1:used;
+            }
+        }finally{requests.remove(c);c.disconnect();}
+    }
     /** A name for Media3's URI/format detection; no movie file is created on disk. */
     public File file(){return selectedFile;}
     public void prioritize(long position)throws IOException{check();if(selectedFile==null)throw new IOException("Видео не подготовлено");}

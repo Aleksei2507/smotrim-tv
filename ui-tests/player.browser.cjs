@@ -23,8 +23,8 @@ module.exports=async function playerBrowsingChecks(page){
   };
  });
  await page.goto('http://127.0.0.1:8767/index.html?test='+Date.now());
- await page.locator('[data-action="resume:episode"]').waitFor();
- await page.locator('[data-action="resume:episode"]').click();
+ await page.locator('[data-key="home-watch"][data-action="resume:episode"]').waitFor();
+ await page.locator('[data-key="home-watch"][data-action="resume:episode"]').click();
  await page.waitForFunction(()=>window.__commands.includes('file:7:12000'));
  const transport=await page.locator('.player-transport button').evaluateAll(buttons=>buttons.map(b=>({key:b.dataset.key,label:b.getAttribute('aria-label'),text:b.textContent.trim()})));
  assert.deepEqual(transport.map(b=>b.key),['rewind','pause','forward']);
@@ -41,6 +41,7 @@ module.exports=async function playerBrowsingChecks(page){
  await page.evaluate(()=>window.tvKey('ArrowDown'));assert.equal(await page.evaluate(()=>document.activeElement.dataset.key),'audio');
  await page.evaluate(()=>window.tvKey('ArrowRight'));assert.equal(await page.evaluate(()=>document.activeElement.dataset.key),'subtitles');
  await page.evaluate(()=>window.tvKey('ArrowRight'));assert.equal(await page.evaluate(()=>document.activeElement.dataset.key),'video-options');
+ await page.evaluate(()=>window.tvKey('ArrowRight'));assert.equal(await page.evaluate(()=>document.activeElement.dataset.key),'mini-player');
  await page.evaluate(()=>window.tvKey('ArrowRight'));assert.equal(await page.evaluate(()=>document.activeElement.dataset.key),'player-tools');
  await page.evaluate(()=>window.tvKey('ArrowLeft'));assert.equal(await page.evaluate(()=>document.activeElement.dataset.key),'mini-player');
  await page.evaluate(()=>window.tvKey('ArrowDown'));assert.equal(await page.evaluate(()=>document.activeElement.dataset.key),'pause');

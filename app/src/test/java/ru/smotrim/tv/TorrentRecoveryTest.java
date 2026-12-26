@@ -53,6 +53,30 @@ public class TorrentRecoveryTest {
         assertEquals(-1,engine.read(2,output,0,1));
     }
 
+    @Test public void independentReadDoesNotMoveCurrentPlayerStream()throws Exception{
+        java.net.ServerSocket server=new java.net.ServerSocket(0,1,java.net.InetAddress.getByName("127.0.0.1"));
+        java.util.concurrent.FutureTask<String> headers=new java.util.concurrent.FutureTask<>(()->{
+            try(java.net.Socket client=server.accept()){
+                client.setSoTimeout(2000);
+                java.io.BufferedReader in=new java.io.BufferedReader(new java.io.InputStreamReader(client.getInputStream()));
+                String line;StringBuilder request=new StringBuilder();
+                while((line=in.readLine())!=null&&!line.isEmpty())request.append(line).append('\n');
+                client.getOutputStream().write(("HTTP/1.1 206 Partial Content\r\nContent-Range: bytes 4-6/7\r\nContent-Length: 3\r\nConnection: close\r\n\r\n").getBytes(java.nio.charset.StandardCharsets.US_ASCII));
+                client.getOutputStream().write(new byte[]{1,2,3});
+                return request.toString();
+            }
+        });
+        new Thread(headers).start();
+        try{
+            setField("base","http://127.0.0.1:"+server.getLocalPort());setField("authorization","local");setField("hash","test");
+            setField("selectedFile",new File("movie.mp4"));setField("fileSize",3L);
+            setField("streamPosition",1L);setField("stream",new ByteArrayInputStream(new byte[]{42,43}));
+            byte[] data=new byte[3];assertEquals(3,engine.auxiliaryRead(9,4,data,0,data.length,1000));assertArrayEquals(new byte[]{1,2,3},data);
+            assertEquals(2,engine.read(1,data,0,2));assertEquals(42,data[0]);assertEquals(43,data[1]);
+            String request=headers.get(3,java.util.concurrent.TimeUnit.SECONDS);
+            assertTrue(request.contains("Range: bytes=4-6"));assertTrue(request.contains("index=9"));assertTrue(request.contains("Authorization: local"));
+        }finally{server.close();}
+    }
     private void setField(String name,Object value)throws ReflectiveOperationException{
         Field field=TorrentEngine.class.getDeclaredField(name);
         field.setAccessible(true);

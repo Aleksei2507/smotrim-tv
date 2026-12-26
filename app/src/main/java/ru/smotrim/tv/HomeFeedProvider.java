@@ -15,10 +15,11 @@ public final class HomeFeedProvider extends ContentProvider {
     @Override public Cursor query(Uri uri,String[] projection,String selection,String[] args,String order) {
         if(!uri.equals(HomeFeed.URI))throw new IllegalArgumentException("Unknown feed");
         MatrixCursor cursor=new MatrixCursor(COLUMNS);JSONObject data=HomeFeed.read(getContext());int id=0;
-        for(String kind:new String[]{"history","channels"}) {
-            JSONArray list=data.optJSONArray(kind);if(list==null)continue;
+        CinemaLibrary.refreshLater(getContext());
+        for(String kind:new String[]{"history","channels","episodes","next"}) {
+            JSONArray list=kind.equals("episodes")||kind.equals("next")?CinemaLibrary.rows(getContext(),kind):data.optJSONArray(kind);if(list==null)continue;
             for(int i=0;i<list.length();i++) {
-                JSONObject row=list.optJSONObject(i);if(row==null)continue;String image=row.optString("image"),art="";
+                JSONObject row=list.optJSONObject(i);if(row==null||kind.equals("episodes")&&!row.optBoolean("subscribed"))continue;String image=row.optString("image"),art="";
                 if(!image.isEmpty()){String name=HomeFeed.hash(image);if(new File(HomeFeed.directory(getContext()),name+".jpg").isFile())art="content://ru.smotrim.tv.home/art/"+name;}
                 cursor.addRow(new Object[]{id++,kind,HomeFeed.opaqueKey(kind,row.optString("key")),row.optString("title"),row.optString("subtitle"),art,row.optLong("position"),row.optLong("duration")});
             }

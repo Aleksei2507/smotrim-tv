@@ -15,15 +15,28 @@ final class PlaybackLoadControl extends DefaultLoadControl {
     private final DefaultAllocator allocator;
 
     private PlaybackLoadControl(DefaultAllocator allocator) {
-        super(allocator,10000,30000,1000,2000,TARGET_BYTES,false,0,false);
+        super(allocator,10000,45000,1000,2000,TARGET_BYTES,false,0,false);
         this.allocator=allocator;
     }
     static DefaultLoadControl create() {
         return new PlaybackLoadControl(new DefaultAllocator(true,C.DEFAULT_BUFFER_SEGMENT_SIZE));
     }
 
+    private long previousUs,highWaterUs=18000000,stableSince;
+    private boolean filling;
     @Override public boolean shouldContinueLoading(Parameters parameters) {
-        return super.shouldContinueLoading(parameters)||starved(parameters.bufferedDurationUs,allocator.getTotalBytesAllocated());
+        long buffered=parameters.bufferedDurationUs,now=System.nanoTime()/1000000L;
+        int bytes=allocator.getTotalBytesAllocated();
+        if(previousUs>STARVED_BUFFER_US&&buffered<=STARVED_BUFFER_US){
+            highWaterUs=Math.min(45000000,highWaterUs+9000000);stableSince=now;
+        }else if(buffered>10000000&&now-stableSince>120000){
+            if(stableSince!=0)highWaterUs=Math.max(18000000,highWaterUs-3000000);
+            stableSince=now;
+        }
+        previousUs=buffered;
+        if(buffered<highWaterUs-5000000)filling=true;
+        if(buffered>=highWaterUs||bytes>=TARGET_BYTES)filling=false;
+        return (super.shouldContinueLoading(parameters)&&buffered<highWaterUs)||filling||starved(buffered,bytes);
     }
     static boolean starved(long bufferedUs,long allocatedBytes) {
         return bufferedUs<STARVED_BUFFER_US&&allocatedBytes<STARVED_LIMIT_BYTES;

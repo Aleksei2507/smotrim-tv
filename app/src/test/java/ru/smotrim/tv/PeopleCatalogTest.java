@@ -54,6 +54,14 @@ public class PeopleCatalogTest {
         JSONObject parsed=PeopleCatalog.castResponse(response(first,second)).getJSONArray("people").getJSONObject(0);
         assertEquals(1,parsed.getInt("billingOrder"));assertTrue(parsed.getString("photo").endsWith("?width=320"));
     }
+    @Test public void russianTitleTravelsWithTheCastForTheSameWork()throws Exception{
+        PeopleCatalog catalog=new PeopleCatalog(Files.createTempDirectory("people-label").toFile(),q->{
+            assertTrue(q.contains("?workLabel"));
+            return response(person("Q40504","Джим Керри").put("workLabel",cell("Шоу Трумана")));
+        });
+        assertEquals("Шоу Трумана",catalog.cast(new JSONObject().put("id","tt0120382"),false).getString("workLabel"));
+        assertTrue(PeopleCatalog.castResponse(response()).optString("workLabel").isEmpty());
+    }
     @Test public void oldCastCacheIsEnrichedWithoutLosingDataDuringAnOutage()throws Exception{
         File dir=Files.createTempDirectory("people-upgrade").toFile();AtomicInteger calls=new AtomicInteger();JSONObject title=new JSONObject().put("id","tt0120382");
         PeopleCatalog catalog=new PeopleCatalog(dir,q->{if(calls.incrementAndGet()==2)throw new IOException("offline");return response(person("Q40504","Джим Керри").put("image",cell("http://commons.wikimedia.org/wiki/Special:FilePath/Jim.jpg")));});

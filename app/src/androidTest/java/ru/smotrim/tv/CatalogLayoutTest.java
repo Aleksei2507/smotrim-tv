@@ -92,10 +92,34 @@ public class CatalogLayoutTest {
         assertTrue("Local page loaded", pageLoaded.await(10, TimeUnit.SECONDS));
         long deadline = SystemClock.elapsedRealtime() + 10000;
         while (SystemClock.elapsedRealtime() < deadline) {
-            if ("true".equals(evaluate("!!document.querySelector('[data-action=\"hero-about\"], [data-action=\"hero-detail\"], .home-copy .synopsis')"))) return;
+            if ("true".equals(evaluate("!!document.querySelector('[data-key=\"home-watch\"]')"))) return;
             SystemClock.sleep(50);
         }
         fail("Catalog preview loaded: " + evaluate("document.body.innerText"));
+    }
+
+    @Test public void remoteFocusMovesImmediatelyOnDetailsAndInDialogs() throws Exception {
+        evaluate("document.querySelector('[data-key=home-detail]').click(); true");
+        long deadline = SystemClock.elapsedRealtime() + 5000;
+        while (SystemClock.elapsedRealtime() < deadline) {
+            if ("true".equals(evaluate("!!document.querySelector('.title-actions')"))) break;
+            SystemClock.sleep(50);
+        }
+        // Check both sides of each transfer synchronously, before any pending animation frame.
+        String step = "const move=(key,target)=>{const prev=document.activeElement;window.tvKey(key);"
+            + "const el=document.activeElement;"
+            + "if(!el.matches('.focused')||el.dataset.key!==target||document.querySelectorAll('#tv .focused').length!==1)"
+            + "errors.push('Expected '+target+' got '+el.dataset.key);"
+            + "for(const b of [prev,el])if(getComputedStyle(b).transitionDuration!=='0s')errors.push('Delayed focus '+b.dataset.key);};";
+        JSONObject result = new JSONObject(evaluate("(() => {const errors=[];" + step
+            + "move('ArrowRight','manual-sources');move('ArrowLeft','detail-watch');"
+            + "document.querySelector('[data-key=nav-settings]').click();"
+            + "document.querySelector('[data-key=view-settings]').click();"
+            + "move('ArrowDown','cinema-option:rescue');move('ArrowDown','cinema-option:preload');"
+            + "move('ArrowUp','cinema-option:rescue');move('ArrowUp','cinema-option:smart');"
+            + "window.tvKey('Escape');if(document.activeElement.dataset.key!=='view-settings')errors.push('Missing return focus');"
+            + "return {errors};})()"));
+        assertEquals(result.toString(), 0, result.getJSONArray("errors").length());
     }
 
     @Test public void textStaysInsideCardsAtEveryTextSize() throws Exception {
@@ -110,20 +134,21 @@ public class CatalogLayoutTest {
             for (String screen : new String[]{"catalog", "series", "saved"}) {
                 evaluate("document.querySelector('[data-action=\"nav:" + screen + "\"]').click();true");
                 JSONObject report = new JSONObject(evaluate("(() => {"
-                    + "const cards=[...document.querySelectorAll('.movie-card')], errors=[];"
-                    + "const footer=document.querySelector('.hints').getBoundingClientRect();"
+                    + "const cards=[...document.querySelectorAll('.library-card,.cover')], errors=[];"
+                    + "const stage=document.querySelector('#tv').getBoundingClientRect();"
                     + "const scale=document.querySelector('#tv').getBoundingClientRect().width/1920;"
                     + "for(const card of cards){const r=card.getBoundingClientRect();"
                     + "if(r.width<=0||r.height<=0)errors.push('empty card');"
-                    + "for(const selector of ['.movie-title','.movie-meta']){"
+                    + "if(card.classList.contains('cover')){if(!card.querySelector('.cover-fallback'))errors.push('missing fallback');continue;}"
+                    + "for(const selector of ['.library-caption strong','.library-caption small']){"
                     + "const el=card.querySelector(selector),t=el.getBoundingClientRect(),css=getComputedStyle(el);"
                     + "if(t.left<r.left-1||t.right>r.right+1)errors.push(selector+' spills horizontally '+Math.round(t.width)+' > '+Math.round(r.width));"
                     + "if(t.bottom>r.bottom+1)errors.push(selector+' spills below card');"
                     + "if(css.overflowX!=='hidden')errors.push(selector+' is not clipped');"
-                    + "if(selector==='.movie-meta'&&(css.textOverflow!=='ellipsis'||css.whiteSpace!=='nowrap'))errors.push('metadata does not truncate');"
-                    + "}if(r.bottom+13*scale>=footer.top)errors.push('focus ring overlaps hints');}"
+                    + "if(selector==='.library-caption small'&&(css.textOverflow!=='ellipsis'||css.whiteSpace!=='nowrap'))errors.push('metadata does not truncate');"
+                    + "}if(r.bottom+13*scale>=stage.bottom)errors.push('focus ring outside screen');}"
                     + "return {count:cards.length,errors};})()"));
-                assertEquals(size + " " + screen + " has two full rows", 10, report.getInt("count"));
+                assertEquals(size + " " + screen + " visible artwork", screen.equals("saved") ? 5 : 9, report.getInt("count"));
                 assertEquals(size + " " + screen + ": " + report, 0, report.getJSONArray("errors").length());
             }
         }

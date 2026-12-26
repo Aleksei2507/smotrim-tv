@@ -70,6 +70,21 @@ public final class GithubCatalog {
         }
         return card;
     }
+    /** Read only matching, validated cards. Shelf rendering must not fan out into HTTP requests. */
+    JSONObject localCard(JSONObject selected) {
+        JSONObject row=entry(selected);
+        if(row==null)return null;
+        try{return validateCard(read(new File(directory,row.getString("sha256")+".json"),CARD_LIMIT),row);}
+        catch(Exception missing){try{return validateCard(bundled.read(row.getString("card")),row);}catch(Exception ignored){return null;}}
+    }
+    void prune(long cutoff){
+        Set<String> current=new HashSet<>();
+        JSONArray rows=index.optJSONArray("items");
+        for(int i=0;i<rows.length();i++)current.add(rows.optJSONObject(i).optString("sha256")+".json");
+        File[] files=directory.listFiles();
+        if(files!=null)for(File file:files)if(file.getName().matches("[a-f0-9]{64}\\.json")&&
+                file.lastModified()<cutoff&&!current.contains(file.getName()))file.delete();
+    }
     public synchronized JSONObject detail(JSONObject selected)throws Exception {
         JSONObject row=entry(selected);if(row==null)return null;
         String path=row.getString("card"),hash=row.getString("sha256");File file=new File(directory,hash+".json");byte[] data=null;

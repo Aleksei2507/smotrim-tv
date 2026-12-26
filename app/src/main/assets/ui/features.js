@@ -75,11 +75,38 @@ function nextFile(items,index){const list=files(items),current=list.find(f=>f.in
 const contentId=m=>m?.historyId||m?.imdbId||m?.id;
 const mediaIds=m=>[m?.id,m?.imdbId,m?.historyId,...(Array.isArray(m?.ids)?m.ids:[])].filter(Boolean);
 const sameMedia=(a,b)=>(a?.type||'movie')===(b?.type||'movie')&&mediaIds(a).some(id=>mediaIds(b).includes(id));
-function uniqueMedia(items){const out=[];for(const m of items){if(!m?.id)continue;const i=out.findIndex(v=>sameMedia(v,m));if(i<0)out.push(m);else out[i]={...out[i],...m,id:out[i].id,ids:[...new Set([...mediaIds(out[i]),...mediaIds(m)])]};}return out;}
+const mediaAliases=item=>Array.isArray(item?.aliases)?item.aliases:[];
+const hasRussian=value=>typeof value==='string'&&/[А-Яа-яЁё]/.test(value);
+function mergeMedia(first,next){
+ const merged={...first,...next,id:first.id,ids:[...new Set([...mediaIds(first),...mediaIds(next)])]};
+ // Keep display text and lookup names independent of provider response order.
+ const aliases=[first.name,next.name,first.originalName,next.originalName,...mediaAliases(first),...mediaAliases(next)];
+ merged.aliases=[...new Set(aliases.filter(v=>typeof v==='string'&&v.trim()))];
+ if(hasRussian(first.name)&&!hasRussian(next.name)){
+  merged.name=first.name;
+  merged.localized=first.localized;
+ }
+ if(hasRussian(first.description)&&!hasRussian(next.description))merged.description=first.description;
+ if(first.searchHint)merged.searchHint=first.searchHint;
+ return merged;
+}
+function uniqueMedia(items){
+ const out=[];
+ for(const m of items){
+  if(!m?.id)continue;
+  const i=out.findIndex(v=>sameMedia(v,m));
+  if(i<0)out.push(m);else out[i]=mergeMedia(out[i],m);
+ }
+ return out;
+}
+function displayTitle(m,known,workLabel){
+ if(hasRussian(m?.name))return m.name;
+ return known||mediaAliases(m).find(hasRussian)||(hasRussian(workLabel)&&workLabel)||m?.name||'Фильм';
+}
 function filterMedia(items,kind='all',origin='all'){return items.filter(m=>(kind==='all'||(kind==='series'?m.type==='series'&&m.kind!=='show':kind===(m.kind||m.type)))&&(origin==='all'||m.origin===origin));}
 function searchSelection(item,query){const hint=String(query||'').trim();return {...item,...(hint&&hint.length<=100?{searchHint:hint}:{})};}
-function audioLanguages(source){if(source?.catalogSource&&source.audioLanguage==='ru')return ['ru'];const s=String(source?.title||'').replace(/[_.]+/g,' ').replace(/(?:\bsub(?:s|titles)?\b|субтитры)[\s:([+-]*(?:(?:rus|russian|рус|eng|english|ukr|ukrainian)\b[\s,)/+\]-]*)+/gi,' ').replace(/\b(?:rus|russian|eng|english|ukr|ukrainian)\s+sub(?:s|titles)?\b/gi,' '),out=[];
- if(/\b(?:rus|russian|dvo|mvo|avo)\b|русск(?:ая|ий|ое)\s+(?:озвучк|перевод|звук)|дубляж/i.test(s))out.push('ru');
+function audioLanguages(source){if(source?.catalogSource&&source.audioLanguage==='ru')return ['ru'];const s=String(source?.title||'').replace(/[_.]+/g,' ').replace(/\b\d{1,2}\s*[xх×]\s*(?=rus(?:sian)?\b|eng(?:lish)?\b|ukr(?:ainian)?\b|[dma]vo\b)/gi,' ').replace(/(?:\bsub(?:s|titles)?\b|субтитры)[\s:([+-]*(?:(?:rus|russian|рус|eng|english|ukr|ukrainian)\b[\s,)/+\]-]*)+/gi,' ').replace(/\b(?:rus|russian|eng|english|ukr|ukrainian)\s+sub(?:s|titles)?\b/gi,' '),out=[];
+ if(/\b(?:rus|russian|dvo|mvo|avo)\b|\bd(?:ub)?\s*\|\s*moviedalen\b|русск(?:ая|ий|ое)\s+(?:озвучк|перевод|звук)|дубляж/i.test(s))out.push('ru');
  if(/\b(?:eng|english)\b|английск(?:ая|ий|ое)\s+(?:озвучк|звук)/i.test(s))out.push('en');
  if(/\b(?:ukr|ukrainian)\b|украинск(?:ая|ий|ое)\s+(?:озвучк|звук)/i.test(s))out.push('uk');
  return out;
@@ -151,14 +178,63 @@ function creditsSegment(data,query){
  if(!segmentsMatch(data,query)||data.no_outro)return null;
  const credits=verifiedSegment(data.outro,900000);if(!credits)return null;
  const postCredits=verifiedSegment(data.post_credits,600000);
- return {...credits,matchEnd:Math.max(credits.end,postCredits?.end||0)};
+ return {...credits,hasPostCredits:!!data.post_credits,matchEnd:Math.max(credits.end,postCredits?.end||0)};
 }
-function creditsReached(segment,state){
+// Completion and autoplay use different confidence thresholds. Estimated credits
+// can tidy history but must never cut off dialogue or a post-credits scene.
+function exactCredits(segment,duration){
+ return !!segment&&Number.isFinite(duration)&&duration>0&&segment.start>=duration/2&&
+  segment.start<duration&&Math.abs(segment.matchEnd-duration)<=15000;
+}
+function creditsReached(segment,state,kind){
  const duration=state?.duration,position=state?.position;
  if(state?.loading||!Number.isFinite(duration)||duration<=0||!Number.isFinite(position)||position<0)return false;
- if(segment&&segment.start>=duration/2&&Math.abs(segment.matchEnd-duration)<=15000&&position>=segment.start)return true;
- // Without matching timestamps, finish only after 98% and at most two minutes remain.
- return position>=duration*.98&&duration-position<=120000;
+ if(exactCredits(segment,duration))return position>=segment.start;
+ const feature=kind==='movie'&&duration>=3600000;
+ const remaining=feature?Math.min(360000,duration*.05):Math.min(120000,duration*.02);
+ return duration-position<=remaining;
+}
+function seasonIntro(samples,episode){
+ // Only use two different, nearby episodes with a stable opening. Never infer
+ // a cold open, a pilot, a special, or a marker from a learned suggestion.
+ if(!Number.isInteger(episode)||episode<2)return null;
+ const matches=Object.entries(samples||{}).filter(([n,s])=>+n!==episode&&+n>0&&Math.abs(+n-episode)<=4&&
+   s&&s.start>=0&&s.start<=7000&&s.end>=15000&&s.end<=180000).sort(([a],[b])=>Math.abs(+a-episode)-Math.abs(+b-episode));
+ if(matches.length<2)return null;
+ const [a,b]=matches.slice(0,2).map(pair=>pair[1]);
+ if(Math.abs(a.end-b.end)>1500||Math.abs(a.start-b.start)>1500)return null;
+ return {start:Math.max(a.start,b.start),end:Math.min(a.end,b.end),estimated:true};
+}
+function followingEpisode(item,seasonHint,now=Date.now()){
+ if(item?.kind!=='torrent'||item.movie?.type==='movie'||!Number.isInteger(item.fileIndex))return null;
+ const list=files(item.files||[],seasonHint),currentFile=list.find(f=>f.index===item.fileIndex);
+ const current=item.seriesEpisode||currentFile;
+ if(!(current?.season>0&&current.episode>0))return null;
+ const episodes=catalogueEpisodes(item.movie);
+ const inSeason=episodes.find(e=>e.season===current.season&&e.episode===current.episode+1);
+ if(inSeason&&futureEpisode(inSeason,now))return null;
+ const same=list.filter(f=>f.season===current.season&&f.episode===current.episode+1);
+ const target=inSeason||(same.length?{season:current.season,episode:current.episode+1}:
+  episodes.some(e=>e.season===current.season&&e.episode===current.episode)&&
+  !episodes.some(e=>e.season===current.season&&e.episode>current.episode)&&
+  episodes.find(e=>e.season===current.season+1&&e.episode===1));
+ if(!target||futureEpisode(target,now))return null;
+ const matching=list.filter(f=>f.season===target.season&&f.episode===target.episode&&f.index!==item.fileIndex);
+ if(!item.seriesEpisode&&currentFile?.seriesName&&matching.some(f=>f.seriesName&&clean(f.seriesName).toLowerCase()!==clean(currentFile.seriesName).toLowerCase()))return null;
+ if(!matching.length&&!item.seriesEpisode)return null;
+ return {target,file:matching.length===1?matching[0]:null,ambiguous:matching.length>1};
+}
+function autoSource(items,target,currentUrl){
+ // The catalogue represents both single releases and packs with explicit
+ // episode ranges. The native file list is checked again after connecting.
+ const identity=url=>String(url||'').match(/btih:([a-z0-9]+)/i)?.[1].toLowerCase()||url;
+ const current=identity(currentUrl);
+ return items.find(s=>{
+  if(!s.catalogSource||s.season!==target.season||s.seeds===0||!s.magnet||identity(s.magnet)===current)return false;
+  if(s.episode>0)return s.episode===target.episode;
+  return Number.isInteger(s.episodeFrom)&&Number.isInteger(s.episodeTo)&&s.episodeFrom>=1&&
+   s.episodeFrom<=target.episode&&s.episodeTo>=target.episode;
+ });
 }
 function introTarget(segment,state){
  if(!segment||state?.loading||!Number.isFinite(state?.duration)||segment.end>=state.duration||!Number.isFinite(state?.position)||state.position<segment.start||state.position>=segment.end)return null;
@@ -181,6 +257,6 @@ function filmographyNewest(items){
  const stamp=m=>{const year=String(m.year||m.releaseInfo||m.released||'').match(/^(\d{4})/);if(!year)return '';const date=String(m.released||'').match(/^(\d{4}-\d{2}-\d{2})/);return date&&date[1].startsWith(year[1])?date[1]:year[1]+'-00-00';};
  return [...items].sort((a,b)=>stamp(b).localeCompare(stamp(a)));
 }
-const api={historyCard,castOrder,filmographyNewest,playbackDuration,segmentQuery,introSegment,introTarget,creditsSegment,creditsReached,switchSource,mediaGenres,genreOptions,sourceSize,sourceSizeLabels,searchSelection,audioLanguages,audioLabel,contentId,mediaIds,sameMedia,uniqueMedia,filterMedia,bufferAhead,bufferingLabel,catalogueEpisodes,futureEpisode,nextCatalogueEpisode,matchingFiles,sourceScope,episodeSources,readability,episode,files,nextFile,seriesId,rankedSources,sourceSearchError,diagnosis,channelKey,orderedChannels,moveItem,seekTarget};
+const api={verifiedSegment,segmentsMatch,exactCredits,seasonIntro,followingEpisode,autoSource,historyCard,castOrder,filmographyNewest,playbackDuration,segmentQuery,introSegment,introTarget,creditsSegment,creditsReached,switchSource,mediaGenres,genreOptions,sourceSize,sourceSizeLabels,searchSelection,audioLanguages,audioLabel,contentId,mediaIds,sameMedia,mergeMedia,displayTitle,uniqueMedia,filterMedia,bufferAhead,bufferingLabel,catalogueEpisodes,futureEpisode,nextCatalogueEpisode,matchingFiles,sourceScope,episodeSources,readability,episode,files,nextFile,seriesId,rankedSources,sourceSearchError,diagnosis,channelKey,orderedChannels,moveItem,seekTarget};
 if(typeof module!=='undefined')module.exports=api;else root.TVFeatures=api;
 })(typeof window!=='undefined'?window:globalThis);

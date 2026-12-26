@@ -131,16 +131,28 @@ public final class Sources {
             ()->parseJacRed(transport.get("https://jac-red.ru/api/v1.0/torrents?search="+encode(name)+"&sort=sid"+(year.matches("\\d{4}")?"&relased="+year:""))),
             ()->parseRutor(transport.get("https://rutor.info/search/0/0/000/0/"+encode(name+(year.isEmpty()?"":" "+year)))),
             ()->parseApiBay(transport.get("https://apibay.org/q.php?q="+encode(imdb.matches("tt\\d+")?imdb:name)+"&cat=200")));
-        String[] providers={"JacRed","JacRed (резерв)","Rutor","APIBay"};
+        // Both JacRed endpoints serve the same search. Count requests separately
+        // but only report a source if none of its endpoints answered.
+        String[] providers={"JacRed","JacRed","Rutor","APIBay"};
+        Set<String> answered=new HashSet<>();
+        Map<String,String> failures=new LinkedHashMap<>();
         try {
             List<Future<JSONArray>> results=pool.invokeAll(jobs,28,TimeUnit.SECONDS);
-                Set<String> routeWarnings = new HashSet<>();
-                for(int i=0;i<results.size();i++)try{JSONArray a=results.get(i).get();successful++;for(int j=0;j<a.length();j++)all.put(a.get(j));}catch(Exception e){
+            for(int i=0;i<results.size();i++){
+                String provider=providers[i];
+                try {
+                    JSONArray rows=results.get(i).get();
+                    successful++;
+                    answered.add(provider);
+                    for(int j=0;j<rows.length();j++)all.put(rows.get(j));
+                } catch(ExecutionException | CancellationException e) {
                     failed++;
                     Throwable cause=e instanceof ExecutionException?e.getCause():e;
-                    if(cause instanceof SearchUnavailable){if(routeWarnings.add(cause.getMessage()))warnings.put(cause.getMessage());}
-                    else warnings.put(providers[i]+" недоступен");
+                    failures.put(provider,cause instanceof SearchUnavailable?cause.getMessage():provider+" недоступен");
                 }
+            }
+            failures.keySet().removeAll(answered);
+            for(String message:new LinkedHashSet<>(failures.values()))warnings.put(message);
         }catch(InterruptedException e){Thread.currentThread().interrupt();warnings.put("Поиск отменён");}
         finally{pool.shutdownNow();}
         List<JSONObject> items=new ArrayList<>();Set<String> hashes=new HashSet<>();

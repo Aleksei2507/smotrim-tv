@@ -16,6 +16,16 @@ public class PlaybackLoadControlTest {
     private static LoadControl.Parameters buffered(long us){
         return new LoadControl.Parameters(PlayerId.UNSET,Timeline.EMPTY,new MediaPeriodId(new Object()),0,us,1f,true,false,C.TIME_UNSET);
     }
+    @Test public void raisesTimeTargetOnlyAfterBufferRunsLow(){
+        DefaultLoadControl control=PlaybackLoadControl.create();
+        control.onPrepared(PlayerId.UNSET);control.onTracksSelected(buffered(0),TrackGroupArray.EMPTY,new ExoTrackSelection[0]);
+        assertTrue(control.shouldContinueLoading(buffered(1_000_000)));
+        assertFalse(control.shouldContinueLoading(buffered(19_000_000)));
+        assertTrue(control.shouldContinueLoading(buffered(1_000_000)));
+        assertTrue(control.shouldContinueLoading(buffered(19_000_000)));
+        assertFalse(control.shouldContinueLoading(buffered(28_000_000)));
+        control.onReleased(PlayerId.UNSET);
+    }
     @Test public void starvedOnlyBelowTwoSecondsAndLimit(){
         assertTrue(PlaybackLoadControl.starved(400_000,PlaybackLoadControl.TARGET_BYTES));
         assertFalse(PlaybackLoadControl.starved(PlaybackLoadControl.STARVED_BUFFER_US,PlaybackLoadControl.TARGET_BYTES));

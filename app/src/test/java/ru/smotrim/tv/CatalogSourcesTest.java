@@ -33,6 +33,29 @@ public class CatalogSourcesTest {
         assertFalse(CatalogSources.matchesTitle(new JSONObject().put("title","Король Лев 2 (1998)"),args,false));
         assertFalse(CatalogSources.matchesTitle(new JSONObject().put("title","Король Лев (2019)"),args,false));
     }
+    @Test public void englishCardKeepsBilingualReleasesWithoutTreatingQueryAsAnAlias()throws Exception {
+        JSONObject args=new JSONObject().put("id","tt0232500").put("name","The Fast and the Furious").put("year","2001").put("searchHint","Форсаж");
+        String title="Форсаж / The Fast and the Furious (Роб Коэн / Rob Cohen) [2001, США, боевик] DVO + Dub + MVO";
+        assertEquals(Arrays.asList("Форсаж","The Fast and the Furious"),CatalogSources.queries(args,false));
+        assertTrue(CatalogSources.matchesTitle(new JSONObject().put("title",title),args,false));
+        for(String other:new String[]{"Форсаж / The Fast and the Furious 2 (2001)","Форсаж / The Fast and the Furious (1954)","Форсаж / Other Film (2001)","Форсаж (2001)"})
+            assertFalse(other,CatalogSources.matchesTitle(new JSONObject().put("title",other),args,false));
+        // A non-matching copy seen first must not suppress the matching one.
+        JSONObject result=CatalogSources.search(args,false,(q,id,year)->new JSONObject().put("items",new JSONArray().put(
+                release().put("title",q.equals("Форсаж")?"Другое название (2001)":title))));
+        assertEquals(title,result.getJSONArray("items").getJSONObject(0).getString("title"));
+        args.put("aliases",new JSONArray().put("Форсаж"));
+        assertTrue(CatalogSources.matchesTitle(new JSONObject().put("title","Форсаж (2001) RUS"),args,false));
+        for(String doc:new String[]{"Форсаж / Forsazh (2001)","Форсаж / Forsage (2001)","Форсаж (Наталья Гугуева) [2001, Документальный]"})
+            assertFalse(doc,CatalogSources.matchesTitle(new JSONObject().put("title",doc),args,false));
+    }
+    @Test public void unlocalizedSeriesCanMatchTranslatedTitleAndStillEnforcesYearFloor()throws Exception {
+        JSONObject args=new JSONObject().put("id","tt10466872").put("name","Dune: Prophecy").put("sourceYearMin",2024);
+        for(int year:new int[]{2023,2024}){
+            String name="Дюна: Пророчество / Dune: Prophecy / Сезон: 1 ("+year+")";
+            assertEquals(year==2024,CatalogSources.matchesTitle(new JSONObject().put("title",name),args,true));
+        }
+    }
     @Test public void manualTrackerSearchStaysFreeForm()throws Exception {
         JSONObject args=new JSONObject().put("name","Титаны");JSONObject row=new JSONObject().put("title","Юные Титаны / Teen Titans (2005)");
         assertTrue(CatalogSources.matchesTitle(row,args,true));
@@ -68,7 +91,30 @@ public class CatalogSourcesTest {
             return host.equals("rutor.info")?"<div id='index'><table></table></div>":"[]";
         });
         assertEquals(1,result.getJSONArray("items").length());assertEquals(3,result.getInt("successfulProviders"));
-        assertEquals(1,result.getInt("failedProviders"));assertEquals("JacRed недоступен",result.getJSONArray("warnings").getString(0));
+        assertEquals(1,result.getInt("failedProviders"));assertEquals(0,result.getJSONArray("warnings").length());
+    }
+
+    @Test public void failedBackupDoesNotMaskIndependentOutage()throws Exception {
+        JSONObject result=Sources.torrents("Test","","",url->{
+            String host=URI.create(url).getHost();
+            if(host.equals("jac-red.ru")||host.equals("rutor.info"))throw new IOException("timeout");
+            return "[]";
+        });
+        assertEquals(0,result.getJSONArray("items").length());
+        assertEquals(1,result.getJSONArray("warnings").length());
+        assertEquals("Rutor недоступен",result.getJSONArray("warnings").getString(0));
+    }
+
+    @Test public void bothJacRedEndpointsFailWithOneWarning()throws Exception {
+        JSONObject result=Sources.torrents("Test","","",url->{
+            String host=URI.create(url).getHost();
+            if(host.equals("jac.red"))throw new IOException("HTTP 403");
+            if(host.equals("jac-red.ru"))return "invalid JSON";
+            return host.equals("rutor.info")?"":"[]";
+        });
+        assertEquals(2,result.getInt("failedProviders"));
+        assertEquals(1,result.getJSONArray("warnings").length());
+        assertEquals("JacRed недоступен",result.getJSONArray("warnings").getString(0));
     }
     @Test public void duplicateHashesFromBothAggregatorsAppearOnce()throws Exception {
         JSONObject result=Sources.torrents("Test","","",url->{String host=URI.create(url).getHost();return host.startsWith("jac")?new JSONArray().put(release()).toString():host.equals("rutor.info")?"":"[]";});
