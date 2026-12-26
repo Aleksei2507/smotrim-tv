@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798264152,
-  "updatedAt": "2026-12-26T05:47:08Z",
+  "revision": 1798266946,
+  "updatedAt": "2026-12-26T06:35:45Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,64 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt0116754",
+      "ids": [
+        "tt0116754"
+      ],
+      "imdbId": "tt0116754",
+      "name": "Кавказский пленник",
+      "type": "movie",
+      "year": "1996",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/94753a47e614a2f59137553f6c01ff678646a230439acb4c1f397e89378b0f73.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/579279d782167aead66500fced0710ed599d496d31f31ebad10a2decbfc83e59.jpg",
+      "description": "На Кавказе - война. Двух раненых русских солдат забирает житель отдаленного горного аула Абдул-Марат. Сын Абдул-Марата находится в плену у русских, и старик хочет договориться с комендантом лагеря об обмене пленными.",
+      "originalName": "Prisoner of the Mountains",
+      "aliases": [
+        "Кавказский пленник",
+        "Prisoner of the Mountains"
+      ],
+      "genres": [
+        "Драма",
+        "Военный"
+      ],
+      "imdbRating": "7.5",
+      "runtime": "99 мин",
+      "card": "cards/2e3a1655da1cc72a0d64dc3ffe6d5439c0a39fd1260692e9b93de9e1fc03272a.json",
+      "sha256": "2e3a1655da1cc72a0d64dc3ffe6d5439c0a39fd1260692e9b93de9e1fc03272a",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0435978",
+      "ids": [
+        "tt0435978"
+      ],
+      "imdbId": "tt0435978",
+      "name": "Ментовские войны",
+      "type": "movie",
+      "year": "2008",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c29f4094b80ce308ddef7e1ce618cf54b7c04f0254c3346abee0efb38deb493c.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9a8d41af78145118c4506f07b314bbdfee9950eed4dd15bf42d92d8461cb4d32.jpg",
+      "description": "российский криминальный телесериал",
+      "originalName": "Baching",
+      "aliases": [
+        "Ментовские войны",
+        "Baching",
+        "Mentovskie voiny"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "imdbRating": "6.6",
+      "runtime": "286 мин",
+      "card": "cards/a3b1b2ae96ae02a7c2aaf13fda980123b9046ea040813c8ce4b1299bd3cb48e3.json",
+      "sha256": "a3b1b2ae96ae02a7c2aaf13fda980123b9046ea040813c8ce4b1299bd3cb48e3",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt37196475",
       "ids": [
@@ -4393,8 +4451,8 @@
       ],
       "imdbRating": "8.0",
       "runtime": "155 мин",
-      "card": "cards/04a6272b52bd4387055fb07c95a39dab9bcf9f203a0c99d3b999eaa6532a5d97.json",
-      "sha256": "04a6272b52bd4387055fb07c95a39dab9bcf9f203a0c99d3b999eaa6532a5d97",
+      "card": "cards/a291573e0483e1bb1d10d2c8ed26d558e25adc846bfa63099c519497bf1d19d8.json",
+      "sha256": "a291573e0483e1bb1d10d2c8ed26d558e25adc846bfa63099c519497bf1d19d8",
       "localized": true,
       "provider": "github"
     },
@@ -4425,8 +4483,8 @@
       ],
       "imdbRating": "8.4",
       "runtime": "167 мин",
-      "card": "cards/374c0e5d09945ad3ad127af23cc46e02a3ede94c6352c3f6e065d5c490f1ce05.json",
-      "sha256": "374c0e5d09945ad3ad127af23cc46e02a3ede94c6352c3f6e065d5c490f1ce05",
+      "card": "cards/11f3134ed173a08170f5f30d9bbf48ec54aa05222a9c36c74ce67bf00d3e5431.json",
+      "sha256": "11f3134ed173a08170f5f30d9bbf48ec54aa05222a9c36c74ce67bf00d3e5431",
       "localized": true,
       "provider": "github"
     },
@@ -6187,8 +6245,8 @@
       ],
       "imdbRating": "9.0",
       "runtime": "50 мин",
-      "card": "cards/5a797316c07fd9a96a3ea09a8be7dcacbb678f7aa9362c1619d8080543a0d7f5.json",
-      "sha256": "5a797316c07fd9a96a3ea09a8be7dcacbb678f7aa9362c1619d8080543a0d7f5",
+      "card": "cards/25e4bc994c393c020c66b08535ac15cb2167926acb13cc3b41410bc2692bbb29.json",
+      "sha256": "25e4bc994c393c020c66b08535ac15cb2167926acb13cc3b41410bc2692bbb29",
       "localized": true,
       "provider": "github"
     },
@@ -6216,8 +6274,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "48 мин",
-      "card": "cards/21d7f38bf40ae7bf383486ece0bcb8b85a1f9195e1e9ec7275e08accb1c5c191.json",
-      "sha256": "21d7f38bf40ae7bf383486ece0bcb8b85a1f9195e1e9ec7275e08accb1c5c191",
+      "card": "cards/f2df2ed4c0cd41bb1c24c5a6414280273f9d09e0c28fa26bad6a4ebc196ebfa5.json",
+      "sha256": "f2df2ed4c0cd41bb1c24c5a6414280273f9d09e0c28fa26bad6a4ebc196ebfa5",
       "localized": true,
       "provider": "github"
     },
@@ -6275,8 +6333,8 @@
       ],
       "imdbRating": "7.5",
       "runtime": "60 мин",
-      "card": "cards/dc6ffc23ec6a902e1b8725c84c00afe9bb5a4aa22232acb7c52f4ad228ba8306.json",
-      "sha256": "dc6ffc23ec6a902e1b8725c84c00afe9bb5a4aa22232acb7c52f4ad228ba8306",
+      "card": "cards/77f63c37b0b2a97bff9c0c75620a5027d2325743fb9a5585451e9006e7045dfe.json",
+      "sha256": "77f63c37b0b2a97bff9c0c75620a5027d2325743fb9a5585451e9006e7045dfe",
       "localized": true,
       "provider": "github"
     },

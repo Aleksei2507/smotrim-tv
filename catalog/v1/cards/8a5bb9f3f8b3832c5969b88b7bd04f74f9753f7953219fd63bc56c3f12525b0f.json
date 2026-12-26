@@ -1,0 +1,50 @@
+{
+  "id": "tt0116754",
+  "type": "movie",
+  "poster": "https://images.metahub.space/poster/small/tt0116754/img",
+  "background": "https://images.metahub.space/background/medium/tt0116754/img",
+  "genres": [
+    "Драма",
+    "Военный"
+  ],
+  "runtime": "99 мин",
+  "imdbRating": "7.5",
+  "releaseInfo": "1996",
+  "trailers": [],
+  "name": "Кавказский пленник",
+  "description": "На Кавказе - война. Двух раненых русских солдат забирает житель отдаленного горного аула Абдул-Марат. Сын Абдул-Марата находится в плену у русских, и старик хочет договориться с комендантом лагеря об обмене пленными.",
+  "aliases": [
+    "Кавказский пленник",
+    "Prisoner of the Mountains"
+  ],
+  "kpId": 7652,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0116754.json",
+    "https://www.kinopoisk.ru/film/7652/"
+  ],
+  "year": "1996",
+  "imdbId": "tt0116754",
+  "ids": [
+    "tt0116754"
+  ],
+  "originalName": "Prisoner of the Mountains",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-26T06:32:53Z",
+  "sources": [
+    {
+      "title": "Кавказский пленник / 1996 / РУ / WEB-DLRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:2CA9C21CA6108C8E4E9498C7D1C1A357CEF7CB38",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 5368709120,
+      "size": "5.00 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Кавказский пленник / 1996 / РУ / WEB-DLRip (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-26T06:32:53Z"
+}
