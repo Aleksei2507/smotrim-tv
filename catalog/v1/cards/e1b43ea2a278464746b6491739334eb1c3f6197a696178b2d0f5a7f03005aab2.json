@@ -1,0 +1,85 @@
+{
+  "id": "tt1596343",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/71e1533eb7bfed706eca37fd9d545a656e666b1613b5c5c6c1485eaf5f880994.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/87047ef05341c402a9aaac6b198350c35e792151e15da5d49c1f8511ef5cb3c4.jpg",
+  "genres": [
+    "Боевик",
+    "Криминал",
+    "Триллер"
+  ],
+  "runtime": "131 мин",
+  "imdbRating": "7.3",
+  "releaseInfo": "2011",
+  "trailers": [
+    {
+      "source": "P1UVXvKnCLM",
+      "type": "Trailer"
+    },
+    {
+      "source": "yDl4zqHIB0k",
+      "type": "Trailer"
+    },
+    {
+      "source": "uSDNZeRX_1Y",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Форсаж 5",
+  "origin": "other",
+  "year": "2011",
+  "aliases": [
+    "Форсаж 5",
+    "Fast Five",
+    "Fast & Furious 5"
+  ],
+  "description": "Скрываясь в Рио-де-Жанейро, Дом и Брайан собирают команду для дерзкого ограбления. За ними уже охотятся и местный криминальный босс, и федеральный агент Люк Хоббс.",
+  "cast": [
+    "Vin Diesel",
+    "Paul Walker",
+    "Dwayne Johnson"
+  ],
+  "director": [
+    "Justin Lin"
+  ],
+  "imdbId": "tt1596343",
+  "ids": [
+    "tt1596343"
+  ],
+  "originalName": "Fast Five",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-26T13:33:08Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt1596343.json"
+  ],
+  "sources": [
+    {
+      "title": "Форсаж 5 / Fast Five (Джастин Лин / Justin Lin) [2011, США, боевик, криминал, триллер, BDRemux 1080p] [Extended Cut] Dub + 2х AVO (Гаврилов, Володарский) + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:D828378E079E33030FBAD2FBCA47E88B8DE45480&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 33071248179,
+      "size": "30.80 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 5 / Fast Five (Джастин Лин / Justin Lin) [2011, США, боевик, криминал, триллер, BDRemux 1080p] [Extended Cut] Dub + 2х AVO (Гаврилов, Володарский) + Sub Rus, Eng + Original Eng"
+    },
+    {
+      "title": "Форсаж 5 / Fast Five (Джастин Лин / Justin Lin) [2011, США, боевик, криминал, триллер, BDRip-AVC] [Extended Cut] Dub + AVO (А.Гаврилов) + AVO (Л.Володарский) + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:8644657C23F431357126A75DD15820A2E902F29D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "480p",
+      "source": "JacRed · rutracker",
+      "bytes": 6034429050,
+      "size": "5.62 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 5 / Fast Five (Джастин Лин / Justin Lin) [2011, США, боевик, криминал, триллер, BDRip-AVC] [Extended Cut] Dub + AVO (А.Гаврилов) + AVO (Л.Володарский) + Sub Rus, Eng + Original Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-26T13:33:08Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt1596343/img",
+    "background": "https://images.metahub.space/background/medium/tt1596343/img"
+  }
+}

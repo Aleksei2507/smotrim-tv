@@ -1,0 +1,153 @@
+{
+  "id": "tt5433138",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/b8f4f161bf30dbe1e2260c4cbf7927bdfe37d9101653b25d66d53b97f5bb6271.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/198099f622bbe3d49179254cd5488da5eca8e4ab2d60049f371a31e641d334db.jpg",
+  "genres": [
+    "Боевик",
+    "Криминал",
+    "Триллер"
+  ],
+  "runtime": "143 мин",
+  "imdbRating": "5.2",
+  "releaseInfo": "2021",
+  "trailers": [
+    {
+      "source": "TfJkFsCn8Zw",
+      "type": "Trailer"
+    },
+    {
+      "source": "DNJPtaQe4d4",
+      "type": "Trailer"
+    },
+    {
+      "source": "_qg99fnwMro",
+      "type": "Trailer"
+    },
+    {
+      "source": "5eblKqTZ-0Q",
+      "type": "Trailer"
+    },
+    {
+      "source": "fEE4RO-_jug",
+      "type": "Trailer"
+    },
+    {
+      "source": "aSiDu3Ywi8E",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Форсаж 9",
+  "origin": "other",
+  "year": "2021",
+  "aliases": [
+    "Форсаж 9",
+    "F9: The Fast Saga",
+    "F9",
+    "Fast & Furious 9"
+  ],
+  "description": "Мирную жизнь Дома и Летти прерывает сигнал бедствия. На следу опасной технологии команда встречает человека, с которым Дом не виделся много лет, — его младшего брата Джейкоба.",
+  "cast": [
+    "Vin Diesel",
+    "Michelle Rodriguez",
+    "Jordana Brewster"
+  ],
+  "director": [
+    "Justin Lin"
+  ],
+  "imdbId": "tt5433138",
+  "ids": [
+    "tt5433138"
+  ],
+  "originalName": "F9: The Fast Saga",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-26T13:33:08Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt5433138.json"
+  ],
+  "sources": [
+    {
+      "title": "Форсаж 9 / F9 (2021) WEB-DL [H.264/1080p] [DVO]",
+      "magnet": "magnet:?xt=urn:btih:B3C379EFEA247678B9854227976EAEF44CC2D04C",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 12348030976,
+      "size": "11.50 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 9 / F9 (2021) WEB-DL [H.264/1080p] [DVO]"
+    },
+    {
+      "title": "Форсаж 9 / F9 / F9: The Fast Saga (Джастин Лин / Justin Lin) [2021, США, Таиланд, Канада, Боевик, триллер, криминал, приключения, BDRip 1080p] [Театральная версия / Theatrical Cut] Dub (iTunes) + Ukr (Dub) + DVO (Pazl Voice) + Original (Eng) + Sub (rus, ukr, eng)",
+      "magnet": "magnet:?xt=urn:btih:3809D99A598C2580EB2328BBBE7557156097B401&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 16245713797,
+      "size": "15.13 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 9 / F9 / F9: The Fast Saga (Джастин Лин / Justin Lin) [2021, США, Таиланд, Канада, Боевик, триллер, криминал, приключения, BDRip 1080p] [Театральная версия / Theatrical Cut] Dub (iTunes) + Ukr (Dub) + DVO (Pazl Voice) + Original (Eng) + Sub (rus, ukr, eng)"
+    },
+    {
+      "title": "Форсаж 9 / F9 / F9: The Fast Saga (Джастин Лин / Justin Lin) [2021, США, Таиланд, Канада, боевик, триллер, криминал, приключения, UHD BDRemux 2160p, HDR10, HDR10+, Dolby Vision] [Театральная версия / Theatrical Cut] Dub + DVO + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:548101D13081A87436B5B46BB26606C8A03D187F&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 55115167825,
+      "size": "51.33 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 9 / F9 / F9: The Fast Saga (Джастин Лин / Justin Lin) [2021, США, Таиланд, Канада, боевик, триллер, криминал, приключения, UHD BDRemux 2160p, HDR10, HDR10+, Dolby Vision] [Театральная версия / Theatrical Cut] Dub + DVO + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Форсаж 9 / F9 (2021) WEB-DL [H.265/2160p] [4K, HDR, 10-bit] [DVO]",
+      "magnet": "magnet:?xt=urn:btih:F27F0A076AA3FC31E032CF32BE386DCFEA59F2D3",
+      "quality": "4K",
+      "source": "JacRed · nnmclub",
+      "bytes": 16857746636,
+      "size": "15.70 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 9 / F9 (2021) WEB-DL [H.265/2160p] [4K, HDR, 10-bit] [DVO]"
+    },
+    {
+      "title": "Форсаж 9 / F9 (Джастин Лин/Justin Lin) [2021, США, Таиланд, Канада, Боевик, триллер, криминал, приключения, BDRip 720p] [Театральная версия / Theatrical Cut] Dub (\"Пифагор\"(iTunes) + DVO (Pazl Voice) + Dub (Украинский \"HURTOM\") + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:D53C8F2F31803B6BCF94E5F4BA91705D058D3B72&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 8632884264,
+      "size": "8.04 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 9 / F9 (Джастин Лин/Justin Lin) [2021, США, Таиланд, Канада, Боевик, триллер, криминал, приключения, BDRip 720p] [Театральная версия / Theatrical Cut] Dub (\"Пифагор\"(iTunes) + DVO (Pazl Voice) + Dub (Украинский \"HURTOM\") + Sub Rus, Eng + Original Eng"
+    },
+    {
+      "title": "Форсаж 9 / F9 (2021) WEB-DL [H.264/720p] [DVO]",
+      "magnet": "magnet:?xt=urn:btih:3D63AAB4337C3DA1DF158973FE6FAD6BADB9F514",
+      "quality": "720p",
+      "source": "JacRed · nnmclub",
+      "bytes": 5422396211,
+      "size": "5.05 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 9 / F9 (2021) WEB-DL [H.264/720p] [DVO]"
+    },
+    {
+      "title": "Форсаж 9 / F9 (2021) WEB-DLRip [DVO]",
+      "magnet": "magnet:?xt=urn:btih:0A78CC31D8292A11184A2E2924058A49D380981E",
+      "quality": "480p",
+      "source": "JacRed · nnmclub",
+      "bytes": 2340757176,
+      "size": "2.18 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 9 / F9 (2021) WEB-DLRip [DVO]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-26T13:33:08Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt5433138/img",
+    "background": "https://images.metahub.space/background/medium/tt5433138/img"
+  }
+}

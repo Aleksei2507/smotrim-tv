@@ -9,6 +9,234 @@
   ],
   "items": [
     {
+      "id": "tt0232500",
+      "name": "Форсаж",
+      "type": "movie",
+      "origin": "other",
+      "year": "2001",
+      "aliases": [
+        "The Fast and the Furious",
+        "Форсаж 1",
+        "Fast and Furious 1"
+      ],
+      "description": "Полицейский Брайан О’Коннер внедряется в компанию уличных гонщиков Лос-Анджелеса, чтобы раскрыть серию ограблений грузовиков. Чем ближе он к Доминику Торетто и его сестре Мии, тем труднее ему оставаться под прикрытием.",
+      "cast": [
+        "Vin Diesel",
+        "Paul Walker",
+        "Michelle Rodriguez"
+      ],
+      "director": [
+        "Rob Cohen"
+      ],
+      "searchName": "The Fast and the Furious"
+    },
+    {
+      "id": "tt0322259",
+      "name": "Двойной форсаж",
+      "type": "movie",
+      "origin": "other",
+      "year": "2003",
+      "aliases": [
+        "2 Fast 2 Furious",
+        "Форсаж 2",
+        "The Fast and the Furious 2"
+      ],
+      "description": "В Майами Брайан О’Коннер получает шанс избавиться от проблем с законом. Вместе с другом детства Романом Пирсом он должен устроиться водителем к наркобарону и добыть улики против него.",
+      "cast": [
+        "Paul Walker",
+        "Tyrese Gibson",
+        "Cole Hauser"
+      ],
+      "director": [
+        "John Singleton"
+      ]
+    },
+    {
+      "id": "tt0463985",
+      "name": "Тройной форсаж: Токийский дрифт",
+      "type": "movie",
+      "origin": "other",
+      "year": "2006",
+      "aliases": [
+        "The Fast and the Furious: Tokyo Drift",
+        "Форсаж 3",
+        "Форсаж 3: Токийский дрифт",
+        "Токийский дрифт"
+      ],
+      "description": "После очередной уличной гонки Шон Босуэлл переезжает к отцу в Токио. Здесь скорость решает не всё. Чтобы бросить вызов местному чемпиону, Шону предстоит освоить дрифт.",
+      "cast": [
+        "Lucas Black",
+        "Zachery Ty Bryan",
+        "Shad Moss"
+      ],
+      "director": [
+        "Justin Lin"
+      ]
+    },
+    {
+      "id": "tt1013752",
+      "name": "Форсаж 4",
+      "type": "movie",
+      "origin": "other",
+      "year": "2009",
+      "aliases": [
+        "Fast & Furious",
+        "Fast and Furious 4"
+      ],
+      "description": "Трагедия вынуждает Доминика Торетто вернуться в Лос-Анджелес. Там его путь вновь пересекается с Брайаном О’Коннером, который выслеживает главу наркокартеля.",
+      "cast": [
+        "Vin Diesel",
+        "Paul Walker",
+        "Michelle Rodriguez"
+      ],
+      "director": [
+        "Justin Lin"
+      ]
+    },
+    {
+      "id": "tt1596343",
+      "name": "Форсаж 5",
+      "type": "movie",
+      "origin": "other",
+      "year": "2011",
+      "aliases": [
+        "Fast Five",
+        "Fast & Furious 5"
+      ],
+      "description": "Скрываясь в Рио-де-Жанейро, Дом и Брайан собирают команду для дерзкого ограбления. За ними уже охотятся и местный криминальный босс, и федеральный агент Люк Хоббс.",
+      "cast": [
+        "Vin Diesel",
+        "Paul Walker",
+        "Dwayne Johnson"
+      ],
+      "director": [
+        "Justin Lin"
+      ]
+    },
+    {
+      "id": "tt1905041",
+      "name": "Форсаж 6",
+      "type": "movie",
+      "origin": "other",
+      "year": "2013",
+      "aliases": [
+        "Fast & Furious 6",
+        "Furious 6"
+      ],
+      "description": "Хоббс предлагает команде Торетто помилование в обмен на помощь в поимке банды Оуэна Шоу. На снимках среди его гонщиков Дом узнаёт Летти, которую считал погибшей.",
+      "cast": [
+        "Vin Diesel",
+        "Paul Walker",
+        "Dwayne Johnson"
+      ],
+      "director": [
+        "Justin Lin"
+      ]
+    },
+    {
+      "id": "tt2820852",
+      "name": "Форсаж 7",
+      "type": "movie",
+      "origin": "other",
+      "year": "2015",
+      "aliases": [
+        "Furious 7",
+        "Furious Seven"
+      ],
+      "description": "Деккард Шоу преследует команду Торетто, чтобы отомстить за брата. В поисках способа выследить Шоу гонщики берутся за спасение создательницы мощной программы слежения.",
+      "cast": [
+        "Vin Diesel",
+        "Paul Walker",
+        "Dwayne Johnson"
+      ],
+      "director": [
+        "James Wan"
+      ]
+    },
+    {
+      "id": "tt4630562",
+      "name": "Форсаж 8",
+      "type": "movie",
+      "origin": "other",
+      "year": "2017",
+      "aliases": [
+        "The Fate of the Furious",
+        "Fast & Furious 8"
+      ],
+      "description": "Загадочная Сайфер заставляет Доминика пойти против своей команды. Летти, Хоббсу и их друзьям приходится объединиться со старым врагом и выяснить, что скрывает Дом.",
+      "cast": [
+        "Vin Diesel",
+        "Jason Statham",
+        "Dwayne Johnson"
+      ],
+      "director": [
+        "F. Gary Gray"
+      ]
+    },
+    {
+      "id": "tt5433138",
+      "name": "Форсаж 9",
+      "type": "movie",
+      "origin": "other",
+      "year": "2021",
+      "aliases": [
+        "F9: The Fast Saga",
+        "F9",
+        "Fast & Furious 9"
+      ],
+      "description": "Мирную жизнь Дома и Летти прерывает сигнал бедствия. На следу опасной технологии команда встречает человека, с которым Дом не виделся много лет, — его младшего брата Джейкоба.",
+      "cast": [
+        "Vin Diesel",
+        "Michelle Rodriguez",
+        "Jordana Brewster"
+      ],
+      "director": [
+        "Justin Lin"
+      ]
+    },
+    {
+      "id": "tt5433140",
+      "name": "Форсаж 10",
+      "type": "movie",
+      "origin": "other",
+      "year": "2023",
+      "aliases": [
+        "Fast X",
+        "Форсаж X",
+        "Fast & Furious 10"
+      ],
+      "description": "Данте Рейес годами готовил месть за ограбление в Рио. Теперь он разлучает Доминика с командой и превращает близких Торетто в мишени.",
+      "cast": [
+        "Vin Diesel",
+        "Michelle Rodriguez",
+        "Jason Statham"
+      ],
+      "director": [
+        "Louis Leterrier"
+      ]
+    },
+    {
+      "id": "tt6806448",
+      "name": "Форсаж: Хоббс и Шоу",
+      "type": "movie",
+      "origin": "other",
+      "year": "2019",
+      "aliases": [
+        "Fast & Furious Presents: Hobbs & Shaw",
+        "Хоббс и Шоу",
+        "Hobbs & Shaw"
+      ],
+      "description": "Агент Люк Хоббс и бывший оперативник Деккард Шоу терпеть друг друга не могут. Ради спасения сестры Шоу им придётся действовать сообща против наёмника с необычайной силой.",
+      "cast": [
+        "Dwayne Johnson",
+        "Jason Statham",
+        "Idris Elba"
+      ],
+      "director": [
+        "David Leitch"
+      ]
+    },
+    {
       "id": "tt34771210",
       "name": "Я найду тебя",
       "type": "series",

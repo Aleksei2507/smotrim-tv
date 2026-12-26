@@ -1,0 +1,83 @@
+{
+  "id": "tt0463985",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/552c469a8c4f065790124acd6be92295d5862df653fed4fe9213d3e44cec23b8.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7e8843737a44216f8747db9cbe588a2dd0cc4c2eb2eb94190ed4335686b183ab.jpg",
+  "genres": [
+    "Боевик",
+    "Криминал",
+    "Триллер"
+  ],
+  "runtime": "104 мин",
+  "imdbRating": "6.1",
+  "releaseInfo": "2006",
+  "trailers": [
+    {
+      "source": "K6RWbKMSDcg",
+      "type": "Trailer"
+    },
+    {
+      "source": "p8HQ2JLlc4E",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Тройной форсаж: Токийский дрифт",
+  "origin": "other",
+  "year": "2006",
+  "aliases": [
+    "Тройной форсаж: Токийский дрифт",
+    "The Fast and the Furious: Tokyo Drift",
+    "Форсаж 3",
+    "Форсаж 3: Токийский дрифт",
+    "Токийский дрифт"
+  ],
+  "description": "После очередной уличной гонки Шон Босуэлл переезжает к отцу в Токио. Здесь скорость решает не всё. Чтобы бросить вызов местному чемпиону, Шону предстоит освоить дрифт.",
+  "cast": [
+    "Lucas Black",
+    "Zachery Ty Bryan",
+    "Shad Moss"
+  ],
+  "director": [
+    "Justin Lin"
+  ],
+  "imdbId": "tt0463985",
+  "ids": [
+    "tt0463985"
+  ],
+  "originalName": "The Fast and the Furious: Tokyo Drift",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-26T13:33:08Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0463985.json"
+  ],
+  "sources": [
+    {
+      "title": "Тройной форсаж: Токийский Дрифт / The Fast and the Furious: Tokyo Drift (Джастин Лин / Justin Lin) [2006, США, Германия, боевик, триллер, криминал, гонки, WEB-DL 1080p] [Open Matte] Dub + 2x AVO + VO + Original Eng + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:5B2C1BA85310911425D8C4F69F08F4EB1FBD341F&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 11199127224,
+      "size": "10.43 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тройной форсаж: Токийский Дрифт / The Fast and the Furious: Tokyo Drift (Джастин Лин / Justin Lin) [2006, США, Германия, боевик, триллер, криминал, гонки, WEB-DL 1080p] [Open Matte] Dub + 2x AVO + VO + Original Eng + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Тройной форсаж: Токийский Дрифт / The Fast and the Furious: Tokyo Drift (Джастин Лин / Justin Lin) [2006, США, Германия, боевик, триллер, криминал, WEBRip-AVC] [Open Matte] Dub + 2x AVO (Гаврилов, Немахов) + Sub Rus Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:FB77A54B5AA1D382DC71568EF9CECD09F6B1AC67&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "480p",
+      "source": "JacRed · rutracker",
+      "bytes": 3038689361,
+      "size": "2.83 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тройной форсаж: Токийский Дрифт / The Fast and the Furious: Tokyo Drift (Джастин Лин / Justin Lin) [2006, США, Германия, боевик, триллер, криминал, WEBRip-AVC] [Open Matte] Dub + 2x AVO (Гаврилов, Немахов) + Sub Rus Eng + Original Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-26T13:33:08Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt0463985/img",
+    "background": "https://images.metahub.space/background/medium/tt0463985/img"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "id": "tt5433140",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7e24e6558531bb857f7350d5843b211b47c7230b36c7b8ca0c0b6ddea9e33195.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9d1c896a12531a65759c88193dce3a68c6cccfb098ea875c83d2c7e0c488271e.jpg",
+  "genres": [
+    "Боевик",
+    "Приключения",
+    "Криминал"
+  ],
+  "runtime": "142 мин",
+  "imdbRating": "5.7",
+  "releaseInfo": "2023",
+  "trailers": [
+    {
+      "source": "eoOaKN4qCKw",
+      "type": "Trailer"
+    },
+    {
+      "source": "vvazj_Ycw_w",
+      "type": "Trailer"
+    },
+    {
+      "source": "aOb15GVFZxU",
+      "type": "Trailer"
+    },
+    {
+      "source": "32RAq6JzY-w",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Форсаж 10",
+  "origin": "other",
+  "year": "2023",
+  "aliases": [
+    "Форсаж 10",
+    "Fast X",
+    "Форсаж X",
+    "Fast & Furious 10"
+  ],
+  "description": "Данте Рейес годами готовил месть за ограбление в Рио. Теперь он разлучает Доминика с командой и превращает близких Торетто в мишени.",
+  "cast": [
+    "Vin Diesel",
+    "Michelle Rodriguez",
+    "Jason Statham"
+  ],
+  "director": [
+    "Louis Leterrier"
+  ],
+  "imdbId": "tt5433140",
+  "ids": [
+    "tt5433140"
+  ],
+  "originalName": "Fast X",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-26T13:33:08Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt5433140.json"
+  ],
+  "sources": [
+    {
+      "title": "Форсаж 10 / Fast X (2023) WEB-DLRip [H.264/1080p] [MVO]",
+      "magnet": "magnet:?xt=urn:btih:6D529990391D7250E903B3CF4157030B41E4913A",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 9588514488,
+      "size": "8.93 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (2023) WEB-DLRip [H.264/1080p] [MVO]"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, BDRemux 1080p] 2x Dub (Bravo Records Georgia, Red Head Sound) + 4x MVO (HDRezka, Jaskier, TVShows, Lostfilm) + VO (Есарев) + Dub Ukr (LeDoyen) + MVO Ukr (DniproFilm) + Original Eng + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:C09D1883B3B1672E107525F73A9C0CD617813DA9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 34595961569,
+      "size": "32.22 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, BDRemux 1080p] 2x Dub (Bravo Records Georgia, Red Head Sound) + 4x MVO (HDRezka, Jaskier, TVShows, Lostfilm) + VO (Есарев) + Dub Ukr (LeDoyen) + MVO Ukr (DniproFilm) + Original Eng + Sub (Rus, Ukr, Eng)"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, WEB-DL 2160p, HDR10, Dolby Vision] [Hybrid] 3x MVO (Jaskier, HDRezka, TVShows) + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:8A1C6D5BCFD9A0543BF74553D211034D740F05F8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 28142773207,
+      "size": "26.21 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, WEB-DL 2160p, HDR10, Dolby Vision] [Hybrid] 3x MVO (Jaskier, HDRezka, TVShows) + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, WEB-DL 2160p, HDR10, HDR10+] 3x MVO (Jaskier, HDRezka, TVShows) + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:4797B927F39CA0440DCE779F9EF7951FB6360912&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 27487790694,
+      "size": "25.60 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, WEB-DL 2160p, HDR10, HDR10+] 3x MVO (Jaskier, HDRezka, TVShows) + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, BDRip 720p] MVO (HDRezka Studio) + MVO (Jaskier) + MVO (TVShows) + MVO (Lostfilm) + Dub (Red Head Sound) + VO (Дмитрий Есарев) + MVO (UKR) + Original Eng + Sub Rus, Ukr, Eng",
+      "magnet": "magnet:?xt=urn:btih:768FEECD51F475AAFFC6E42CF813157CA656EAFC&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 10243497000,
+      "size": "9.54 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, BDRip 720p] MVO (HDRezka Studio) + MVO (Jaskier) + MVO (TVShows) + MVO (Lostfilm) + Dub (Red Head Sound) + VO (Дмитрий Есарев) + MVO (UKR) + Original Eng + Sub Rus, Ukr, Eng"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Боевик, криминал, детектив, WEB-DLRip] MVO (TVShows) + Original + Sub Rus, Eng",
+      "magnet": "magnet:?xt=urn:btih:AF377C46AB077F4F431958885EB7534B2B175E2B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "480p",
+      "source": "JacRed · rutracker",
+      "bytes": 2308544921,
+      "size": "2.15 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Боевик, криминал, детектив, WEB-DLRip] MVO (TVShows) + Original + Sub Rus, Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-26T13:33:08Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt5433140/img",
+    "background": "https://images.metahub.space/background/medium/tt5433140/img"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798289926,
-  "updatedAt": "2026-12-26T12:55:56Z",
+  "revision": 1798291988,
+  "updatedAt": "2026-12-26T13:33:08Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,352 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt0232500",
+      "ids": [
+        "tt0232500"
+      ],
+      "imdbId": "tt0232500",
+      "name": "Форсаж",
+      "type": "movie",
+      "year": "2001",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/26b1f48a521e0f42dd60799a3504de1e3b30945e76050d4b70d79fe8c0c2a52f.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/b661d6d19a64bb96a88f7a86577d3a0644b8d7fb4a540eae9643a171c384049a.jpg",
+      "description": "Полицейский Брайан О’Коннер внедряется в компанию уличных гонщиков Лос-Анджелеса, чтобы раскрыть серию ограблений грузовиков. Чем ближе он к Доминику Торетто и его сестре Мии, тем труднее ему оставаться под прикрытием.",
+      "originalName": "The Fast and the Furious",
+      "aliases": [
+        "Форсаж",
+        "The Fast and the Furious",
+        "Форсаж 1",
+        "Fast and Furious 1"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": "6.8",
+      "runtime": "106 мин",
+      "card": "cards/25f86077844728cfe4dad1af6a94dee4f64384108957ea51b3699a5f2125a535.json",
+      "sha256": "25f86077844728cfe4dad1af6a94dee4f64384108957ea51b3699a5f2125a535",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0322259",
+      "ids": [
+        "tt0322259"
+      ],
+      "imdbId": "tt0322259",
+      "name": "Двойной форсаж",
+      "type": "movie",
+      "year": "2003",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f9b5d7ece79996edb7444fa297bfea3608a57aea941292ad90e0a93574d45ea3.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/f1e344b4298fa70175c5eef5c7a57097faeb0d57cb18ac1496240f1d23216d74.jpg",
+      "description": "В Майами Брайан О’Коннер получает шанс избавиться от проблем с законом. Вместе с другом детства Романом Пирсом он должен устроиться водителем к наркобарону и добыть улики против него.",
+      "originalName": "2 Fast 2 Furious",
+      "aliases": [
+        "Двойной форсаж",
+        "2 Fast 2 Furious",
+        "Форсаж 2",
+        "The Fast and the Furious 2"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": "6.0",
+      "runtime": "108 мин",
+      "card": "cards/439fe055ae7d7243cba6a4a74ae635b4fc371b3fe3202db88ee74b7734ed4c81.json",
+      "sha256": "439fe055ae7d7243cba6a4a74ae635b4fc371b3fe3202db88ee74b7734ed4c81",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt0463985",
+      "ids": [
+        "tt0463985"
+      ],
+      "imdbId": "tt0463985",
+      "name": "Тройной форсаж: Токийский дрифт",
+      "type": "movie",
+      "year": "2006",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/552c469a8c4f065790124acd6be92295d5862df653fed4fe9213d3e44cec23b8.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7e8843737a44216f8747db9cbe588a2dd0cc4c2eb2eb94190ed4335686b183ab.jpg",
+      "description": "После очередной уличной гонки Шон Босуэлл переезжает к отцу в Токио. Здесь скорость решает не всё. Чтобы бросить вызов местному чемпиону, Шону предстоит освоить дрифт.",
+      "originalName": "The Fast and the Furious: Tokyo Drift",
+      "aliases": [
+        "Тройной форсаж: Токийский дрифт",
+        "The Fast and the Furious: Tokyo Drift",
+        "Форсаж 3",
+        "Форсаж 3: Токийский дрифт",
+        "Токийский дрифт"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": "6.1",
+      "runtime": "104 мин",
+      "card": "cards/3e6729ebeabf1608284d76dee5caaa619c84b87ad3a7bf1f8b1cebb017ea918d.json",
+      "sha256": "3e6729ebeabf1608284d76dee5caaa619c84b87ad3a7bf1f8b1cebb017ea918d",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt1013752",
+      "ids": [
+        "tt1013752"
+      ],
+      "imdbId": "tt1013752",
+      "name": "Форсаж 4",
+      "type": "movie",
+      "year": "2009",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3c7a1d828ee79e7eb6d9c885445c9bc57ee328e06321ac4d4bcefc3ea660c73f.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/be9f78ce7c898ca2dd382ba6b3a475f08e40c6bfce2c3cc8d773228211fd6df6.jpg",
+      "description": "Трагедия вынуждает Доминика Торетто вернуться в Лос-Анджелес. Там его путь вновь пересекается с Брайаном О’Коннером, который выслеживает главу наркокартеля.",
+      "originalName": "Fast & Furious",
+      "aliases": [
+        "Форсаж 4",
+        "Fast & Furious",
+        "Fast and Furious 4"
+      ],
+      "genres": [
+        "Боевик",
+        "Триллер"
+      ],
+      "imdbRating": "6.5",
+      "runtime": "107 мин",
+      "card": "cards/bbc24f78679d0168b5bc3806806604097d8ba2e50c781990364aed2df05f8e5a.json",
+      "sha256": "bbc24f78679d0168b5bc3806806604097d8ba2e50c781990364aed2df05f8e5a",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt1596343",
+      "ids": [
+        "tt1596343"
+      ],
+      "imdbId": "tt1596343",
+      "name": "Форсаж 5",
+      "type": "movie",
+      "year": "2011",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/71e1533eb7bfed706eca37fd9d545a656e666b1613b5c5c6c1485eaf5f880994.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/87047ef05341c402a9aaac6b198350c35e792151e15da5d49c1f8511ef5cb3c4.jpg",
+      "description": "Скрываясь в Рио-де-Жанейро, Дом и Брайан собирают команду для дерзкого ограбления. За ними уже охотятся и местный криминальный босс, и федеральный агент Люк Хоббс.",
+      "originalName": "Fast Five",
+      "aliases": [
+        "Форсаж 5",
+        "Fast Five",
+        "Fast & Furious 5"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": "7.3",
+      "runtime": "131 мин",
+      "card": "cards/e1b43ea2a278464746b6491739334eb1c3f6197a696178b2d0f5a7f03005aab2.json",
+      "sha256": "e1b43ea2a278464746b6491739334eb1c3f6197a696178b2d0f5a7f03005aab2",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt1905041",
+      "ids": [
+        "tt1905041"
+      ],
+      "imdbId": "tt1905041",
+      "name": "Форсаж 6",
+      "type": "movie",
+      "year": "2013",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2244eed84e0e2110dedd140b7a29304175e09511539dff1ada554882fb61a043.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/418db9cd55953d922f229c6fab790c52ec2a0e2deb2acc947719785975781c08.jpg",
+      "description": "Хоббс предлагает команде Торетто помилование в обмен на помощь в поимке банды Оуэна Шоу. На снимках среди его гонщиков Дом узнаёт Летти, которую считал погибшей.",
+      "originalName": "Fast & Furious 6",
+      "aliases": [
+        "Форсаж 6",
+        "Fast & Furious 6",
+        "Furious 6"
+      ],
+      "genres": [
+        "Боевик",
+        "Триллер"
+      ],
+      "imdbRating": "7.0",
+      "runtime": "130 мин",
+      "card": "cards/ab8a57b4810a5dfb164c5e8ec49a84ff91f91e871c1d1ac3dea28599fae4f2a8.json",
+      "sha256": "ab8a57b4810a5dfb164c5e8ec49a84ff91f91e871c1d1ac3dea28599fae4f2a8",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt2820852",
+      "ids": [
+        "tt2820852"
+      ],
+      "imdbId": "tt2820852",
+      "name": "Форсаж 7",
+      "type": "movie",
+      "year": "2015",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/eb503a95643d514570cf13b701db0099748c8d14f0061c5c65126cd4811f13ef.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/91ca25cf6c9ebe5271a81f9fbd6768b19db85a424a4bf41548175b6ebcc011d6.jpg",
+      "description": "Деккард Шоу преследует команду Торетто, чтобы отомстить за брата. В поисках способа выследить Шоу гонщики берутся за спасение создательницы мощной программы слежения.",
+      "originalName": "Furious 7",
+      "aliases": [
+        "Форсаж 7",
+        "Furious 7",
+        "Furious Seven"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Триллер"
+      ],
+      "imdbRating": "7.1",
+      "runtime": "138 мин",
+      "card": "cards/d13040179ff2a5dd01b0b212ef7b53939c2ae5f6710cf04f226de9dfd6a53a77.json",
+      "sha256": "d13040179ff2a5dd01b0b212ef7b53939c2ae5f6710cf04f226de9dfd6a53a77",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt4630562",
+      "ids": [
+        "tt4630562"
+      ],
+      "imdbId": "tt4630562",
+      "name": "Форсаж 8",
+      "type": "movie",
+      "year": "2017",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/e7692cb4a986eec952ba4967de8a8bd45623f991a0e01a6a9943e7adc5f3c5af.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/94e3d8cfa8080f941e94efbf445165b2067c1660b36774fd80221303c3261e74.jpg",
+      "description": "Загадочная Сайфер заставляет Доминика пойти против своей команды. Летти, Хоббсу и их друзьям приходится объединиться со старым врагом и выяснить, что скрывает Дом.",
+      "originalName": "The Fate of the Furious",
+      "aliases": [
+        "Форсаж 8",
+        "The Fate of the Furious",
+        "Fast & Furious 8"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": "6.6",
+      "runtime": "136 мин",
+      "card": "cards/37c06edaae11f527b1383534cbe6afbed75552c69029cd2fcee3a14177100cc3.json",
+      "sha256": "37c06edaae11f527b1383534cbe6afbed75552c69029cd2fcee3a14177100cc3",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt5433138",
+      "ids": [
+        "tt5433138"
+      ],
+      "imdbId": "tt5433138",
+      "name": "Форсаж 9",
+      "type": "movie",
+      "year": "2021",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/b8f4f161bf30dbe1e2260c4cbf7927bdfe37d9101653b25d66d53b97f5bb6271.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/198099f622bbe3d49179254cd5488da5eca8e4ab2d60049f371a31e641d334db.jpg",
+      "description": "Мирную жизнь Дома и Летти прерывает сигнал бедствия. На следу опасной технологии команда встречает человека, с которым Дом не виделся много лет, — его младшего брата Джейкоба.",
+      "originalName": "F9: The Fast Saga",
+      "aliases": [
+        "Форсаж 9",
+        "F9: The Fast Saga",
+        "F9",
+        "Fast & Furious 9"
+      ],
+      "genres": [
+        "Боевик",
+        "Криминал",
+        "Триллер"
+      ],
+      "imdbRating": "5.2",
+      "runtime": "143 мин",
+      "card": "cards/55800237cba7a5140154190b01b2187353b4f84562d5542e0228470288a96f40.json",
+      "sha256": "55800237cba7a5140154190b01b2187353b4f84562d5542e0228470288a96f40",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt5433140",
+      "ids": [
+        "tt5433140"
+      ],
+      "imdbId": "tt5433140",
+      "name": "Форсаж 10",
+      "type": "movie",
+      "year": "2023",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7e24e6558531bb857f7350d5843b211b47c7230b36c7b8ca0c0b6ddea9e33195.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9d1c896a12531a65759c88193dce3a68c6cccfb098ea875c83d2c7e0c488271e.jpg",
+      "description": "Данте Рейес годами готовил месть за ограбление в Рио. Теперь он разлучает Доминика с командой и превращает близких Торетто в мишени.",
+      "originalName": "Fast X",
+      "aliases": [
+        "Форсаж 10",
+        "Fast X",
+        "Форсаж X",
+        "Fast & Furious 10"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Криминал"
+      ],
+      "imdbRating": "5.7",
+      "runtime": "142 мин",
+      "card": "cards/c0f2e08c16aa74b7b551ece1cdafd9196c4656a75f55667f6150aace507c3df5.json",
+      "sha256": "c0f2e08c16aa74b7b551ece1cdafd9196c4656a75f55667f6150aace507c3df5",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt6806448",
+      "ids": [
+        "tt6806448"
+      ],
+      "imdbId": "tt6806448",
+      "name": "Форсаж: Хоббс и Шоу",
+      "type": "movie",
+      "year": "2019",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/b4971808c8d37ad7f190148d0df537c70a2aa04c460d2d58ceeb5f99adb6fc46.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9ecd6bcc1b1826d6d69efbcf93edc105b7d5eb8d77e68f77e0b580bbe6948b9e.jpg",
+      "description": "Агент Люк Хоббс и бывший оперативник Деккард Шоу терпеть друг друга не могут. Ради спасения сестры Шоу им придётся действовать сообща против наёмника с необычайной силой.",
+      "originalName": "Fast & Furious Presents: Hobbs & Shaw",
+      "aliases": [
+        "Форсаж: Хоббс и Шоу",
+        "Fast & Furious Presents: Hobbs & Shaw",
+        "Хоббс и Шоу",
+        "Hobbs & Shaw"
+      ],
+      "genres": [
+        "Боевик",
+        "Приключения",
+        "Комедия"
+      ],
+      "imdbRating": "6.4",
+      "runtime": "137 мин",
+      "card": "cards/54a8906eacb12fa8657de177dff8fe920cae2411d1677b9675bd0ebc263ff58e.json",
+      "sha256": "54a8906eacb12fa8657de177dff8fe920cae2411d1677b9675bd0ebc263ff58e",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt0116754",
       "ids": [

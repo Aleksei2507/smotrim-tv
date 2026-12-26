@@ -1,0 +1,91 @@
+{
+  "id": "tt1013752",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/3c7a1d828ee79e7eb6d9c885445c9bc57ee328e06321ac4d4bcefc3ea660c73f.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/be9f78ce7c898ca2dd382ba6b3a475f08e40c6bfce2c3cc8d773228211fd6df6.jpg",
+  "genres": [
+    "Боевик",
+    "Триллер"
+  ],
+  "runtime": "107 мин",
+  "imdbRating": "6.5",
+  "releaseInfo": "2009",
+  "trailers": [
+    {
+      "source": "ne5E7hOQqn0",
+      "type": "Trailer"
+    },
+    {
+      "source": "7GNg6rAg4hg",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Форсаж 4",
+  "origin": "other",
+  "year": "2009",
+  "aliases": [
+    "Форсаж 4",
+    "Fast & Furious",
+    "Fast and Furious 4"
+  ],
+  "description": "Трагедия вынуждает Доминика Торетто вернуться в Лос-Анджелес. Там его путь вновь пересекается с Брайаном О’Коннером, который выслеживает главу наркокартеля.",
+  "cast": [
+    "Vin Diesel",
+    "Paul Walker",
+    "Michelle Rodriguez"
+  ],
+  "director": [
+    "Justin Lin"
+  ],
+  "imdbId": "tt1013752",
+  "ids": [
+    "tt1013752"
+  ],
+  "originalName": "Fast & Furious",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-26T13:33:08Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt1013752.json"
+  ],
+  "sources": [
+    {
+      "title": "Форсаж 4 / Fast & Furious (Джастин Лин / Justin Lin) [2009, США, боевик, триллер, драма, криминал, WEB-DL 1080p] [Open Matte] Dub + 2x AVO + VO + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:B619487727E87426D546B1A13CA9FD228E875397&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 12519829667,
+      "size": "11.66 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 4 / Fast & Furious (Джастин Лин / Justin Lin) [2009, США, боевик, триллер, драма, криминал, WEB-DL 1080p] [Open Matte] Dub + 2x AVO + VO + Sub Rus, Eng + Original Eng"
+    },
+    {
+      "title": "Форсаж 4 / Fast & Furious (Джастин Лин / Justin Lin) [2009, США, боевик, триллер, драма, криминал, UHD BDRemux 2160p, HDR10] Dub + 2x AVO + VO + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:D5BD6FC6F05D6A13337CA8E34730F305F70E71A2&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 62470299320,
+      "size": "58.18 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 4 / Fast & Furious (Джастин Лин / Justin Lin) [2009, США, боевик, триллер, драма, криминал, UHD BDRemux 2160p, HDR10] Dub + 2x AVO + VO + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Форсаж 4 / Fast & Furious (Джастин Лин / Justin Lin) [2009, США, боевик, триллер, драма, криминал, WEB-DLRip-AVC] [Open Matte] Dub + 2x AVO (Гаврилов, Немахов) + Sub Rus Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:22564F9E1304C9DDDF0F145FF5DF83707DE170A5&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "480p",
+      "source": "JacRed · rutracker",
+      "bytes": 3070901616,
+      "size": "2.86 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 4 / Fast & Furious (Джастин Лин / Justin Lin) [2009, США, боевик, триллер, драма, криминал, WEB-DLRip-AVC] [Open Matte] Dub + 2x AVO (Гаврилов, Немахов) + Sub Rus Eng + Original Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-26T13:33:08Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt1013752/img",
+    "background": "https://images.metahub.space/background/medium/tt1013752/img"
+  }
+}
