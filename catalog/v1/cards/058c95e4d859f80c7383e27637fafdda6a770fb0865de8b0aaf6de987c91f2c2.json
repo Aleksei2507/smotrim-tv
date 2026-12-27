@@ -1,0 +1,403 @@
+{
+  "id": "tt33055231",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/26eb69d7737c60b89bea9798970a7672599dcb745d2fa4285ffd488141f8490c.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1d76a4fa00ef9134bf042b4305036df66343c3f67bc8991ab92ed5c0cf02199b.jpg",
+  "genres": [
+    "Комедия"
+  ],
+  "imdbRating": "5.1",
+  "releaseInfo": "2024–",
+  "trailers": [],
+  "name": "Красная Поляна",
+  "description": "Обаятельная светская авантюристка Саша сбегает из Москвы в Красную Поляну, где её манит соседство моря и гор, пальм и снегов, амбициозных мажоров и безбашенных экстремалов. В попытке обустроиться на новом месте и поживиться на расслабленных отпускниках она тут же попадает в лапы начальника службы безопасности курорта — Михалыча. \nЧтобы сохранить свободу, Саша вынуждена подружиться с персоналом отеля и казино и, став одной из них, вычислить коварных шантажистов, которые заставляют управляющего плясать под свою дудку. Она сбежала от одних проблем, чтобы нарваться на ещё большие и в итоге сделать главный выбор своей жизни: свобода и финансовая независимость или любовь и друзья, которых у неё никогда не было.",
+  "aliases": [
+    "Красная Поляна",
+    "Krasnaya Polyana"
+  ],
+  "kpId": 6064901,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt33055231.json",
+    "https://www.kinopoisk.ru/film/6064901/"
+  ],
+  "year": "2024",
+  "imdbId": "tt33055231",
+  "ids": [
+    "tt33055231"
+  ],
+  "originalName": "Krasnaya Polyana",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-27T06:25:34Z",
+  "videos": [
+    {
+      "id": "tt33055231:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "Аферистка Саша скрывается от проблем в Красной Поляне. Начальник службы безопасности Михалыч предлагает ей работу под прикрытием.",
+      "released": "2024-12-28"
+    },
+    {
+      "id": "tt33055231:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "Предприимчивый Золотарев устраивает вечеринку и вдруг теряет контроль над собой. Бармен Макс зовет Сашу покататься на сноуборде.",
+      "released": "2024-12-28"
+    },
+    {
+      "id": "tt33055231:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "Генерал Россомахин идет по следу Саши. Девушка не может найти общий язык с горничной Аней и решает добиться ее увольнения.",
+      "released": "2024-12-28"
+    },
+    {
+      "id": "tt33055231:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "Михалыч поручает Саше сблизиться с парнем Рубахой. Макс придумывает нелегальный способ заработать и берет аферистку в долю.",
+      "released": "2024-12-28"
+    },
+    {
+      "id": "tt33055231:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "Саша пытается устроить личную жизнь Михалыча. Макс следит за постоялицей отеля, которая подозрительно часто выигрывает в казино.",
+      "released": "2024-12-28"
+    },
+    {
+      "id": "tt33055231:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "Коллеги проводят спасательную операцию, чтобы отвлечь полицейских, разыскивающих Сашу. Девушка прячется в номере ВИП-гостя.",
+      "released": "2025-01-25"
+    },
+    {
+      "id": "tt33055231:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "Макс с командой готовится украсть контейнер с контрабандным вином. Он узнает, что Саша втайне от него работает на Михалыча.",
+      "released": "2025-01-25"
+    },
+    {
+      "id": "tt33055231:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "Друзья хотят наказать директора благотворительного фонда, шикующего на пожертвования. Михалыч ищет пропавшую даму сердца Татьяну.",
+      "released": "2025-01-25"
+    },
+    {
+      "id": "tt33055231:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "Саша шантажирует управляющего отелем Георгия, чтобы он помог обмануть Золотарева. Михалыч задерживает Макса.",
+      "released": "2025-01-25"
+    },
+    {
+      "id": "tt33055231:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "Саша придумывает, как забрать деньги у Золотарева. Ее напарники понимают, что девушка скрывала от них важную часть плана.",
+      "released": "2025-01-25"
+    },
+    {
+      "id": "tt33055231:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": ""
+    },
+    {
+      "id": "tt33055231:2:10",
+      "season": 2,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": ""
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Красная Поляна [S01] (2024) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:94ff1cc0911e38f4bc43c2c1ae2a0d09f0627ce4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 15021648117,
+      "size": "13.99 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна [S01] (2024) WEBRip 1080p"
+    },
+    {
+      "title": "Красная Поляна [ S01] (2024) WEBRip 1080p от ExKinoRay",
+      "magnet": "magnet:?xt=urn:btih:04efd9f67b08670942e430e831ec249495f06a58&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 15032385536,
+      "size": "14.00 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна [ S01] (2024) WEBRip 1080p от ExKinoRay"
+    },
+    {
+      "title": "Красная Поляна [01x01-05 из 10] (2024) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:67b83558f119a680618ac302786b9ea9bc024e88&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 7483980513,
+      "size": "6.97 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна [01x01-05 из 10] (2024) WEBRip 1080p"
+    },
+    {
+      "title": "Красная Поляна [01x01-05 из 10] (2024) WEBRip 1080p от ExKinoRay",
+      "magnet": "magnet:?xt=urn:btih:12df5014ecca1a30fac6fd15aba6bbda5e9d097d&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 7483980513,
+      "size": "6.97 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна [01x01-05 из 10] (2024) WEBRip 1080p от ExKinoRay"
+    },
+    {
+      "title": "Красная Поляна (1 сезон: 1-10 серии из 10) / 2024 / РУ, СТ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:654063F96083D955EEF8C93BFD4F121464CC8DDD",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 15032385536,
+      "size": "14.00 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна (1 сезон: 1-10 серии из 10) / 2024 / РУ, СТ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Красная Поляна (1 сезон) [+10 серия] [Оригинал] [1080p]",
+      "magnet": "magnet:?xt=urn:btih:0403C446D9AFEB0E98562F692DD24F94C0173BA3&xl=16574702872&dn=Krasnaya.Polyana.S01.2024.WEB-DL.1080p.torrent&tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce&tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · ultradox",
+      "bytes": 16578573762,
+      "size": "15.44 GB",
+      "episode": 0,
+      "episodeFrom": 10,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна (1 сезон) [+10 серия] [Оригинал] [1080p]"
+    },
+    {
+      "title": "Красная Поляна / Сезон: 1 / Серии: 1-10 из 10 (Роман Прыгунов) [2024, комедия, SDR, WEBRip 2160p] + Sub (Rus)",
+      "magnet": "magnet:?xt=urn:btih:91153B5EAD2D08B18CC06E5C0262A968D6010A54&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 25275882536,
+      "size": "23.54 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна / Сезон: 1 / Серии: 1-10 из 10 (Роман Прыгунов) [2024, комедия, SDR, WEBRip 2160p] + Sub (Rus)"
+    },
+    {
+      "title": "Красная поляна (1 сезон: 1-10 серии из 10) / 2024 / РУ, СТ / 4K, HEVC, SDR / WEB-DL (2160p)",
+      "magnet": "magnet:?xt=urn:btih:6AF8D9D8BED170F6524BFE8CBABFAFB9E6BD4EE8",
+      "quality": "4K",
+      "source": "JacRed · kinozal",
+      "bytes": 26521423052,
+      "size": "24.70 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная поляна (1 сезон: 1-10 серии из 10) / 2024 / РУ, СТ / 4K, HEVC, SDR / WEB-DL (2160p)"
+    },
+    {
+      "title": "Красная Поляна [S01] (2024) WEBRip 720p от ExKinoRay",
+      "magnet": "magnet:?xt=urn:btih:e4ac8a60cc301e8462816f5a85a969f9ae20fa0e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 9062380994,
+      "size": "8.44 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна [S01] (2024) WEBRip 720p от ExKinoRay"
+    },
+    {
+      "title": "Красная Поляна [01x01-05 из 10] (2024) WEBRip 720p от ExKinoRay",
+      "magnet": "magnet:?xt=urn:btih:7a6029c34dba790891a1ffc07cfcafbc4ebf5514&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 4821100789,
+      "size": "4.49 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 5,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна [01x01-05 из 10] (2024) WEBRip 720p от ExKinoRay"
+    },
+    {
+      "title": "Красная Поляна (1 сезон: 1-10 серии из 10) / 2024 / РУ, СТ / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:D8C48E923E2BC10CAD920A3F4E1B7F8CBEACCDAC",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 9062380994,
+      "size": "8.44 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна (1 сезон: 1-10 серии из 10) / 2024 / РУ, СТ / WEB-DL (720p)"
+    },
+    {
+      "title": "Красная Поляна / Сезон: 2 / Серии: 1-10 из 10 (Роман Прыгунов) [2026, Россия, комедия, приключения, WEBRip 1080p] + Sub (Rus)",
+      "magnet": "magnet:?xt=urn:btih:62108E39883622BBEE960D2123D00526BD5D386B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 8224862371,
+      "size": "7.66 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна / Сезон: 2 / Серии: 1-10 из 10 (Роман Прыгунов) [2026, Россия, комедия, приключения, WEBRip 1080p] + Sub (Rus)"
+    },
+    {
+      "title": "Красная Поляна / Сезон: 2 / Серии: 1-10 из 10 (Роман Прыгунов) [2026, Россия, комедия, приключения, SDR, WEBRip 2160p] + Sub (Rus)",
+      "magnet": "magnet:?xt=urn:btih:D9B7C0451468AA8DDBA1DABE1936902B78690E01&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 17813376860,
+      "size": "16.59 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Красная Поляна / Сезон: 2 / Серии: 1-10 из 10 (Роман Прыгунов) [2026, Россия, комедия, приключения, SDR, WEBRip 2160p] + Sub (Rus)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-27T06:24:43Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt33055231/img",
+    "background": "https://live.metahub.space/background/medium/tt33055231/img"
+  }
+}

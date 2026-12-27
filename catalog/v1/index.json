@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798349999,
-  "updatedAt": "2026-12-27T05:37:59Z",
+  "revision": 1798352736,
+  "updatedAt": "2026-12-27T06:25:34Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,93 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt33055231",
+      "ids": [
+        "tt33055231"
+      ],
+      "imdbId": "tt33055231",
+      "name": "Красная Поляна",
+      "type": "series",
+      "year": "2024",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/26eb69d7737c60b89bea9798970a7672599dcb745d2fa4285ffd488141f8490c.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/1d76a4fa00ef9134bf042b4305036df66343c3f67bc8991ab92ed5c0cf02199b.jpg",
+      "description": "Обаятельная светская авантюристка Саша сбегает из Москвы в Красную Поляну, где её манит соседство моря и гор, пальм и снегов, амбициозных мажоров и безбашенных экстремалов. В попытке обустроиться на новом месте и поживиться на расслабленных отпускниках она тут же попадает в лапы начальника службы…",
+      "originalName": "Krasnaya Polyana",
+      "aliases": [
+        "Красная Поляна",
+        "Krasnaya Polyana"
+      ],
+      "genres": [
+        "Комедия"
+      ],
+      "imdbRating": "5.1",
+      "card": "cards/058c95e4d859f80c7383e27637fafdda6a770fb0865de8b0aaf6de987c91f2c2.json",
+      "sha256": "058c95e4d859f80c7383e27637fafdda6a770fb0865de8b0aaf6de987c91f2c2",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt2861424",
+      "ids": [
+        "tt2861424"
+      ],
+      "imdbId": "tt2861424",
+      "name": "Рик и Морти",
+      "type": "series",
+      "year": "2013",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/685053ef55d78c430395bc5fd94d3cf038c30b72fae05ce406d53d87f4bfafe8.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/10b69fd2e672c207bce3211d070fca11393207769dfd2927d35fd813b0793375.jpg",
+      "description": "В центре сюжета - школьник по имени Морти и его дедушка Рик. Морти - самый обычный мальчик, который ничем не отличается от своих сверстников. А вот его дедуля занимается необычными научными исследованиями и зачастую полностью неадекватен. Он может в любое время дня и ночи схватить внука и отправи…",
+      "originalName": "Rick and Morty",
+      "aliases": [
+        "Рик и Морти",
+        "Rick and Morty"
+      ],
+      "genres": [
+        "Мультфильм",
+        "Приключения",
+        "Комедия"
+      ],
+      "imdbRating": "9.0",
+      "runtime": "22 мин",
+      "card": "cards/6f4728c82916500d6d8fa7fd2a08f417485c4458870ea2e67448a519ab6b074d.json",
+      "sha256": "6f4728c82916500d6d8fa7fd2a08f417485c4458870ea2e67448a519ab6b074d",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt38773219",
+      "ids": [
+        "tt38773219"
+      ],
+      "imdbId": "tt38773219",
+      "name": "Скрудж",
+      "type": "movie",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/418bca01727c31b4b54c7d60453d41a04a81c2b66d027daae225a7ba741bc893.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fbce1707cb6b0af34e548ba1c0430fe3d461ecbe51c51003a278208b3acfb772.jpg",
+      "description": "Эбенезер Скрудж сталкивается с видениями своего прошлого, настоящего и будущего, стремясь обрести шанс на искупление.",
+      "originalName": "Ebenezer",
+      "aliases": [
+        "Скрудж",
+        "Ebenezer"
+      ],
+      "genres": [
+        "Приключения",
+        "Комедия",
+        "Драма"
+      ],
+      "imdbRating": "7.2",
+      "runtime": "115 мин",
+      "card": "cards/ee9215d8c345cbad42f481fac0e31b54a7cf283c8ada7111a0d623794aa3855b.json",
+      "sha256": "ee9215d8c345cbad42f481fac0e31b54a7cf283c8ada7111a0d623794aa3855b",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt0232500",
       "ids": [
@@ -37,8 +124,8 @@
       ],
       "imdbRating": "6.8",
       "runtime": "106 мин",
-      "card": "cards/25f86077844728cfe4dad1af6a94dee4f64384108957ea51b3699a5f2125a535.json",
-      "sha256": "25f86077844728cfe4dad1af6a94dee4f64384108957ea51b3699a5f2125a535",
+      "card": "cards/94417eb2041a8a918d45de367ee294d8b20ed9a44deda0eb55766be5ba498b3a.json",
+      "sha256": "94417eb2041a8a918d45de367ee294d8b20ed9a44deda0eb55766be5ba498b3a",
       "localized": true,
       "provider": "github"
     },
@@ -193,8 +280,8 @@
       ],
       "imdbRating": "7.0",
       "runtime": "130 мин",
-      "card": "cards/ab8a57b4810a5dfb164c5e8ec49a84ff91f91e871c1d1ac3dea28599fae4f2a8.json",
-      "sha256": "ab8a57b4810a5dfb164c5e8ec49a84ff91f91e871c1d1ac3dea28599fae4f2a8",
+      "card": "cards/10f644ca3001557c2097665d3bc81d8fd1471c276829321c07cc0f97fa5807e5.json",
+      "sha256": "10f644ca3001557c2097665d3bc81d8fd1471c276829321c07cc0f97fa5807e5",
       "localized": true,
       "provider": "github"
     },

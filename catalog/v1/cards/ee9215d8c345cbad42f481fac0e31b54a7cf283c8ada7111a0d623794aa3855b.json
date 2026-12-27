@@ -1,0 +1,79 @@
+{
+  "id": "tt38773219",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/418bca01727c31b4b54c7d60453d41a04a81c2b66d027daae225a7ba741bc893.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fbce1707cb6b0af34e548ba1c0430fe3d461ecbe51c51003a278208b3acfb772.jpg",
+  "genres": [
+    "Приключения",
+    "Комедия",
+    "Драма"
+  ],
+  "runtime": "115 мин",
+  "imdbRating": "7.2",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "D-n-lqKVr78",
+      "type": "Trailer"
+    },
+    {
+      "source": "l_Ozo1xUgbU",
+      "type": "Trailer"
+    },
+    {
+      "source": "A7lyvgnDuDE",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Скрудж",
+  "description": "Эбенезер Скрудж сталкивается с видениями своего прошлого, настоящего и будущего, стремясь обрести шанс на искупление.",
+  "aliases": [
+    "Скрудж",
+    "Ebenezer"
+  ],
+  "kpId": 9834156,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt38773219.json",
+    "https://www.kinopoisk.ru/film/9834156/"
+  ],
+  "year": "2026",
+  "imdbId": "tt38773219",
+  "ids": [
+    "tt38773219"
+  ],
+  "originalName": "Ebenezer",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-27T06:25:34Z",
+  "sources": [
+    {
+      "title": "Скрудж / Ebenezer (2026) WEBRip 1080p | D, Р | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:7739f52612d828fdeebfc18bba3f55fb1552115c&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 5454608465,
+      "size": "5.08 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Скрудж / Ebenezer (2026) WEBRip 1080p | D, Р | HDrezka Studio"
+    },
+    {
+      "title": "Скрудж / Ebenezer (2026) WEBRip [H.264/1080p] [MVO]",
+      "magnet": "magnet:?xt=urn:btih:37CE8B3FB8686587BAB6EE06A7C0DAE5905EEAF2",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 5282809774,
+      "size": "4.92 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Скрудж / Ebenezer (2026) WEBRip [H.264/1080p] [MVO]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-27T06:24:43Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt38773219/img",
+    "background": "https://images.metahub.space/background/medium/tt38773219/img"
+  }
+}

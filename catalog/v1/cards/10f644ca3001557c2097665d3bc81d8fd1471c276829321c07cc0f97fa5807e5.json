@@ -1,0 +1,106 @@
+{
+  "id": "tt1905041",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2244eed84e0e2110dedd140b7a29304175e09511539dff1ada554882fb61a043.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/418db9cd55953d922f229c6fab790c52ec2a0e2deb2acc947719785975781c08.jpg",
+  "genres": [
+    "Боевик",
+    "Триллер"
+  ],
+  "runtime": "130 мин",
+  "imdbRating": "7.0",
+  "releaseInfo": "2013",
+  "trailers": [
+    {
+      "source": "-1ysq_lKovg",
+      "type": "Trailer"
+    },
+    {
+      "source": "C_puVuHoR6o",
+      "type": "Trailer"
+    },
+    {
+      "source": "z7zl_t48CMc",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Форсаж 6",
+  "origin": "other",
+  "year": "2013",
+  "aliases": [
+    "Форсаж 6",
+    "Fast & Furious 6",
+    "Furious 6"
+  ],
+  "description": "Хоббс предлагает команде Торетто помилование в обмен на помощь в поимке банды Оуэна Шоу. На снимках среди его гонщиков Дом узнаёт Летти, которую считал погибшей.",
+  "cast": [
+    "Vin Diesel",
+    "Paul Walker",
+    "Dwayne Johnson"
+  ],
+  "director": [
+    "Justin Lin"
+  ],
+  "imdbId": "tt1905041",
+  "ids": [
+    "tt1905041"
+  ],
+  "originalName": "Fast & Furious 6",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-27T06:24:43Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt1905041.json"
+  ],
+  "sources": [
+    {
+      "title": "Форсаж 6 / Fast & Furious 6 (Джастин Лин / Justin Lin) [2013, США, боевик, триллер, драма, криминал, BDRip 1080p] [Extended Cut] Dub + AVO (Володарский) + Original Eng + Sub Rus, Ukr, Eng",
+      "magnet": "magnet:?xt=urn:btih:7850B87A0C3857B6F143CE46F1D07058B448EB0C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 17952963297,
+      "size": "16.72 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 6 / Fast & Furious 6 (Джастин Лин / Justin Lin) [2013, США, боевик, триллер, драма, криминал, BDRip 1080p] [Extended Cut] Dub + AVO (Володарский) + Original Eng + Sub Rus, Ukr, Eng"
+    },
+    {
+      "title": "Форсаж 6 / Furious 6 (Джастин Лин / Justin Lin) [2013, США, боевик, триллер, драма, криминал, Blu-ray disc 1080p] [Theatrical & Extended Cut] [EUR] Dub + Original Eng + Comment Eng + Sub 2x Rus (full, forced), 2x Eng (full, comment)",
+      "magnet": "magnet:?xt=urn:btih:0FA8FEB4D7852710B815FB457F76091F4180D23C&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 48801565900,
+      "size": "45.45 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 6 / Furious 6 (Джастин Лин / Justin Lin) [2013, США, боевик, триллер, драма, криминал, Blu-ray disc 1080p] [Theatrical & Extended Cut] [EUR] Dub + Original Eng + Comment Eng + Sub 2x Rus (full, forced), 2x Eng (full, comment)"
+    },
+    {
+      "title": "Форсаж 6 / Fast & Furious 6 (Джастин Лин / Justin Lin) [2013, США, боевик, триллер, драма, криминал, UHD BDRemux 2160p, HDR10] [Extended Cut] Dub + 2x AVO + VO + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:D96B120EA63DE9459564C9BD5CD2C9A415730EFD&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 59775207342,
+      "size": "55.67 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 6 / Fast & Furious 6 (Джастин Лин / Justin Lin) [2013, США, боевик, триллер, драма, криминал, UHD BDRemux 2160p, HDR10] [Extended Cut] Dub + 2x AVO + VO + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Форсаж 6 / Furious 6 (Джастин Лин / Justin Lin) [2013, США, боевик, триллер, криминал, WEB-DLRip] [Open Matte] DVO (Go3 Films)",
+      "magnet": "magnet:?xt=urn:btih:8E1A0CEB8FA4E84D89DF5FEE6B7754A95EFF04BC&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "480p",
+      "source": "JacRed · rutracker",
+      "bytes": 1567663063,
+      "size": "1.46 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 6 / Furious 6 (Джастин Лин / Justin Lin) [2013, США, боевик, триллер, криминал, WEB-DLRip] [Open Matte] DVO (Go3 Films)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-27T06:24:43Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt1905041/img",
+    "background": "https://images.metahub.space/background/medium/tt1905041/img"
+  }
+}
