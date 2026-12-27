@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798311184,
-  "updatedAt": "2026-12-26T18:50:09Z",
+  "revision": 1798349999,
+  "updatedAt": "2026-12-27T05:37:59Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -1842,8 +1842,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "46 мин",
-      "card": "cards/0f7a5ff536a635df40285220144eb4328d0a9f1e0d28b173e12f9ad3870827cf.json",
-      "sha256": "0f7a5ff536a635df40285220144eb4328d0a9f1e0d28b173e12f9ad3870827cf",
+      "card": "cards/673cc4d8f8f17f5abe7e1c0f216082e0cb95edd00fd9df69d4fb14e9dd46f68d.json",
+      "sha256": "673cc4d8f8f17f5abe7e1c0f216082e0cb95edd00fd9df69d4fb14e9dd46f68d",
       "localized": true,
       "provider": "github"
     },
@@ -3684,8 +3684,8 @@
       ],
       "imdbRating": "7.9",
       "runtime": "54 мин",
-      "card": "cards/ba034547d4a522100160d5f985c1e3742b1df0d7d0ba71dc0486312bd1c46bfa.json",
-      "sha256": "ba034547d4a522100160d5f985c1e3742b1df0d7d0ba71dc0486312bd1c46bfa",
+      "card": "cards/9332630f9634b24d4426bfe58443751b564074974c8c228cf65a6b9cf242bd6f.json",
+      "sha256": "9332630f9634b24d4426bfe58443751b564074974c8c228cf65a6b9cf242bd6f",
       "localized": true,
       "provider": "github"
     },
