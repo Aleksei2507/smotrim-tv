@@ -1,0 +1,122 @@
+{
+  "id": "tt2820852",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/eb503a95643d514570cf13b701db0099748c8d14f0061c5c65126cd4811f13ef.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/91ca25cf6c9ebe5271a81f9fbd6768b19db85a424a4bf41548175b6ebcc011d6.jpg",
+  "genres": [
+    "Боевик",
+    "Приключения",
+    "Триллер"
+  ],
+  "runtime": "138 мин",
+  "imdbRating": "7.1",
+  "releaseInfo": "2015",
+  "trailers": [
+    {
+      "source": "B3Ms2yFvus0",
+      "type": "Trailer"
+    },
+    {
+      "source": "yISKeT6sDOg",
+      "type": "Trailer"
+    },
+    {
+      "source": "4vYQby_hDDU",
+      "type": "Trailer"
+    },
+    {
+      "source": "Skpu5HaVkOc",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Форсаж 7",
+  "origin": "other",
+  "year": "2015",
+  "aliases": [
+    "Форсаж 7",
+    "Furious 7",
+    "Furious Seven"
+  ],
+  "description": "Деккард Шоу преследует команду Торетто, чтобы отомстить за брата. В поисках способа выследить Шоу гонщики берутся за спасение создательницы мощной программы слежения.",
+  "cast": [
+    "Vin Diesel",
+    "Paul Walker",
+    "Dwayne Johnson"
+  ],
+  "director": [
+    "James Wan"
+  ],
+  "imdbId": "tt2820852",
+  "ids": [
+    "tt2820852"
+  ],
+  "originalName": "Furious 7",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-28T07:18:24Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt2820852.json"
+  ],
+  "sources": [
+    {
+      "title": "Форсаж 7 / Furious Seven (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, WEB-DL 1080p] [Open Matte / Theatrical Cut] 2х Dub (Rus, Ukr) + VO (Матвеев) + Sub (Rus, Ukr, Eng) + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:499458AECB1FE005C78BAB7860E4FA10A4EEB212&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 10039486054,
+      "size": "9.35 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 7 / Furious Seven (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, WEB-DL 1080p] [Open Matte / Theatrical Cut] 2х Dub (Rus, Ukr) + VO (Матвеев) + Sub (Rus, Ukr, Eng) + Original Eng"
+    },
+    {
+      "title": "Форсаж 7 / Furious Seven / Furious 7 (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, BDRemux 1080p] [Extended Cut] Dub (BD CEE) + 2x AVO (Володарский, Живов) + Sub Rus, Eng + Original Eng",
+      "magnet": "magnet:?xt=urn:btih:13CBF3D41D36E1F77E03899FCEC01F01D1553090&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 39814346833,
+      "size": "37.08 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 7 / Furious Seven / Furious 7 (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, BDRemux 1080p] [Extended Cut] Dub (BD CEE) + 2x AVO (Володарский, Живов) + Sub Rus, Eng + Original Eng"
+    },
+    {
+      "title": "Форсаж 7 / Furious Seven / Furious 7 (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, UHD BDRemux 2160p, HDR10] [Extended Cut] Dub + 2x AVO + 2x VO + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:B5AD2E193F8945BF8F19FDEDF312865ED526396F&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 73605002035,
+      "size": "68.55 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 7 / Furious Seven / Furious 7 (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, UHD BDRemux 2160p, HDR10] [Extended Cut] Dub + 2x AVO + 2x VO + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Форсаж 7 / Furious Seven (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, BDRip 720p] [Extended Cut] Dub + 2х AVO (Живов, Володарский) + 2х VO (Матвеев, Есарев) + Original Eng + Sub Rus, Eng",
+      "magnet": "magnet:?xt=urn:btih:FC4C5C714388C8E13D605572C7FA309FE31CD559&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 8987219066,
+      "size": "8.37 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 7 / Furious Seven (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, BDRip 720p] [Extended Cut] Dub + 2х AVO (Живов, Володарский) + 2х VO (Матвеев, Есарев) + Original Eng + Sub Rus, Eng"
+    },
+    {
+      "title": "Форсаж 7 / Furious Seven (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, WEB-DLRip] [Open Matte] DVO (Go3 Films)",
+      "magnet": "magnet:?xt=urn:btih:88214EE944B2611D9AB3FDEC140F8D5CD474D9E8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "480p",
+      "source": "JacRed · rutracker",
+      "bytes": 1556925644,
+      "size": "1.45 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 7 / Furious Seven (Джеймс Ван / James Wan) [2015, США, боевик, триллер, криминал, WEB-DLRip] [Open Matte] DVO (Go3 Films)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-28T07:18:24Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt2820852/img",
+    "background": "https://images.metahub.space/background/medium/tt2820852/img"
+  }
+}

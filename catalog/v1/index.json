@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798438712,
-  "updatedAt": "2026-12-28T06:16:33Z",
+  "revision": 1798442365,
+  "updatedAt": "2026-12-28T07:18:24Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -25,15 +25,14 @@
       "description": "Обаятельная светская авантюристка Саша сбегает из Москвы в Красную Поляну, где её манит соседство моря и гор, пальм и снегов, амбициозных мажоров и безбашенных экстремалов. В попытке обустроиться на новом месте и поживиться на расслабленных отпускниках она тут же попадает в лапы начальника службы…",
       "originalName": "Krasnaya Polyana",
       "aliases": [
-        "Красная Поляна",
-        "Krasnaya Polyana"
+        "Красная Поляна"
       ],
       "genres": [
         "Комедия"
       ],
       "imdbRating": "5.1",
-      "card": "cards/30f734ecf2620f29103c91404b5fc3ee1fc0369cea9804d1ee4aefeebfc94101.json",
-      "sha256": "30f734ecf2620f29103c91404b5fc3ee1fc0369cea9804d1ee4aefeebfc94101",
+      "card": "cards/9a4fd2657807fd116cf68b8b9800edc9f48ef6195e7b36e412dbf163b383c758.json",
+      "sha256": "9a4fd2657807fd116cf68b8b9800edc9f48ef6195e7b36e412dbf163b383c758",
       "localized": true,
       "provider": "github"
     },
@@ -62,8 +61,8 @@
       ],
       "imdbRating": "9.0",
       "runtime": "22 мин",
-      "card": "cards/6f4728c82916500d6d8fa7fd2a08f417485c4458870ea2e67448a519ab6b074d.json",
-      "sha256": "6f4728c82916500d6d8fa7fd2a08f417485c4458870ea2e67448a519ab6b074d",
+      "card": "cards/57f2f3f96a2e1e6f2739ef4bcad8873329e6a5525d30034eeb389d5cecedffbc.json",
+      "sha256": "57f2f3f96a2e1e6f2739ef4bcad8873329e6a5525d30034eeb389d5cecedffbc",
       "localized": true,
       "provider": "github"
     },
@@ -92,8 +91,8 @@
       ],
       "imdbRating": "7.2",
       "runtime": "115 мин",
-      "card": "cards/ee9215d8c345cbad42f481fac0e31b54a7cf283c8ada7111a0d623794aa3855b.json",
-      "sha256": "ee9215d8c345cbad42f481fac0e31b54a7cf283c8ada7111a0d623794aa3855b",
+      "card": "cards/005cc3b01585b556cd8ed8bc268f651d3555fcccf3c248777363c0a5ec43532a.json",
+      "sha256": "005cc3b01585b556cd8ed8bc268f651d3555fcccf3c248777363c0a5ec43532a",
       "localized": true,
       "provider": "github"
     },
@@ -311,8 +310,8 @@
       ],
       "imdbRating": "7.1",
       "runtime": "138 мин",
-      "card": "cards/d13040179ff2a5dd01b0b212ef7b53939c2ae5f6710cf04f226de9dfd6a53a77.json",
-      "sha256": "d13040179ff2a5dd01b0b212ef7b53939c2ae5f6710cf04f226de9dfd6a53a77",
+      "card": "cards/038eb6b9a5c8c18e1589b79ab87d60faf53904d20e51d4cc9763cb7155476ceb.json",
+      "sha256": "038eb6b9a5c8c18e1589b79ab87d60faf53904d20e51d4cc9763cb7155476ceb",
       "localized": true,
       "provider": "github"
     },

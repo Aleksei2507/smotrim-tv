@@ -1,0 +1,111 @@
+{
+  "id": "tt38773219",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/418bca01727c31b4b54c7d60453d41a04a81c2b66d027daae225a7ba741bc893.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/fbce1707cb6b0af34e548ba1c0430fe3d461ecbe51c51003a278208b3acfb772.jpg",
+  "genres": [
+    "Приключения",
+    "Комедия",
+    "Драма"
+  ],
+  "runtime": "115 мин",
+  "imdbRating": "7.2",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "D-n-lqKVr78",
+      "type": "Trailer"
+    },
+    {
+      "source": "l_Ozo1xUgbU",
+      "type": "Trailer"
+    },
+    {
+      "source": "A7lyvgnDuDE",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Скрудж",
+  "description": "Эбенезер Скрудж сталкивается с видениями своего прошлого, настоящего и будущего, стремясь обрести шанс на искупление.",
+  "aliases": [
+    "Скрудж",
+    "Ebenezer"
+  ],
+  "kpId": 9834156,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/9834156/"
+  ],
+  "year": "2026",
+  "imdbId": "tt38773219",
+  "ids": [
+    "tt38773219"
+  ],
+  "originalName": "Ebenezer",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-28T07:18:24Z",
+  "sources": [
+    {
+      "title": "Скрудж / Ebenezer (2026) WEBRip [H.264/1080p] [MVO]",
+      "magnet": "magnet:?xt=urn:btih:37CE8B3FB8686587BAB6EE06A7C0DAE5905EEAF2",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 5282809774,
+      "size": "4.92 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Скрудж / Ebenezer (2026) WEBRip [H.264/1080p] [MVO]"
+    },
+    {
+      "title": "Скрудж / Ebenezer (2026) WEB-DL 1080p | D, Р | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:bacd9a9037d83fead41ea27bb28e4a8ca14c4a60&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 6700148981,
+      "size": "6.24 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Скрудж / Ebenezer (2026) WEB-DL 1080p | D, Р | HDrezka Studio"
+    },
+    {
+      "title": "Скрудж / Ebenezer (2026) UHD WEB-DL 2160p | 4K | HDR10+ | D, Р | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:f16e81f4cc856dd727d53129e74b34cfcc9097a8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 13894219202,
+      "size": "12.94 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Скрудж / Ebenezer (2026) UHD WEB-DL 2160p | 4K | HDR10+ | D, Р | HDrezka Studio"
+    },
+    {
+      "title": "Скрудж / Ebenezer (2026) UHD WEB-DL 2160p | 4K | SDR | D, Р | HDrezka Studio",
+      "magnet": "magnet:?xt=urn:btih:779227addad633de154dc7bed315cf208a6c8109&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 13915694039,
+      "size": "12.96 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Скрудж / Ebenezer (2026) UHD WEB-DL 2160p | 4K | SDR | D, Р | HDrezka Studio"
+    },
+    {
+      "title": "Скрудж / Ebenezer (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:aac47d2c8b0f9582fd3544ed2694d203dd0045d2&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 3070901616,
+      "size": "2.86 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Скрудж / Ebenezer (2026) WEB-DL 720p от New-Team | D, P | HDRezka Studio"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-28T07:18:24Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt38773219/img",
+    "background": "https://images.metahub.space/background/medium/tt38773219/img"
+  }
+}
