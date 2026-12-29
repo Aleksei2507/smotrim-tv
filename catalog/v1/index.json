@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798509112,
-  "updatedAt": "2026-12-29T01:49:13Z",
+  "revision": 1798530587,
+  "updatedAt": "2026-12-29T07:49:46Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,64 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt8962124",
+      "ids": [
+        "tt8962124"
+      ],
+      "imdbId": "tt8962124",
+      "name": "Эмили в Париже",
+      "type": "series",
+      "year": "2020",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8d3965911d0e3f191522db666728f2d7993b6e3fa10898081bd1fd1bcb1b9823.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2cc6553135b8da181b381c7f9d257ab2fc2a7432beedf21cbe9a27259cb680b5.jpg",
+      "description": "Американка Эмили получает неожиданное предложение отправиться в Париж по работе. Ей предстоит столкнуться с местной культурой, найти новых друзей и любовь.",
+      "originalName": "Emily in Paris",
+      "aliases": [
+        "Эмили в Париже",
+        "Emily in Paris"
+      ],
+      "genres": [
+        "Комедия",
+        "Драма",
+        "Мелодрама"
+      ],
+      "imdbRating": "6.8",
+      "runtime": "33 мин",
+      "card": "cards/8150fcb69b858c6b7200af97d6ba8039262ba8613957f9fb4db089d4aab16108.json",
+      "sha256": "8150fcb69b858c6b7200af97d6ba8039262ba8613957f9fb4db089d4aab16108",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt4687880",
+      "ids": [
+        "tt4687880"
+      ],
+      "imdbId": "tt4687880",
+      "name": "Голиаф",
+      "type": "series",
+      "year": "2016",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ecf13d7c51ec0b44ddd4ce098b30d559fcdd206ce67f6a0721b7b5dd31c70abd.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6b01901e22092c05f29d667e953d58014cc1550d7a66d12c0249a1e93c244d50.jpg",
+      "description": "В руки опального адвоката, гоняющегося за машинами скорой помощи в поисках новых клиентов, попадает дело, которое может принести ему искупление или, по крайней мере, возможность отомстить фирме, вышвырнувшей его на улицу.",
+      "originalName": "Goliath",
+      "aliases": [
+        "Голиаф",
+        "Goliath"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "imdbRating": "8.1",
+      "runtime": "54 мин",
+      "card": "cards/690af11c2dfe5005ffc96fb3a958f81a398380027f70511ae659b5827d187ee7.json",
+      "sha256": "690af11c2dfe5005ffc96fb3a958f81a398380027f70511ae659b5827d187ee7",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt33055231",
       "ids": [
@@ -405,8 +463,8 @@
       ],
       "imdbRating": "5.7",
       "runtime": "142 мин",
-      "card": "cards/c0f2e08c16aa74b7b551ece1cdafd9196c4656a75f55667f6150aace507c3df5.json",
-      "sha256": "c0f2e08c16aa74b7b551ece1cdafd9196c4656a75f55667f6150aace507c3df5",
+      "card": "cards/0a6057116f7280d76d3c6430b7d2cbcf3accc3055d1bcad837334312b8871cc7.json",
+      "sha256": "0a6057116f7280d76d3c6430b7d2cbcf3accc3055d1bcad837334312b8871cc7",
       "localized": true,
       "provider": "github"
     },
@@ -457,8 +515,7 @@
       "description": "На Кавказе - война. Двух раненых русских солдат забирает житель отдаленного горного аула Абдул-Марат. Сын Абдул-Марата находится в плену у русских, и старик хочет договориться с комендантом лагеря об обмене пленными.",
       "originalName": "Prisoner of the Mountains",
       "aliases": [
-        "Кавказский пленник",
-        "Prisoner of the Mountains"
+        "Кавказский пленник"
       ],
       "genres": [
         "Драма",
@@ -466,8 +523,8 @@
       ],
       "imdbRating": "7.5",
       "runtime": "99 мин",
-      "card": "cards/2e3a1655da1cc72a0d64dc3ffe6d5439c0a39fd1260692e9b93de9e1fc03272a.json",
-      "sha256": "2e3a1655da1cc72a0d64dc3ffe6d5439c0a39fd1260692e9b93de9e1fc03272a",
+      "card": "cards/6c2003e60c810161b2b05c67f3fac9b91faba21201e46cd43824a2aa2ceaf2d4.json",
+      "sha256": "6c2003e60c810161b2b05c67f3fac9b91faba21201e46cd43824a2aa2ceaf2d4",
       "localized": true,
       "provider": "github"
     },
@@ -495,8 +552,8 @@
       ],
       "imdbRating": "6.6",
       "runtime": "286 мин",
-      "card": "cards/a3b1b2ae96ae02a7c2aaf13fda980123b9046ea040813c8ce4b1299bd3cb48e3.json",
-      "sha256": "a3b1b2ae96ae02a7c2aaf13fda980123b9046ea040813c8ce4b1299bd3cb48e3",
+      "card": "cards/df72859e03057499ea63eed9a14a0e4977d8be95ba6bab09dac7c72e6b70d911.json",
+      "sha256": "df72859e03057499ea63eed9a14a0e4977d8be95ba6bab09dac7c72e6b70d911",
       "localized": true,
       "provider": "github"
     },

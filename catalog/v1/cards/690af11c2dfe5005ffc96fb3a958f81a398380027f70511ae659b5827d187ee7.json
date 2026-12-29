@@ -1,0 +1,644 @@
+{
+  "id": "tt4687880",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ecf13d7c51ec0b44ddd4ce098b30d559fcdd206ce67f6a0721b7b5dd31c70abd.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/6b01901e22092c05f29d667e953d58014cc1550d7a66d12c0249a1e93c244d50.jpg",
+  "genres": [
+    "Драма"
+  ],
+  "runtime": "54 мин",
+  "imdbRating": "8.1",
+  "releaseInfo": "2016–2021",
+  "name": "Голиаф",
+  "description": "В руки опального адвоката, гоняющегося за машинами скорой помощи в поисках новых клиентов, попадает дело, которое может принести ему искупление или, по крайней мере, возможность отомстить фирме, вышвырнувшей его на улицу.",
+  "aliases": [
+    "Голиаф",
+    "Goliath"
+  ],
+  "kpId": 927245,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt4687880.json",
+    "https://www.kinopoisk.ru/film/927245/"
+  ],
+  "year": "2016",
+  "imdbId": "tt4687880",
+  "ids": [
+    "tt4687880"
+  ],
+  "originalName": "Goliath",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-29T07:49:46Z",
+  "videos": [
+    {
+      "id": "tt4687880:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2016-10-14"
+    },
+    {
+      "id": "tt4687880:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2016-10-14"
+    },
+    {
+      "id": "tt4687880:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2016-10-14"
+    },
+    {
+      "id": "tt4687880:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2016-10-14"
+    },
+    {
+      "id": "tt4687880:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2016-10-14"
+    },
+    {
+      "id": "tt4687880:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2016-10-14"
+    },
+    {
+      "id": "tt4687880:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2016-10-14"
+    },
+    {
+      "id": "tt4687880:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2016-10-14"
+    },
+    {
+      "id": "tt4687880:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2018-06-15"
+    },
+    {
+      "id": "tt4687880:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2018-06-15"
+    },
+    {
+      "id": "tt4687880:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2018-06-15"
+    },
+    {
+      "id": "tt4687880:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2018-06-15"
+    },
+    {
+      "id": "tt4687880:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2018-06-15"
+    },
+    {
+      "id": "tt4687880:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2018-06-15"
+    },
+    {
+      "id": "tt4687880:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2018-06-15"
+    },
+    {
+      "id": "tt4687880:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2018-06-15"
+    },
+    {
+      "id": "tt4687880:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2019-10-04"
+    },
+    {
+      "id": "tt4687880:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2019-10-04"
+    },
+    {
+      "id": "tt4687880:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2019-10-04"
+    },
+    {
+      "id": "tt4687880:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2019-10-04"
+    },
+    {
+      "id": "tt4687880:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2019-10-04"
+    },
+    {
+      "id": "tt4687880:3:6",
+      "season": 3,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2019-10-04"
+    },
+    {
+      "id": "tt4687880:3:7",
+      "season": 3,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2019-10-04"
+    },
+    {
+      "id": "tt4687880:3:8",
+      "season": 3,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2019-10-04"
+    },
+    {
+      "id": "tt4687880:4:1",
+      "season": 4,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2021-09-24"
+    },
+    {
+      "id": "tt4687880:4:2",
+      "season": 4,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2021-09-24"
+    },
+    {
+      "id": "tt4687880:4:3",
+      "season": 4,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2021-09-24"
+    },
+    {
+      "id": "tt4687880:4:4",
+      "season": 4,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2021-09-24"
+    },
+    {
+      "id": "tt4687880:4:5",
+      "season": 4,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2021-09-24"
+    },
+    {
+      "id": "tt4687880:4:6",
+      "season": 4,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2021-09-24"
+    },
+    {
+      "id": "tt4687880:4:7",
+      "season": 4,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2021-09-24"
+    },
+    {
+      "id": "tt4687880:4:8",
+      "season": 4,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2021-09-24"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    },
+    {
+      "number": 4,
+      "name": "Сезон 4"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Голиаф (1 сезон: 1-8 серии из 8) / Goliath / 2016 / ПМ (NewStudio) / WEBRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:A2EC511F398078E9F0BEBD47248E72409C8162D9",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 40684077711,
+      "size": "37.89 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф (1 сезон: 1-8 серии из 8) / Goliath / 2016 / ПМ (NewStudio) / WEBRip (1080p)"
+    },
+    {
+      "title": "Голиаф (1 сезон: 1-8 серии из 8) / Goliath / 2016 / ПД (Кубик в Кубе) / WEBRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:223C6FAC8E5114D0BC9A9D6DF36BA6EFA49324F2",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 41543071170,
+      "size": "38.69 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф (1 сезон: 1-8 серии из 8) / Goliath / 2016 / ПД (Кубик в Кубе) / WEBRip (1080p)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 1-4 / Серии: 1-32 из 32 (Лоуренс Триллинг / Lawrence) [2016-2021, США, драма, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, NewStudio) + Original + Sub (Rus, Eng, Multi)",
+      "magnet": "magnet:?xt=urn:btih:A1D5298C374FD69A4B2F6B45D91CC992553C4220&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 198856985804,
+      "size": "185.20 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 1-4 / Серии: 1-32 из 32 (Лоуренс Триллинг / Lawrence) [2016-2021, США, драма, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, NewStudio) + Original + Sub (Rus, Eng, Multi)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 1 / Серии: 1-8 из 8 (Лоуренс Триллинг / Lawrence Trilling, Алик Сахаров / Alik Sakharov, Билл Д’Элиа / Bill D'Eli) [2016, США, драма, WEBRip 2160p, 4k] MVO (BaibaKo) + Sub Eng + Original",
+      "magnet": "magnet:?xt=urn:btih:7E756E6A7E243181C4E42687DB4A80B89849FB47&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 106762149560,
+      "size": "99.43 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 1 / Серии: 1-8 из 8 (Лоуренс Триллинг / Lawrence Trilling, Алик Сахаров / Alik Sakharov, Билл Д’Элиа / Bill D'Eli) [2016, США, драма, WEBRip 2160p, 4k] MVO (BaibaKo) + Sub Eng + Original"
+    },
+    {
+      "title": "Голиаф / Goliath [1 сезон] (2016) WEBRip 720p | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:47674a43ab21e34b435184cbc93e3daa8f954546&dn=Goliath.s01.WEB.720p.NewStudio&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · megapeer",
+      "bytes": 19864223744,
+      "size": "18.50 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath [1 сезон] (2016) WEBRip 720p | NewStudio"
+    },
+    {
+      "title": "Голиаф / Goliath [1 сезон] (2016) WEBRip 720p | Baibako",
+      "magnet": "magnet:?xt=urn:btih:2d05c68659e62e0d380803e4adc6869dc70d7a80&dn=Goliath (Season 01) Baibako 720&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · megapeer",
+      "bytes": 17222818856,
+      "size": "16.04 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath [1 сезон] (2016) WEBRip 720p | Baibako"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 1 / Серии: 1-8 из 8 (Лоуренс Триллинг, Алик Сахаров, Билл Д Элиа) [2016, США, Драма,WEBRip 720p] MVO (NewStudio) + Original",
+      "magnet": "magnet:?xt=urn:btih:711FD3737565DBF5235E568FE3D2E775FB6E62E9&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 19864223744,
+      "size": "18.50 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 1 / Серии: 1-8 из 8 (Лоуренс Триллинг, Алик Сахаров, Билл Д Элиа) [2016, США, Драма,WEBRip 720p] MVO (NewStudio) + Original"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 1 / Серии: 1-8 из 8 (Лоуренс Триллинг, Алик Сахаров, Билл Д Элиа) [2016, США, драма, WEBRip 720p] DVO (Levelin)",
+      "magnet": "magnet:?xt=urn:btih:70E3D0B9F0E13EC754B2E6A976B39935759755D8&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 13572096655,
+      "size": "12.64 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 1 / Серии: 1-8 из 8 (Лоуренс Триллинг, Алик Сахаров, Билл Д Элиа) [2016, США, драма, WEBRip 720p] DVO (Levelin)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 2 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон) [2018, США, Драма, WEBRip 1080p] 2x MVO (NewStudio, BaibaKo) + Original + Sub (multi)",
+      "magnet": "magnet:?xt=urn:btih:794934EA00F9230040618FF29D356235C2061306&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 32212254720,
+      "size": "30.00 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 2 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон) [2018, США, Драма, WEBRip 1080p] 2x MVO (NewStudio, BaibaKo) + Original + Sub (multi)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 1-4 / Серии: 1-32 из 32 (Лоуренс Триллинг / Lawrence) [2016-2021, США, драма, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, NewStudio) + Original + Sub (Rus, Eng, Multi)",
+      "magnet": "magnet:?xt=urn:btih:A1D5298C374FD69A4B2F6B45D91CC992553C4220&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 198856985804,
+      "size": "185.20 GB",
+      "season": 2,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 1-4 / Серии: 1-32 из 32 (Лоуренс Триллинг / Lawrence) [2016-2021, США, драма, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, NewStudio) + Original + Sub (Rus, Eng, Multi)"
+    },
+    {
+      "title": "Голиаф (2 сезон: 1-8 серии из 8) / Goliath / 2018 / ПМ (NewStudio, BaibaKo), СТ / HEVC, HDR / WEBRip (2160p)",
+      "magnet": "magnet:?xt=urn:btih:DF4856119B87B62E634BB34861F9BBB6300EF545",
+      "quality": "4K",
+      "source": "JacRed · kinozal",
+      "bytes": 67624260075,
+      "size": "62.98 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф (2 сезон: 1-8 серии из 8) / Goliath / 2018 / ПМ (NewStudio, BaibaKo), СТ / HEVC, HDR / WEBRip (2160p)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 2 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон, Алик Сахаров) [2018, США, драма, WEBRip 720p] DVO (Gears Media) + Original",
+      "magnet": "magnet:?xt=urn:btih:DA1382D13D5199858272993A9187359074E77D61&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 9481140305,
+      "size": "8.83 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 2 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон, Алик Сахаров) [2018, США, драма, WEBRip 720p] DVO (Gears Media) + Original"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 2 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон, Алик Сахаров) [2018, США, Драма, WEBRip 720p] MVO (BaibaKo) + Original + Sub (rus, eng)",
+      "magnet": "magnet:?xt=urn:btih:6A5475199FE79E5592032AA6B30B48BA88024B7D&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 14903536517,
+      "size": "13.88 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 2 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон, Алик Сахаров) [2018, США, Драма, WEBRip 720p] MVO (BaibaKo) + Original + Sub (rus, eng)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 3 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон, Алик Сахаров) [2019, США, Драма, WEB-DL 1080p] MVO (TVShows) + Original + Sub (Eng)",
+      "magnet": "magnet:?xt=urn:btih:247DDE148FF0DE33C18C3B586774FF6C9ED38810&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 21120501678,
+      "size": "19.67 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 3 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон, Алик Сахаров) [2019, США, Драма, WEB-DL 1080p] MVO (TVShows) + Original + Sub (Eng)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 1-4 / Серии: 1-32 из 32 (Лоуренс Триллинг / Lawrence) [2016-2021, США, драма, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, NewStudio) + Original + Sub (Rus, Eng, Multi)",
+      "magnet": "magnet:?xt=urn:btih:A1D5298C374FD69A4B2F6B45D91CC992553C4220&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 198856985804,
+      "size": "185.20 GB",
+      "season": 3,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 1-4 / Серии: 1-32 из 32 (Лоуренс Триллинг / Lawrence) [2016-2021, США, драма, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, NewStudio) + Original + Sub (Rus, Eng, Multi)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 3 / Серии: 1-8 из 8 (Лоуренс Триллинг) [2019, США, Драма, WEBRip 2160p, 4k] MVO (NewStudio) + Original + Sub (rus, eng)",
+      "magnet": "magnet:?xt=urn:btih:0866D26344674D6FE9871DCC4F586B5E822BED56&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 84181359001,
+      "size": "78.40 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 3 / Серии: 1-8 из 8 (Лоуренс Триллинг) [2019, США, Драма, WEBRip 2160p, 4k] MVO (NewStudio) + Original + Sub (rus, eng)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 3 / Серии: 1-8 из 8 (Лоуренс Триллинг) [2019, США, Драма, WEB-DL 720p] MVO (NewStudio) + Original + Sub (rus, eng)",
+      "magnet": "magnet:?xt=urn:btih:BB2500436019F9F09AB407BBE155111FB0CE79DF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 10511932456,
+      "size": "9.79 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 3 / Серии: 1-8 из 8 (Лоуренс Триллинг) [2019, США, Драма, WEB-DL 720p] MVO (NewStudio) + Original + Sub (rus, eng)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 4 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон, Алик Сахаров) [2021, США, драма, WEBRip 1080p] MVO (NewStudio) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:450F5736F28C9F5266E28282149427FFF47958D7&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 26650272071,
+      "size": "24.82 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 4 / Серии: 1-8 из 8 (Лоуренс Триллинг, Дэнни Гордон, Алик Сахаров) [2021, США, драма, WEBRip 1080p] MVO (NewStudio) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Голиаф (4 сезон: 1-8 серии из 8) / Goliath / 2021 / ПМ (NewStudio), СТ / WEBRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:868EA26AB9B56EB63A8E3418A8AE21CB367A83FC",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 26650272071,
+      "size": "24.82 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф (4 сезон: 1-8 серии из 8) / Goliath / 2021 / ПМ (NewStudio), СТ / WEBRip (1080p)"
+    },
+    {
+      "title": "Голиаф / Goliath / Сезон: 1-4 / Серии: 1-32 из 32 (Лоуренс Триллинг / Lawrence) [2016-2021, США, драма, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, NewStudio) + Original + Sub (Rus, Eng, Multi)",
+      "magnet": "magnet:?xt=urn:btih:A1D5298C374FD69A4B2F6B45D91CC992553C4220&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 198856985804,
+      "size": "185.20 GB",
+      "season": 4,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф / Goliath / Сезон: 1-4 / Серии: 1-32 из 32 (Лоуренс Триллинг / Lawrence) [2016-2021, США, драма, SDR, WEB-DL 2160p, 4k] 2 x MVO (TVShows, NewStudio) + Original + Sub (Rus, Eng, Multi)"
+    },
+    {
+      "title": "Голиаф (4 сезон: 1-8 серии из 8) / Goliath / 2021 / ПМ (NewStudio, Jaskier), СТ / 4K, HEVC, HDR / WEB-DL (2160p)",
+      "magnet": "magnet:?xt=urn:btih:974ED31C4D407CB20DCECD99F0840459D2A22A85",
+      "quality": "4K",
+      "source": "JacRed · kinozal",
+      "bytes": 46063524249,
+      "size": "42.90 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф (4 сезон: 1-8 серии из 8) / Goliath / 2021 / ПМ (NewStudio, Jaskier), СТ / 4K, HEVC, HDR / WEB-DL (2160p)"
+    },
+    {
+      "title": "Голиаф (4 сезон: 1-8 серии из 8) / Goliath / 2021 / ПМ (NewStudio), СТ / WEBRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:5F666351CD9930B95320F58D00A2C4101F4B3431",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 10522669875,
+      "size": "9.80 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Голиаф (4 сезон: 1-8 серии из 8) / Goliath / 2021 / ПМ (NewStudio), СТ / WEBRip (720p)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-29T07:48:29Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt4687880/img",
+    "background": "https://images.metahub.space/background/medium/tt4687880/img"
+  }
+}

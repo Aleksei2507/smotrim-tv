@@ -1,0 +1,145 @@
+{
+  "id": "tt5433140",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7e24e6558531bb857f7350d5843b211b47c7230b36c7b8ca0c0b6ddea9e33195.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9d1c896a12531a65759c88193dce3a68c6cccfb098ea875c83d2c7e0c488271e.jpg",
+  "genres": [
+    "Боевик",
+    "Приключения",
+    "Криминал"
+  ],
+  "runtime": "142 мин",
+  "imdbRating": "5.7",
+  "releaseInfo": "2023",
+  "trailers": [
+    {
+      "source": "eoOaKN4qCKw",
+      "type": "Trailer"
+    },
+    {
+      "source": "vvazj_Ycw_w",
+      "type": "Trailer"
+    },
+    {
+      "source": "aOb15GVFZxU",
+      "type": "Trailer"
+    },
+    {
+      "source": "32RAq6JzY-w",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Форсаж 10",
+  "origin": "other",
+  "year": "2023",
+  "aliases": [
+    "Форсаж 10",
+    "Fast X",
+    "Форсаж X",
+    "Fast & Furious 10"
+  ],
+  "description": "Данте Рейес годами готовил месть за ограбление в Рио. Теперь он разлучает Доминика с командой и превращает близких Торетто в мишени.",
+  "cast": [
+    "Vin Diesel",
+    "Michelle Rodriguez",
+    "Jason Statham"
+  ],
+  "director": [
+    "Louis Leterrier"
+  ],
+  "imdbId": "tt5433140",
+  "ids": [
+    "tt5433140"
+  ],
+  "originalName": "Fast X",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-29T07:48:29Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt5433140.json"
+  ],
+  "sources": [
+    {
+      "title": "Форсаж 10 / Fast X (2023) WEB-DLRip [H.264/1080p] [MVO]",
+      "magnet": "magnet:?xt=urn:btih:6D529990391D7250E903B3CF4157030B41E4913A",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 9588514488,
+      "size": "8.93 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (2023) WEB-DLRip [H.264/1080p] [MVO]"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, BDRemux 1080p] 2x Dub (Bravo Records Georgia, Red Head Sound) + 4x MVO (HDRezka, Jaskier, TVShows, Lostfilm) + VO (Есарев) + Dub Ukr (LeDoyen) + MVO Ukr (DniproFilm) + Original Eng + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:C09D1883B3B1672E107525F73A9C0CD617813DA9&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 34595961569,
+      "size": "32.22 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Китай, боевик, криминал, детектив, BDRemux 1080p] 2x Dub (Bravo Records Georgia, Red Head Sound) + 4x MVO (HDRezka, Jaskier, TVShows, Lostfilm) + VO (Есарев) + Dub Ukr (LeDoyen) + MVO Ukr (DniproFilm) + Original Eng + Sub (Rus, Ukr, Eng)"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (2023) UHD WEB-DL-HEVC 2160p от Scarabey | HEVC | 4K | SDR | D | Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:45669fe12cf8f92fb7bc45317169ea5743cb6cc6&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 27380416512,
+      "size": "25.50 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (2023) UHD WEB-DL-HEVC 2160p от Scarabey | HEVC | 4K | SDR | D | Red Head Sound"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (2023) UHD WEB-DL-HEVC 2160p | 4K | SDR | TVShows, HDRezka Studio, Jaskier",
+      "magnet": "magnet:?xt=urn:btih:8ed2ba5c13728f06236554c631835be701dac8f7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · rutor",
+      "bytes": 28185722880,
+      "size": "26.25 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (2023) UHD WEB-DL-HEVC 2160p | 4K | SDR | TVShows, HDRezka Studio, Jaskier"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (2023) WEB-DLRip 720p от DoMiNo &amp; селезень | P | HDRezka Studio, Jaskier, TVShows",
+      "magnet": "magnet:?xt=urn:btih:7967F2E9E582F833A7448203F2B048689904818B&xl=6777017243&dn=Fast.X.2023.3xMVO.WEB-DLRip.720p.x264.seleZen.mkv.torrent&tr=http%3A%2F%2Fbt.desol.one%3A2710%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=udp%3A%2F%2Ftracker.moeking.me%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.theoks.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.bitsearch.to%3A1337%2Fannounce&tr=udp%3A%2F%2Fmovies.zsw.ca%3A6969%2Fannounce&tr=udp%3A%2F%2Fp4p.arenabg.com%3A1337%2Fannounce&tr=https%3A%2F%2Ftr.burnabyhighstar.com%3A443%2Fannounce&tr=http%3A%2F%2Fopen.acgnxtracker.com%3A80%2Fannounce&tr=udp%3A%2F%2Fuploads.gamecoast.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.monitorit4.me%3A6969%2Fannounce",
+      "quality": "720p",
+      "source": "JacRed · selezen",
+      "bytes": 6775310909,
+      "size": "6.31 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (2023) WEB-DLRip 720p от DoMiNo &amp; селезень | P | HDRezka Studio, Jaskier, TVShows"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (2023) WEB-DLRip 720p от DoMiNo & селезень | D | Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:64ddb326479af72525784453093a1bf227473a56&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 5486820720,
+      "size": "5.11 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (2023) WEB-DLRip 720p от DoMiNo & селезень | D | Red Head Sound"
+    },
+    {
+      "title": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Боевик, криминал, детектив, WEB-DLRip] MVO (TVShows) + Original + Sub Rus, Eng",
+      "magnet": "magnet:?xt=urn:btih:AF377C46AB077F4F431958885EB7534B2B175E2B&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "480p",
+      "source": "JacRed · rutracker",
+      "bytes": 2308544921,
+      "size": "2.15 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Форсаж 10 / Fast X (Луи Летерье / Louis Leterrier) [2023, США, Боевик, криминал, детектив, WEB-DLRip] MVO (TVShows) + Original + Sub Rus, Eng"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-29T07:48:29Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt5433140/img",
+    "background": "https://images.metahub.space/background/medium/tt5433140/img"
+  }
+}

@@ -1,0 +1,894 @@
+{
+  "id": "tt8962124",
+  "type": "series",
+  "poster": "https://images.metahub.space/poster/small/tt8962124/img",
+  "background": "https://images.metahub.space/background/medium/tt8962124/img",
+  "genres": [
+    "Комедия",
+    "Драма",
+    "Мелодрама"
+  ],
+  "runtime": "33 мин",
+  "imdbRating": "6.8",
+  "releaseInfo": "2020–2026",
+  "trailers": [
+    {
+      "source": "lptctjAT-Mk",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Эмили в Париже",
+  "description": "Американка Эмили получает неожиданное предложение отправиться в Париж по работе. Ей предстоит столкнуться с местной культурой, найти новых друзей и любовь.",
+  "aliases": [
+    "Эмили в Париже",
+    "Emily in Paris"
+  ],
+  "kpId": 1190441,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt8962124.json",
+    "https://www.kinopoisk.ru/film/1190441/"
+  ],
+  "year": "2020",
+  "imdbId": "tt8962124",
+  "ids": [
+    "tt8962124"
+  ],
+  "originalName": "Emily in Paris",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-29T07:48:29Z",
+  "videos": [
+    {
+      "id": "tt8962124:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2020-10-02"
+    },
+    {
+      "id": "tt8962124:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:2:10",
+      "season": 2,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt8962124:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:6",
+      "season": 3,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:7",
+      "season": 3,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:8",
+      "season": 3,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:9",
+      "season": 3,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:3:10",
+      "season": 3,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2022-12-21"
+    },
+    {
+      "id": "tt8962124:4:1",
+      "season": 4,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2024-08-15"
+    },
+    {
+      "id": "tt8962124:4:2",
+      "season": 4,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2024-08-15"
+    },
+    {
+      "id": "tt8962124:4:3",
+      "season": 4,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2024-08-15"
+    },
+    {
+      "id": "tt8962124:4:4",
+      "season": 4,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2024-08-15"
+    },
+    {
+      "id": "tt8962124:4:5",
+      "season": 4,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2024-08-15"
+    },
+    {
+      "id": "tt8962124:4:6",
+      "season": 4,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2024-09-12"
+    },
+    {
+      "id": "tt8962124:4:7",
+      "season": 4,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2024-09-12"
+    },
+    {
+      "id": "tt8962124:4:8",
+      "season": 4,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2024-09-12"
+    },
+    {
+      "id": "tt8962124:4:9",
+      "season": 4,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2024-09-12"
+    },
+    {
+      "id": "tt8962124:4:10",
+      "season": 4,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2024-09-12"
+    },
+    {
+      "id": "tt8962124:5:1",
+      "season": 5,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:2",
+      "season": 5,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:3",
+      "season": 5,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:4",
+      "season": 5,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:5",
+      "season": 5,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:6",
+      "season": 5,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:7",
+      "season": 5,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:8",
+      "season": 5,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:9",
+      "season": 5,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:5:10",
+      "season": 5,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2025-12-18"
+    },
+    {
+      "id": "tt8962124:6:1",
+      "season": 6,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:2",
+      "season": 6,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:3",
+      "season": 6,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:4",
+      "season": 6,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:5",
+      "season": 6,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:6",
+      "season": 6,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:7",
+      "season": 6,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:8",
+      "season": 6,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:9",
+      "season": 6,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2026-12-24"
+    },
+    {
+      "id": "tt8962124:6:10",
+      "season": 6,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2026-12-24"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    },
+    {
+      "number": 4,
+      "name": "Сезон 4"
+    },
+    {
+      "number": 5,
+      "name": "Сезон 5"
+    },
+    {
+      "number": 6,
+      "name": "Сезон 6"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Эмили в Париже / Emily in Paris [S01-02] (2020-2021) WEB-DL 1080p | Невафильм",
+      "magnet": "magnet:?xt=urn:btih:c10f37ca95240dedd316c3801c6239a7b19f4fc8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 24535000678,
+      "size": "22.85 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [S01-02] (2020-2021) WEB-DL 1080p | Невафильм"
+    },
+    {
+      "title": "Эмили в Париже (1 сезон: 1-10 серии из 10) / Emily in Paris / 2020 / ПМ (LostFilm), СТ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:D8F1EC9E63ED423805CA6A2932AE2E7603C121A6",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 12734578032,
+      "size": "11.86 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже (1 сезон: 1-10 серии из 10) / Emily in Paris / 2020 / ПМ (LostFilm), СТ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Эмили в Париже (1-4 сезоны: 1-40 серии из 40) / Emily in Paris / 2020-2024 / ДБ (Невафильм, Movie Dubbing), ПМ (LostFilm) СТ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:2333E01437AD5705AF9C007641D987A981C5C709",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 54524609822,
+      "size": "50.78 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже (1-4 сезоны: 1-40 серии из 40) / Emily in Paris / 2020-2024 / ДБ (Невафильм, Movie Dubbing), ПМ (LostFilm) СТ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris / Сезон: 1 / Серии: 1-10 из 10 (Эндрю Флеминг, Зои Р. Кассаветис, Питер Лоэр) [2020, США, Драма, мелодрама, комедия, HDR10, WEBRip 2160p, 4K] Dub (Netflix) + 3 x MVO (NewStudio, Jaskier, AlexFilm) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:7F41105FFD34D520DCF495B20EE460D5E0694A9A&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 32512902430,
+      "size": "30.28 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris / Сезон: 1 / Серии: 1-10 из 10 (Эндрю Флеминг, Зои Р. Кассаветис, Питер Лоэр) [2020, США, Драма, мелодрама, комедия, HDR10, WEBRip 2160p, 4K] Dub (Netflix) + 3 x MVO (NewStudio, Jaskier, AlexFilm) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [S01-02] (2020-2021) WEB-DL 1080p | Невафильм",
+      "magnet": "magnet:?xt=urn:btih:c10f37ca95240dedd316c3801c6239a7b19f4fc8&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 24535000678,
+      "size": "22.85 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [S01-02] (2020-2021) WEB-DL 1080p | Невафильм"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [2 сезон] (2021) WEB-DL 1080p | Невафильм, NewStudio",
+      "magnet": "magnet:?xt=urn:btih:728de1aa59d8f2504518299ac46df8dc8b691518&dn=Emily in Paris [S02] [1080p]&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 14119704985,
+      "size": "13.15 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [2 сезон] (2021) WEB-DL 1080p | Невафильм, NewStudio"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris / Сезон: 2 / Серии: 1-10 из 10 (Эндрю Флеминг, Зои Р. Кассаветис, Питер Лоэр) [2021, США, драма, мелодрама, комедия, HEVC, HDR10, WEB-DL 1080p] Dub (Невафильм) + Original (Eng) + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:747DFB90B1B336D19A707282E460ECE1D11F484E&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 14667313315,
+      "size": "13.66 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris / Сезон: 2 / Серии: 1-10 из 10 (Эндрю Флеминг, Зои Р. Кассаветис, Питер Лоэр) [2021, США, драма, мелодрама, комедия, HEVC, HDR10, WEB-DL 1080p] Dub (Невафильм) + Original (Eng) + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris / Сезон: 2 / Серии: 1-10 из 10 (Эндрю Флеминг, Зои Р. Кассаветис, Питер Лоэр) [2021, США, Драма, мелодрама, комедия, HEVC, WEB-DL 1080p] Dub (Невафильм) + Original + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:889F13A6095B5F2E67E674B5198C98CEBB477E2B&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 15043122954,
+      "size": "14.01 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris / Сезон: 2 / Серии: 1-10 из 10 (Эндрю Флеминг, Зои Р. Кассаветис, Питер Лоэр) [2021, США, Драма, мелодрама, комедия, HEVC, WEB-DL 1080p] Dub (Невафильм) + Original + Sub (Rus, Ukr, Eng)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [S03] (2022) WEB-DL 1080p | LostFilm, TVShows",
+      "magnet": "magnet:?xt=urn:btih:e44e16764a2a43e98ff9cf64293f031159b3082c&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 14549201715,
+      "size": "13.55 GB",
+      "episode": 0,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [S03] (2022) WEB-DL 1080p | LostFilm, TVShows"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [3 сезон] (2022) WEB-DL 1080p | Movie Dubbing, LostFilm, TVShows",
+      "magnet": "magnet:?xt=urn:btih:f473774342e6395bb8633b1dc2c294d53d94ff60&dn=Emily.in.Paris.S03.WEBDL.1080p.Rus.Eng&tr=udp://exodus.desync.com:6969&tr=http://bt.piratbit.club/fffffffff0ca8bcf84d4c8ba3769bb91/announce&tr=udp://explodie.org:6969&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://tracker.dler.org:6969/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 16127602196,
+      "size": "15.02 GB",
+      "episode": 0,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [3 сезон] (2022) WEB-DL 1080p | Movie Dubbing, LostFilm, TVShows"
+    },
+    {
+      "title": "Эмили в Париже (3 сезон: 1-2 серия из 10) / Emily in Paris / 2022 / ПМ (LostFilm), СТ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:401F49338E4533D0F914C137BE7C66C8C36742BB",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 2942052597,
+      "size": "2.74 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже (3 сезон: 1-2 серия из 10) / Emily in Paris / 2022 / ПМ (LostFilm), СТ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Эмили в Париже (1-4 сезоны: 1-40 серии из 40) / Emily in Paris / 2020-2024 / ДБ (Невафильм, Movie Dubbing), ПМ (LostFilm) СТ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:2333E01437AD5705AF9C007641D987A981C5C709",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 54524609822,
+      "size": "50.78 GB",
+      "season": 3,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже (1-4 сезоны: 1-40 серии из 40) / Emily in Paris / 2020-2024 / ДБ (Невафильм, Movie Dubbing), ПМ (LostFilm) СТ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [3 сезон] (2022) WEB-DL-HEVC 2160p | 4K | HDR | P | LostFilm, TVShows",
+      "magnet": "magnet:?xt=urn:btih:c47ae616d44fe8049b034d1df2a860f69013a7e2&dn=Emily.in.Paris.S03.HDR.2160p.WEB-DL.H265.DV.HEVC&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://retracker.local/announce",
+      "quality": "4K",
+      "source": "JacRed · megapeer",
+      "bytes": 34177202257,
+      "size": "31.83 GB",
+      "episode": 0,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [3 сезон] (2022) WEB-DL-HEVC 2160p | 4K | HDR | P | LostFilm, TVShows"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris / Сезон: 3 / Серии: 1-10 из 10 (Эндрю Флеминг) [2022, США, драма, мелодрама, комедия, HDR10, Dolby Vision, WEB-DL 2160p, 4k] [Hybrid] 2 x MVO (LostFilm, TVShows) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:90B4F19C7C814F03B651AAA5EAD8CED91F25BAE8&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 34649648660,
+      "size": "32.27 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris / Сезон: 3 / Серии: 1-10 из 10 (Эндрю Флеминг) [2022, США, драма, мелодрама, комедия, HDR10, Dolby Vision, WEB-DL 2160p, 4k] [Hybrid] 2 x MVO (LostFilm, TVShows) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [S04] (2024) WEB-DL 1080p | LostFilm, TVShows, NewStudio, Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:0e4eb1a27f35a0bb4fff841204a1bc0fba8a010a&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 17974438133,
+      "size": "16.74 GB",
+      "episode": 0,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [S04] (2024) WEB-DL 1080p | LostFilm, TVShows, NewStudio, Red Head Sound"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [S04] (2024) WEB-DL 1080p | LostFilm, TVShows, NewStudio, Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:e285d7425297a00b5d417d48c0996d0a99002767&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 17974438133,
+      "size": "16.74 GB",
+      "episode": 0,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [S04] (2024) WEB-DL 1080p | LostFilm, TVShows, NewStudio, Red Head Sound"
+    },
+    {
+      "title": "Эмили в Париже (1-4 сезоны: 1-40 серии из 40) / Emily in Paris / 2020-2024 / ДБ (Невафильм, Movie Dubbing), ПМ (LostFilm) СТ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:2333E01437AD5705AF9C007641D987A981C5C709",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 54524609822,
+      "size": "50.78 GB",
+      "season": 4,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже (1-4 сезоны: 1-40 серии из 40) / Emily in Paris / 2020-2024 / ДБ (Невафильм, Movie Dubbing), ПМ (LostFilm) СТ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [S04] (2024) WEB-DL 720p | D, P | Movie Dubbing, LostFilm, TVShows, NewStudio, Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:8c150a08703b0df86654530b342919e2cff25c22&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 11553462026,
+      "size": "10.76 GB",
+      "episode": 0,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [S04] (2024) WEB-DL 720p | D, P | Movie Dubbing, LostFilm, TVShows, NewStudio, Red Head Sound"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris / Сезон: 4 / Серии: 1-10 из 10 (Эндрю Флеминг) [2024, США, драма, мелодрама, комедия, WEB-DL 720p] Dub (Movie Dubbing) + MVO (LostFilm) + MVO (TVShows) + MVO (NewStudio) + MVO (Red Head Sound) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:2DB7F5C4294931278A225C61FF1B85D504DED2E6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 11553462026,
+      "size": "10.76 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris / Сезон: 4 / Серии: 1-10 из 10 (Эндрю Флеминг) [2024, США, драма, мелодрама, комедия, WEB-DL 720p] Dub (Movie Dubbing) + MVO (LostFilm) + MVO (TVShows) + MVO (NewStudio) + MVO (Red Head Sound) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris [S05] (2025) WEB-DL 1080p | P | Red Head Sound",
+      "magnet": "magnet:?xt=urn:btih:1905f6efbb4dd7f5687fa62d7b83f5a91c1c275e&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 14570676551,
+      "size": "13.57 GB",
+      "episode": 0,
+      "season": 5,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris [S05] (2025) WEB-DL 1080p | P | Red Head Sound"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris / Сезон: 5 / Серии: 1-10 из 10 (Эндрю Флеминг, Питер Лоэр, Эрин Эрлих) [2025, США, Драма, мелодрама, комедия, WEB-DL 1080p] 5 x MVO (LostFilm, TVShows, NewStudio, Red Head Sound, LE-Production) + Original + Sub (Rus, Ukr, Eng, Heb)",
+      "magnet": "magnet:?xt=urn:btih:A8FE18A0843F4EE41448C2A1110A17DB6258D710&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 18221398753,
+      "size": "16.97 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 5,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris / Сезон: 5 / Серии: 1-10 из 10 (Эндрю Флеминг, Питер Лоэр, Эрин Эрлих) [2025, США, Драма, мелодрама, комедия, WEB-DL 1080p] 5 x MVO (LostFilm, TVShows, NewStudio, Red Head Sound, LE-Production) + Original + Sub (Rus, Ukr, Eng, Heb)"
+    },
+    {
+      "title": "Эмили в Париже (5 сезон: 1-10 серии из 10) / Emily in Paris / 2025 / ПМ (LostFilm), ЛМ (LE-Production), СТ / WEB-DLRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:2AA8D688AA9AB1A37360321C4F1B2F50F558D2D0",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 6098853560,
+      "size": "5.68 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 5,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже (5 сезон: 1-10 серии из 10) / Emily in Paris / 2025 / ПМ (LostFilm), ЛМ (LE-Production), СТ / WEB-DLRip (1080p)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris / Сезон: 5 / Серии: 1-10 из 10 (Эндрю Флеминг, Питер Лоэр, Эрин Эрлих) [2025, США, Драма, мелодрама, комедия, HDR10, Dolby Vision, WEB-DL 2160p, 4k] Dub (Movie Dubbing) + 5 x MVO + Original + Ukr Dub (Так Треба Продакшн) + Original + Sub (Rus, Ukr, Eng, Heb)",
+      "magnet": "magnet:?xt=urn:btih:D98B23F125C9655C8310E2900C5BD265D7183703&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 37409165148,
+      "size": "34.84 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 5,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris / Сезон: 5 / Серии: 1-10 из 10 (Эндрю Флеминг, Питер Лоэр, Эрин Эрлих) [2025, США, Драма, мелодрама, комедия, HDR10, Dolby Vision, WEB-DL 2160p, 4k] Dub (Movie Dubbing) + 5 x MVO + Original + Ukr Dub (Так Треба Продакшн) + Original + Sub (Rus, Ukr, Eng, Heb)"
+    },
+    {
+      "title": "Эмили в Париже / Emily in Paris / Сезон: 5 / Серии: 1-10 из 10 (Эндрю Флеминг, Питер Лоэр, Эрин Эрлих) [2025, США, Драма, мелодрама, комедия, SDR, WEB-DL 2160p, 4k] Dub + 5 x MVO (LostFilm, TVShows, NewStudio, Red Head Sound, LE-Production) + Original + Ukr Dub + Sub (Rus, Ukr, Eng, Heb)",
+      "magnet": "magnet:?xt=urn:btih:4720E50DA5BB442694D09D7E6E6518C13CCB2DF6&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 44399224422,
+      "size": "41.35 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 5,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Эмили в Париже / Emily in Paris / Сезон: 5 / Серии: 1-10 из 10 (Эндрю Флеминг, Питер Лоэр, Эрин Эрлих) [2025, США, Драма, мелодрама, комедия, SDR, WEB-DL 2160p, 4k] Dub + 5 x MVO (LostFilm, TVShows, NewStudio, Red Head Sound, LE-Production) + Original + Ukr Dub + Sub (Rus, Ukr, Eng, Heb)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-29T07:48:29Z"
+}

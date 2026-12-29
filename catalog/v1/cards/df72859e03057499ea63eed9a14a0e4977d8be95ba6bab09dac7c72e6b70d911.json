@@ -1,0 +1,53 @@
+{
+  "id": "tt0435978",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c29f4094b80ce308ddef7e1ce618cf54b7c04f0254c3346abee0efb38deb493c.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9a8d41af78145118c4506f07b314bbdfee9950eed4dd15bf42d92d8461cb4d32.jpg",
+  "genres": [
+    "Драма"
+  ],
+  "runtime": "286 мин",
+  "imdbRating": "6.6",
+  "releaseInfo": "2008",
+  "trailers": [],
+  "name": "Ментовские войны",
+  "description": "российский криминальный телесериал",
+  "origin": "ru",
+  "aliases": [
+    "Ментовские войны",
+    "Baching",
+    "Mentovskie voiny"
+  ],
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt0435978.json",
+    "https://www.wikidata.org/wiki/Q4290573"
+  ],
+  "metadataLicense": "CC0 (Wikidata labels and descriptions)",
+  "imdbId": "tt0435978",
+  "ids": [
+    "tt0435978"
+  ],
+  "originalName": "Baching",
+  "year": "2008",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-29T07:48:29Z",
+  "sources": [
+    {
+      "title": "Ментовские войны / Сезон: 4 / Серии: 1-8 из 8 (Егор Абросимов) [2008, детектив, криминал, HDTV 1080p]",
+      "magnet": "magnet:?xt=urn:btih:14F2A4EA898A5B5D7B8B136688657D1D6E3891FE&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 11188389806,
+      "size": "10.42 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Ментовские войны / Сезон: 4 / Серии: 1-8 из 8 (Егор Абросимов) [2008, детектив, криминал, HDTV 1080p]"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-29T07:48:29Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt0435978/img",
+    "background": "https://live.metahub.space/background/medium/tt0435978/img"
+  }
+}
