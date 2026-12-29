@@ -1,0 +1,714 @@
+{
+  "id": "tt5753856",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/39d5fd50e727531bb23094af92f42b3ca7c43ee5626998ff1beca06bd7242cf7.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/ea6160c847497880fca0b606d98b25cde58c7bfa645f60440870cd155f6da88d.jpg",
+  "genres": [
+    "Криминал",
+    "Драма",
+    "Детектив"
+  ],
+  "runtime": "56 мин",
+  "imdbRating": "8.7",
+  "releaseInfo": "2017–2020",
+  "trailers": [
+    {
+      "source": "ESEUoa-mz2c",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Тьма",
+  "origin": "other",
+  "description": "Исчезновение ребёнка раскрывает тайны нескольких семей и запутанную связь между прошлым, настоящим и будущим.",
+  "imdbId": "tt5753856",
+  "ids": [
+    "tt5753856"
+  ],
+  "originalName": "Dark",
+  "aliases": [
+    "Тьма",
+    "Dark"
+  ],
+  "year": "2017",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-29T01:49:13Z",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt5753856.json"
+  ],
+  "videos": [
+    {
+      "id": "tt5753856:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2017-12-01"
+    },
+    {
+      "id": "tt5753856:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2019-06-21"
+    },
+    {
+      "id": "tt5753856:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2019-06-21"
+    },
+    {
+      "id": "tt5753856:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2019-06-21"
+    },
+    {
+      "id": "tt5753856:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2019-06-21"
+    },
+    {
+      "id": "tt5753856:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2019-06-21"
+    },
+    {
+      "id": "tt5753856:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2019-06-21"
+    },
+    {
+      "id": "tt5753856:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2019-06-21"
+    },
+    {
+      "id": "tt5753856:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2019-06-21"
+    },
+    {
+      "id": "tt5753856:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2020-06-27"
+    },
+    {
+      "id": "tt5753856:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2020-06-27"
+    },
+    {
+      "id": "tt5753856:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2020-06-27"
+    },
+    {
+      "id": "tt5753856:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2020-06-27"
+    },
+    {
+      "id": "tt5753856:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2020-06-27"
+    },
+    {
+      "id": "tt5753856:3:6",
+      "season": 3,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2020-06-27"
+    },
+    {
+      "id": "tt5753856:3:7",
+      "season": 3,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2020-06-27"
+    },
+    {
+      "id": "tt5753856:3:8",
+      "season": 3,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2020-06-27"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Тьма / The Dark [S01] (2026) WEB-DL 1080p | RuDub",
+      "magnet": "magnet:?xt=urn:btih:7274e81516272ecc3fbc84377da3c7740e1d93d4&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "1080p",
+      "source": "JacRed · korsars",
+      "bytes": 18124761989,
+      "size": "16.88 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / The Dark [S01] (2026) WEB-DL 1080p | RuDub"
+    },
+    {
+      "title": "Тьма / Dark [S01-03] (2017-2020) WEBRip 1080p | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:d5beba79205ea987b4a526d521c0b68f9a3405b4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 89217208156,
+      "size": "83.09 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [S01-03] (2017-2020) WEBRip 1080p | NewStudio"
+    },
+    {
+      "title": "Тьма / The Dark / Сезон: 1 / Серии: 1-6 из 6 (Жиль Банньер, Эмма Салливан) [2026, Великобритания, детектив, драма, криминал, WEB-DL 1080p] MVO (Contetica) + Original + Sub (Rus)",
+      "magnet": "magnet:?xt=urn:btih:64E55A2F9710C1401D8E11DEE2B40C18677A071D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 13765370183,
+      "size": "12.82 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / The Dark / Сезон: 1 / Серии: 1-6 из 6 (Жиль Банньер, Эмма Салливан) [2026, Великобритания, детектив, драма, криминал, WEB-DL 1080p] MVO (Contetica) + Original + Sub (Rus)"
+    },
+    {
+      "title": "Тьма (1 сезон: 1-6 серии из 6) / The Dark / 2026 / ПМ (RuDub) / HEVC / WEB-DLRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:E5B0CBCA82F78A0E557F086E797E139ACBCC60D2",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 4380866641,
+      "size": "4.08 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма (1 сезон: 1-6 серии из 6) / The Dark / 2026 / ПМ (RuDub) / HEVC / WEB-DLRip (1080p)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 1080p] 5 x MVO ( TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)",
+      "magnet": "magnet:?xt=urn:btih:D3E98B2E0480112916F30F2D39CD154BA71CD00D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 118165287731,
+      "size": "110.05 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 1080p] 5 x MVO ( TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1 / Серии: 1-10 из 10 (Баран бо Одар / Baran bo Odar) [2017, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 1080p] DVO (Кубик в Кубе) + 4 x MVO (LostFilm | Jaskier | Good People | NewStudio) + Original + Sub (Rus, Deu, Eng)",
+      "magnet": "magnet:?xt=urn:btih:2EE744663F560B2229AF056B7910D3B64EA3A6D7&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 40104257126,
+      "size": "37.35 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1 / Серии: 1-10 из 10 (Баран бо Одар / Baran bo Odar) [2017, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 1080p] DVO (Кубик в Кубе) + 4 x MVO (LostFilm | Jaskier | Good People | NewStudio) + Original + Sub (Rus, Deu, Eng)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1 / Серии: 1-10 из 10 (Баран бо Одар / Baran bo Odar) [2017, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 2160p, 4k] DVO (Кубик в Кубе) + 4 x MVO (LostFilm | Jaskier | Good People | NewStudio) + Original + Sub (Rus, Deu, Eng)",
+      "magnet": "magnet:?xt=urn:btih:D5F46C6DD84CAAFFF624AB32330E0B2A40CC07AA&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 111679887114,
+      "size": "104.01 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1 / Серии: 1-10 из 10 (Баран бо Одар / Baran bo Odar) [2017, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 2160p, 4k] DVO (Кубик в Кубе) + 4 x MVO (LostFilm | Jaskier | Good People | NewStudio) + Original + Sub (Rus, Deu, Eng)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1 / Серии: 1-10 из 10 (Баран бо Одар / Baran bo Odar) [2017, Германия, США, Триллер, драма, криминал, детектив, фантастика, SDR, WEB-DL 2160p, 4k] 7 x MVO + DVO (Кубик в Кубе) + Eng + Original + Sub (Rus, Eng, Deu, Heb)",
+      "magnet": "magnet:?xt=urn:btih:3D2B3F1882ACEBB5FC9741B09815735BB90B46DE&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 90570122854,
+      "size": "84.35 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1 / Серии: 1-10 из 10 (Баран бо Одар / Baran bo Odar) [2017, Германия, США, Триллер, драма, криминал, детектив, фантастика, SDR, WEB-DL 2160p, 4k] 7 x MVO + DVO (Кубик в Кубе) + Eng + Original + Sub (Rus, Eng, Deu, Heb)"
+    },
+    {
+      "title": "Тьма / Dark [S01-03] (2017-2020) WEB-DL 720p | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:024b59074f21bdb1caab1650df88c89de7c9856a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 31256624496,
+      "size": "29.11 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [S01-03] (2017-2020) WEB-DL 720p | NewStudio"
+    },
+    {
+      "title": "Тьма / Dark [S01] (2017) WEBRip 720p | Newstudio",
+      "magnet": "magnet:?xt=urn:btih:11e9403fa4d8820f9526fdba357b0ca29928bfc6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 10275709255,
+      "size": "9.57 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [S01] (2017) WEBRip 720p | Newstudio"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 720p] 5 x MVO (TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)",
+      "magnet": "magnet:?xt=urn:btih:B0DE31DDDE5B4C1657C63AFD6DF7A03A7BDEB33A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 70437463654,
+      "size": "65.60 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 720p] 5 x MVO (TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1 / Серии: 1-10 из 10 (Баран бо Одар) [2017, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 720p] MVO (LostFilm) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:105F7D0CFAC55E56BB7A59ED2463390CFF8445C1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 16954383400,
+      "size": "15.79 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1 / Серии: 1-10 из 10 (Баран бо Одар) [2017, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 720p] MVO (LostFilm) + Original + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Тьма / Dark [S01-03] (2017-2020) WEBRip 1080p | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:d5beba79205ea987b4a526d521c0b68f9a3405b4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 89217208156,
+      "size": "83.09 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [S01-03] (2017-2020) WEBRip 1080p | NewStudio"
+    },
+    {
+      "title": "Тьма / Dark [S02] (2019) WEBRip 1080p | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:8c86aa57d694e35195457e5bede850a6740a93fd&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 19348827668,
+      "size": "18.02 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [S02] (2019) WEBRip 1080p | NewStudio"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 1080p] 5 x MVO ( TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)",
+      "magnet": "magnet:?xt=urn:btih:D3E98B2E0480112916F30F2D39CD154BA71CD00D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 118165287731,
+      "size": "110.05 GB",
+      "season": 2,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 1080p] 5 x MVO ( TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)"
+    },
+    {
+      "title": "Тьма (1-3 сезоны: 1-26 серии из 26) / Dark / 2017-2020 / ПМ (NewStudio, Jaskier, LostFilm), ПД (Кубик в Кубе), СТ / HEVC / WEBRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:BD46E544585B2197350692DAFADFF9FE214F1290",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 37946036060,
+      "size": "35.34 GB",
+      "season": 2,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма (1-3 сезоны: 1-26 серии из 26) / Dark / 2017-2020 / ПМ (NewStudio, Jaskier, LostFilm), ПД (Кубик в Кубе), СТ / HEVC / WEBRip (1080p)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 2 / Серии: 1-8 из 8 (Баран бо Одар / Baran bo Odar) [2019, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 2160p, 4K] DVO (Кубик в Кубе) + 3 x MVO (LostFilm | Good People | NewStudio) + Original + Sub (Rus, Deu, Eng)",
+      "magnet": "magnet:?xt=urn:btih:6C9158FDA62195D5B18CFBAEAC42A0688E81B017&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 138126148239,
+      "size": "128.64 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 2 / Серии: 1-8 из 8 (Баран бо Одар / Baran bo Odar) [2019, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 2160p, 4K] DVO (Кубик в Кубе) + 3 x MVO (LostFilm | Good People | NewStudio) + Original + Sub (Rus, Deu, Eng)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 2 / Серии: 1-8 из 8 (Баран бо Одар / Baran bo Odar) [2019, Германия, США, Триллер, драма, криминал, детектив, фантастика, SDR, WEB-DL 2160p, 4k] 6 x MVO + DVO (Кубик в Кубе) + Eng + Original + Sub (Rus, Eng, Deu, Heb)",
+      "magnet": "magnet:?xt=urn:btih:83D70821C1F3B311BF8531609865E959732126F0&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 77781857730,
+      "size": "72.44 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 2 / Серии: 1-8 из 8 (Баран бо Одар / Baran bo Odar) [2019, Германия, США, Триллер, драма, криминал, детектив, фантастика, SDR, WEB-DL 2160p, 4k] 6 x MVO + DVO (Кубик в Кубе) + Eng + Original + Sub (Rus, Eng, Deu, Heb)"
+    },
+    {
+      "title": "Тьма / Dark [S01-03] (2017-2020) WEB-DL 720p | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:024b59074f21bdb1caab1650df88c89de7c9856a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 31256624496,
+      "size": "29.11 GB",
+      "episode": 0,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [S01-03] (2017-2020) WEB-DL 720p | NewStudio"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 720p] 5 x MVO (TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)",
+      "magnet": "magnet:?xt=urn:btih:B0DE31DDDE5B4C1657C63AFD6DF7A03A7BDEB33A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 70437463654,
+      "size": "65.60 GB",
+      "season": 2,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 720p] 5 x MVO (TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 2 / Серии: 1-8 из 8 (Баран бо Одар / Baran bo Odar) [2019, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEB-DL 720p] DVO (Кубик в Кубе) + Original + Sub (Rus, Deu, Eng)",
+      "magnet": "magnet:?xt=urn:btih:5CA19526E477CB1336CEB03FC67FAB0EAFBC570D&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 10597831802,
+      "size": "9.87 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 2 / Серии: 1-8 из 8 (Баран бо Одар / Baran bo Odar) [2019, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEB-DL 720p] DVO (Кубик в Кубе) + Original + Sub (Rus, Deu, Eng)"
+    },
+    {
+      "title": "Тьма / Dark [S01-03] (2017-2020) WEBRip 1080p | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:d5beba79205ea987b4a526d521c0b68f9a3405b4&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 89217208156,
+      "size": "83.09 GB",
+      "episode": 0,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [S01-03] (2017-2020) WEBRip 1080p | NewStudio"
+    },
+    {
+      "title": "Тьма / Dark [3 сезон] (2020) WEBRip 1080p | LostFilm",
+      "magnet": "magnet:?xt=urn:btih:d33f076e2a09d5d51f7e2661cb06c8b6e3a403df&dn=Dark.S03.WEBRip.1080p.LostFilm&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 24298777477,
+      "size": "22.63 GB",
+      "episode": 0,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [3 сезон] (2020) WEBRip 1080p | LostFilm"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 1080p] 5 x MVO ( TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)",
+      "magnet": "magnet:?xt=urn:btih:D3E98B2E0480112916F30F2D39CD154BA71CD00D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 118165287731,
+      "size": "110.05 GB",
+      "season": 3,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 1080p] 5 x MVO ( TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)"
+    },
+    {
+      "title": "Тьма (1-3 сезоны: 1-26 серии из 26) / Dark / 2017-2020 / ПМ (NewStudio, Jaskier, LostFilm), ПД (Кубик в Кубе), СТ / HEVC / WEBRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:BD46E544585B2197350692DAFADFF9FE214F1290",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 37946036060,
+      "size": "35.34 GB",
+      "season": 3,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма (1-3 сезоны: 1-26 серии из 26) / Dark / 2017-2020 / ПМ (NewStudio, Jaskier, LostFilm), ПД (Кубик в Кубе), СТ / HEVC / WEBRip (1080p)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 3 / Серии: 1-8 из 8 (Баран бо Одар / Baran bo Odar) [2020, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 2160p, 4k] DVO (Кубик в Кубе) + 4 x MVO (LostFilm | Jaskier | Good People | NewStudio) + Original + Sub (Rus, Deu, Eng)",
+      "magnet": "magnet:?xt=urn:btih:29D37A9C4A240C6117E49631BC17B5B8F12A7DFF&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 68150393569,
+      "size": "63.47 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 3 / Серии: 1-8 из 8 (Баран бо Одар / Baran bo Odar) [2020, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEBRip 2160p, 4k] DVO (Кубик в Кубе) + 4 x MVO (LostFilm | Jaskier | Good People | NewStudio) + Original + Sub (Rus, Deu, Eng)"
+    },
+    {
+      "title": "Тьма / Dark (2017-2020) WEBRip [H.264/2160p] (сезон 1-3, серии 1-26 из 26) TVShows, Good People, IdeaFilm, Кубик в Кубе, NewStudio, LostFilm, HDrezka",
+      "magnet": "magnet:?xt=urn:btih:03F6E2EA2951A882F827BDC2300EEDB004A0EC5A",
+      "quality": "4K",
+      "source": "JacRed · nnmclub",
+      "bytes": 318901321728,
+      "size": "297.00 GB",
+      "season": 3,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark (2017-2020) WEBRip [H.264/2160p] (сезон 1-3, серии 1-26 из 26) TVShows, Good People, IdeaFilm, Кубик в Кубе, NewStudio, LostFilm, HDrezka"
+    },
+    {
+      "title": "Тьма / Dark [S01-03] (2017-2020) WEB-DL 720p | NewStudio",
+      "magnet": "magnet:?xt=urn:btih:024b59074f21bdb1caab1650df88c89de7c9856a&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 31256624496,
+      "size": "29.11 GB",
+      "episode": 0,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark [S01-03] (2017-2020) WEB-DL 720p | NewStudio"
+    },
+    {
+      "title": "Тьма 3 сезон (1-8 из 8) / Dark (2017) WEBRip 720p | AVC @ LostFilm",
+      "magnet": "magnet:?xt=urn:btih:2187d68bccf1640f9017ce85efd56d50618e0f00&dn=Dark.WEBRip.720p.LostFilm&tr=udp://opentor.org:2710&tr=http://tracker.filetracker.pl:8089/announce&tr=http://tracker2.wasabii.com.tw:6969/announce&tr=http://tracker.grepler.com:6969/announce&tr=http://125.227.35.196:6969/announce&tr=http://tracker.tiny-vps.com:6969/announce&tr=http://87.248.186.252:8080/announce&tr=http://210.244.71.25:6969/announce&tr=http://46.4.109.148:6969/announce&tr=udp://46.148.18.250:2710&tr=http://tracker.dler.org:6969/announce&tr=udp://[2001:67c:28f8:92::1111:1]:2710&tr=udp://ipv6.leechers-paradise.org:6969&tr=udp://explodie.org:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.openbittorrent.com:80/announce&tr=udp://tracker.moeking.me:6969/announce&tr=udp://code2chicken.nl:6969/announce&tr=udp://discord.heihachi.pw:6969/announce&tr=http://vps02.net.orel.ru:80/announce&tr=http://tracker.files.fm:6969/announce",
+      "quality": "720p",
+      "source": "JacRed · bitru",
+      "bytes": 15279346155,
+      "size": "14.23 GB",
+      "episode": 0,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма 3 сезон (1-8 из 8) / Dark (2017) WEBRip 720p | AVC @ LostFilm"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 720p] 5 x MVO (TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)",
+      "magnet": "magnet:?xt=urn:btih:B0DE31DDDE5B4C1657C63AFD6DF7A03A7BDEB33A&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 70437463654,
+      "size": "65.60 GB",
+      "season": 3,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 1-3 / Серии: 1-26 из 26 (Баран бо Одар / Baran bo Odar) [2017-2020, Германия, США, триллер, фантастика, драма, криминал, детектив, WEBRip 720p] 5 x MVO (TVShows | Good People | IdeaFilm | NewStudio | LostFilm ) + DVO (Кубик в Кубе) + Original + Sub (Rus, Deu)"
+    },
+    {
+      "title": "Тьма / Dark / Сезон: 3 / Серии: 1-8 из 8 (Баран бо Одар) [2020, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEB-DL 720p] DVO (Кубик в кубе) + MVO (NewStudio) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:8AF2C54509A4FEC9294CBE104B4875CB945105EC&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 17115444674,
+      "size": "15.94 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Тьма / Dark / Сезон: 3 / Серии: 1-8 из 8 (Баран бо Одар) [2020, Германия, США, Триллер, драма, криминал, детектив, фантастика, WEB-DL 720p] DVO (Кубик в кубе) + MVO (NewStudio) + Original + Sub (Rus, Eng)"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-29T01:49:13Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt5753856/img",
+    "background": "https://images.metahub.space/background/medium/tt5753856/img"
+  }
+}
