@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798640229,
-  "updatedAt": "2026-12-30T14:14:36Z",
+  "revision": 1798673622,
+  "updatedAt": "2026-12-30T23:31:55Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -1195,8 +1195,8 @@
         "Комедия"
       ],
       "imdbRating": "6.6",
-      "card": "cards/3ac2bd496db004ec5c931b90f563893b59d928e584de455d968922b4da9c84d4.json",
-      "sha256": "3ac2bd496db004ec5c931b90f563893b59d928e584de455d968922b4da9c84d4",
+      "card": "cards/10e6e7b6632c4eb8ff0f60893d7e9e88065ec897ab41fb464dc3dd55a5b98c52.json",
+      "sha256": "10e6e7b6632c4eb8ff0f60893d7e9e88065ec897ab41fb464dc3dd55a5b98c52",
       "localized": true,
       "provider": "github"
     },
@@ -1985,8 +1985,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "46 мин",
-      "card": "cards/a602668ef9e86af44d6787e7500a5fd8e36af54bb8cbe2e58e0b6d71fad74e67.json",
-      "sha256": "a602668ef9e86af44d6787e7500a5fd8e36af54bb8cbe2e58e0b6d71fad74e67",
+      "card": "cards/fde1524c7b7d26bc41f407f5655295fcfa81664c8dc5e6abb7e6f0658680fd6f.json",
+      "sha256": "fde1524c7b7d26bc41f407f5655295fcfa81664c8dc5e6abb7e6f0658680fd6f",
       "localized": true,
       "provider": "github"
     },
@@ -2249,8 +2249,8 @@
       ],
       "imdbRating": "7.2",
       "runtime": "45 мин",
-      "card": "cards/9f2ac3aecde49561fdf732457af445666d911087485b54bb70d5521e875c20da.json",
-      "sha256": "9f2ac3aecde49561fdf732457af445666d911087485b54bb70d5521e875c20da",
+      "card": "cards/3c0907295a5692d7e04298f6aed06258a8a892f4f518bec59fb541450700cd95.json",
+      "sha256": "3c0907295a5692d7e04298f6aed06258a8a892f4f518bec59fb541450700cd95",
       "localized": true,
       "provider": "github"
     },
