@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798611323,
-  "updatedAt": "2026-12-30T06:12:38Z",
+  "revision": 1798614536,
+  "updatedAt": "2026-12-30T07:07:40Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -35,8 +35,8 @@
       ],
       "imdbRating": "6.8",
       "runtime": "33 мин",
-      "card": "cards/8150fcb69b858c6b7200af97d6ba8039262ba8613957f9fb4db089d4aab16108.json",
-      "sha256": "8150fcb69b858c6b7200af97d6ba8039262ba8613957f9fb4db089d4aab16108",
+      "card": "cards/ec8d89eddfbfaacfb1046f000d06c8aeb3c1b1080d386d2a535ebd71eae4dfbe.json",
+      "sha256": "ec8d89eddfbfaacfb1046f000d06c8aeb3c1b1080d386d2a535ebd71eae4dfbe",
       "localized": true,
       "provider": "github"
     },
@@ -63,8 +63,8 @@
       ],
       "imdbRating": "8.1",
       "runtime": "54 мин",
-      "card": "cards/690af11c2dfe5005ffc96fb3a958f81a398380027f70511ae659b5827d187ee7.json",
-      "sha256": "690af11c2dfe5005ffc96fb3a958f81a398380027f70511ae659b5827d187ee7",
+      "card": "cards/4b5a3260ae3dfdc92667bbf2f0aa1c6adb02bb36ccb13a0a0fad8632941be3a4.json",
+      "sha256": "4b5a3260ae3dfdc92667bbf2f0aa1c6adb02bb36ccb13a0a0fad8632941be3a4",
       "localized": true,
       "provider": "github"
     },
@@ -4848,8 +4848,8 @@
       ],
       "imdbRating": "7.1",
       "runtime": "43 мин",
-      "card": "cards/f0bad270572ec85db2d89190cc9e400c46c076cd57b0ace25e8dbef21084ef27.json",
-      "sha256": "f0bad270572ec85db2d89190cc9e400c46c076cd57b0ace25e8dbef21084ef27",
+      "card": "cards/c69d72ab499714a312ea24ce3dbc509259428ad08deef1b28974e2ff741bde0b.json",
+      "sha256": "c69d72ab499714a312ea24ce3dbc509259428ad08deef1b28974e2ff741bde0b",
       "localized": true,
       "provider": "github"
     },
@@ -6939,8 +6939,8 @@
         "Комедия"
       ],
       "imdbRating": "7.5",
-      "card": "cards/d2ba5cb5d69c1e1b68a995d2bbabee7f98e97cc578d6f9777d889e8d96ac3d0c.json",
-      "sha256": "d2ba5cb5d69c1e1b68a995d2bbabee7f98e97cc578d6f9777d889e8d96ac3d0c",
+      "card": "cards/21e52455903e53f52ad097e8f29a3da71e9bccbeef91b919f89b0bd433224127.json",
+      "sha256": "21e52455903e53f52ad097e8f29a3da71e9bccbeef91b919f89b0bd433224127",
       "localized": true,
       "provider": "github"
     },
