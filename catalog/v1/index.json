@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798719912,
-  "updatedAt": "2026-12-31T12:15:54Z",
+  "revision": 1798721013,
+  "updatedAt": "2026-12-31T12:43:33Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,39 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt13918446",
+      "ids": [
+        "tt13918446"
+      ],
+      "imdbId": "tt13918446",
+      "name": "Гарри Поттер",
+      "type": "series",
+      "year": "2026",
+      "origin": "other",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/39e9e55b1f7a391555c6c7b3b69fd023877334ca4092679d37fd7e370455118a.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2f57a6890f363694773ea6fd06c70320200cde6a1908fd664e5346cd0587a0af.jpg",
+      "description": "В одиннадцатый день рождения Гарри узнаёт, что его ждут в школе магии. В Хогвартсе он впервые находит друзей и вместе с ними пытается разгадать тайну запретного коридора. Первый сезон сериала HBO снят по книге «Гарри Поттер и философский камень».",
+      "originalName": "Harry Potter",
+      "aliases": [
+        "Гарри Поттер",
+        "Harry Potter",
+        "Гарри Поттер и философский камень",
+        "Harry Potter and the Philosopher's Stone",
+        "Гарри Поттер HBO",
+        "Harry Potter and the Sorcerer's Stone"
+      ],
+      "genres": [
+        "Приключения",
+        "Драма",
+        "Фэнтези"
+      ],
+      "runtime": "60 мин",
+      "card": "cards/b8945e3bfa86ba3035c67f692717bc234f217817908cbeda4310224af9918989.json",
+      "sha256": "b8945e3bfa86ba3035c67f692717bc234f217817908cbeda4310224af9918989",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt8962124",
       "ids": [

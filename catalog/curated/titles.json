@@ -9,6 +9,37 @@
   ],
   "items": [
     {
+      "id": "tt13918446",
+      "name": "Гарри Поттер",
+      "type": "series",
+      "origin": "other",
+      "year": "2026",
+      "sourceYearMin": 2026,
+      "searchName": "Harry Potter",
+      "aliases": [
+        "Harry Potter",
+        "Гарри Поттер и философский камень",
+        "Harry Potter and the Philosopher's Stone",
+        "Гарри Поттер HBO",
+        "Harry Potter and the Sorcerer's Stone"
+      ],
+      "description": "В одиннадцатый день рождения Гарри узнаёт, что его ждут в школе магии. В Хогвартсе он впервые находит друзей и вместе с ними пытается разгадать тайну запретного коридора. Первый сезон сериала HBO снят по книге «Гарри Поттер и философский камень».",
+      "cast": [
+        "Dominic McLaughlin",
+        "Arabella Stanton",
+        "Alastair Stout",
+        "John Lithgow",
+        "Janet McTeer",
+        "Paapa Essiedu",
+        "Nick Frost"
+      ],
+      "kpId": 4324441,
+      "metadataSources": [
+        "https://www.kinopoisk.ru/series/4324441/",
+        "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-the-philosophers-stone-debut-around-world-christmas"
+      ]
+    },
+    {
       "id": "tt0232500",
       "name": "Форсаж",
       "type": "movie",

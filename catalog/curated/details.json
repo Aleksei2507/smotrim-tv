@@ -2161,5 +2161,32 @@
         "tvmazeId": 81110
       }
     ]
+  },
+  "tt13918446": {
+    "videos": [
+      {
+        "id": "tt13918446:1:1",
+        "season": 1,
+        "episode": 1,
+        "title": "Мальчик, который выжил",
+        "description": "Загадочные письма приходят в дом Дурслей. Как ни старается дядя Вернон, скрыть от Гарри правду о его семье не получается.",
+        "released": "2026-12-25",
+        "source": "https://api.tvmaze.com/shows/68803/episodes"
+      },
+      {
+        "id": "tt13918446:1:2",
+        "season": 1,
+        "episode": 2,
+        "title": "Распределяющая шляпа",
+        "description": "На пути в Хогвартс Гарри знакомится с Роном и Гермионой. В Большом зале первокурсников ждёт распределение по факультетам.",
+        "released": "2026-12-25",
+        "source": "https://api.tvmaze.com/shows/68803/episodes"
+      }
+    ],
+    "episodeSources": [
+      "https://api.tvmaze.com/shows/68803/episodes",
+      "https://help.hbomax.com/am/Answer/Detail/000002823",
+      "https://www.kinopoisk.ru/series/4324441/episodes/"
+    ]
   }
 }
