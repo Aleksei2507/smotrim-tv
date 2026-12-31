@@ -1,0 +1,170 @@
+{
+  "id": "tt13918446",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/39e9e55b1f7a391555c6c7b3b69fd023877334ca4092679d37fd7e370455118a.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/2f57a6890f363694773ea6fd06c70320200cde6a1908fd664e5346cd0587a0af.jpg",
+  "genres": [
+    "Приключения",
+    "Драма",
+    "Фэнтези"
+  ],
+  "runtime": "60 мин",
+  "releaseInfo": "2026–",
+  "trailers": [
+    {
+      "source": "5wUzpKCAD6k",
+      "type": "Trailer"
+    },
+    {
+      "source": "SJVmeJaS44s",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Гарри Поттер",
+  "origin": "other",
+  "year": "2026",
+  "sourceYearMin": 2026,
+  "searchName": "Harry Potter",
+  "aliases": [
+    "Гарри Поттер",
+    "Harry Potter",
+    "Гарри Поттер и философский камень",
+    "Harry Potter and the Philosopher's Stone",
+    "Гарри Поттер HBO",
+    "Harry Potter and the Sorcerer's Stone"
+  ],
+  "description": "В одиннадцатый день рождения Гарри узнаёт, что его ждут в школе магии. В Хогвартсе он впервые находит друзей и вместе с ними пытается разгадать тайну запретного коридора. Первый сезон сериала HBO снят по книге «Гарри Поттер и философский камень».",
+  "cast": [
+    "Dominic McLaughlin",
+    "Arabella Stanton",
+    "Alastair Stout",
+    "John Lithgow",
+    "Janet McTeer",
+    "Paapa Essiedu",
+    "Nick Frost"
+  ],
+  "kpId": 4324441,
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt13918446.json",
+    "https://www.kinopoisk.ru/series/4324441/",
+    "https://press.wbd.com/us/media-release/hbo-original-series-harry-potter-and-the-philosophers-stone-debut-around-world-christmas",
+    "https://api.tvmaze.com/shows/68803/episodes",
+    "https://help.hbomax.com/am/Answer/Detail/000002823",
+    "https://www.kinopoisk.ru/series/4324441/episodes/"
+  ],
+  "imdbId": "tt13918446",
+  "ids": [
+    "tt13918446"
+  ],
+  "originalName": "Harry Potter",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-31T19:52:27Z",
+  "videos": [
+    {
+      "id": "tt13918446:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Мальчик, который выжил",
+      "description": "Загадочные письма приходят в дом Дурслей. Как ни старается дядя Вернон, скрыть от Гарри правду о его семье не получается.",
+      "released": "2026-12-25",
+      "source": "https://api.tvmaze.com/shows/68803/episodes"
+    },
+    {
+      "id": "tt13918446:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Распределяющая шляпа",
+      "description": "На пути в Хогвартс Гарри знакомится с Роном и Гермионой. В Большом зале первокурсников ждёт распределение по факультетам.",
+      "released": "2026-12-25",
+      "source": "https://api.tvmaze.com/shows/68803/episodes"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Гарри Поттер 1 сезон (1-2 из 8) / Harry Potter (2026) WEB-DL 1080p | AVC @ LostFilm",
+      "magnet": "magnet:?xt=urn:btih:6dcc3884fd6bdbec7cc097886ec564e9480b8800&dn=HarryPotter.S1.2026.LostFiln&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann&tr=http%3A%2F%2Fopen.tracker.cl%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=http%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Ftracker.waaa.moe%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.bt4g.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.onetracker.net%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.pmman.tech%3A443%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fopen.demonii.com%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentor.net%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · bitru",
+      "bytes": 7462505676,
+      "size": "6.95 GB",
+      "episode": 0,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Гарри Поттер 1 сезон (1-2 из 8) / Harry Potter (2026) WEB-DL 1080p | AVC @ LostFilm"
+    },
+    {
+      "title": "Гарри Поттер / Harry Potter / Сезон: 1 / Серии: 1-2 из 8 (Марк Майлод) [2026, Великобритания, США, фэнтези, драма, приключения, семейный, WEB-DL 720p] Dub (Movie Dubbing) + MVO (LostFilm, TVShows) + Original + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:9B9ACDC59F0841B4B46CD47B04F0340095237F13&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "source": "JacRed · rutracker",
+      "bytes": 5465345884,
+      "quality": "720p",
+      "size": "5.09 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "audioLanguage": "ru",
+      "languageEvidence": "Гарри Поттер / Harry Potter / Сезон: 1 / Серии: 1-2 из 8 (Марк Майлод) [2026, Великобритания, США, фэнтези, драма, приключения, семейный, WEB-DL 720p] Dub (Movie Dubbing) + MVO (LostFilm, TVShows) + Original + Sub (Rus, Eng)",
+      "label": "Русский дубляж · Movie Dubbing"
+    },
+    {
+      "title": "Гарри Поттер / Harry Potter / Сезон: 1 / Серии: 1-2 из 8 (Марк Майлод / Mark Mylod) [2026, США, Великобритания, фэнтези, семейный, приключения, драма, WEB-DL 1080p] Dub (Movie Dubbing) + Ukr + Original + Sub (Rus, Ukr, Eng)",
+      "magnet": "magnet:?xt=urn:btih:66FC11EBA72738644798CE1A5D3AC137D56F008D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "source": "JacRed · rutracker",
+      "bytes": 9760313180,
+      "quality": "1080p",
+      "size": "9.09 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "audioLanguage": "ru",
+      "languageEvidence": "Гарри Поттер / Harry Potter / Сезон: 1 / Серии: 1-2 из 8 (Марк Майлод / Mark Mylod) [2026, США, Великобритания, фэнтези, семейный, приключения, драма, WEB-DL 1080p] Dub (Movie Dubbing) + Ukr + Original + Sub (Rus, Ukr, Eng)",
+      "label": "Русский дубляж · Movie Dubbing"
+    },
+    {
+      "title": "Гарри Поттер / Harry Potter / Сезон: 1 / Серии: 1-2 из 8 (Марк Майлод) [2026, Великобритания, США, фэнтези, драма, приключения, семейный, SDR, WEB-DL 2160p, 4k] Dub (Movie Dubbing) + Dub (Ukr) + Original + Sub (Rus, Eng, Ukr)",
+      "magnet": "magnet:?xt=urn:btih:8EEAA5A664B6B328A72A5F5E46C84FE3B758ABEB&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "source": "JacRed · rutracker",
+      "bytes": 15687368048,
+      "quality": "4K",
+      "size": "14.61 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "audioLanguage": "ru",
+      "languageEvidence": "Гарри Поттер / Harry Potter / Сезон: 1 / Серии: 1-2 из 8 (Марк Майлод) [2026, Великобритания, США, фэнтези, драма, приключения, семейный, SDR, WEB-DL 2160p, 4k] Dub (Movie Dubbing) + Dub (Ukr) + Original + Sub (Rus, Eng, Ukr)",
+      "label": "Русский дубляж · Movie Dubbing"
+    },
+    {
+      "title": "Гарри Поттер / Harry Potter / Сезон: 1 / Серии: 1-2 из 8 (Марк Майлод) [2026, Великобритания, США, фэнтези, драма, приключения, семейный, WEB-DL 2160p, HDR10, HDR10+, Dolby Vision] Dub (Movie Dubbing) + Dub (Ukr) + Original + Sub (Rus, Eng, Chi, Heb, Ron, Ukr)",
+      "magnet": "magnet:?xt=urn:btih:23EF5252430189411D9231BC046FC0BEE56F6912&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "source": "JacRed · rutracker",
+      "bytes": 15805479649,
+      "quality": "4K",
+      "size": "14.72 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "audioLanguage": "ru",
+      "languageEvidence": "Гарри Поттер / Harry Potter / Сезон: 1 / Серии: 1-2 из 8 (Марк Майлод) [2026, Великобритания, США, фэнтези, драма, приключения, семейный, WEB-DL 2160p, HDR10, HDR10+, Dolby Vision] Dub (Movie Dubbing) + Dub (Ukr) + Original + Sub (Rus, Eng, Chi, Heb, Ron, Ukr)",
+      "label": "Русский дубляж · Movie Dubbing"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-31T19:52:27Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt13918446/img",
+    "background": "https://images.metahub.space/background/medium/tt13918446/img"
+  }
+}
