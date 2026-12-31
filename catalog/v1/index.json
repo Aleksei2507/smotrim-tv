@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798673622,
-  "updatedAt": "2026-12-30T23:31:55Z",
+  "revision": 1798701153,
+  "updatedAt": "2026-12-31T07:11:22Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -4549,8 +4549,8 @@
       ],
       "imdbRating": "8.6",
       "runtime": "53 мин",
-      "card": "cards/ebd6dc53efb8b5efc1c3190b99bc3690725734a082f00effd1186d8a0b7af8e4.json",
-      "sha256": "ebd6dc53efb8b5efc1c3190b99bc3690725734a082f00effd1186d8a0b7af8e4",
+      "card": "cards/f5560ae249532f2b6117f02c52c48e8e58239ddb74f7b68658bb8ac1003ccaf9.json",
+      "sha256": "f5560ae249532f2b6117f02c52c48e8e58239ddb74f7b68658bb8ac1003ccaf9",
       "localized": true,
       "provider": "github"
     },
@@ -4638,8 +4638,8 @@
       ],
       "imdbRating": "9.0",
       "runtime": "52 мин",
-      "card": "cards/e49db9b5471a38d36b20d1dce6480c80f5aff7dc473be090262260a22e1007bc.json",
-      "sha256": "e49db9b5471a38d36b20d1dce6480c80f5aff7dc473be090262260a22e1007bc",
+      "card": "cards/62ecd8a44148292a81728f407b318f9c0586d8b2b8554d6238a91c17bee765a9.json",
+      "sha256": "62ecd8a44148292a81728f407b318f9c0586d8b2b8554d6238a91c17bee765a9",
       "localized": true,
       "provider": "github"
     },
@@ -4698,8 +4698,8 @@
       ],
       "imdbRating": "6.6",
       "runtime": "107 мин",
-      "card": "cards/125a19fd90255966d5047a7113058bdbb1a76151d60f251442d228888f86ccbb.json",
-      "sha256": "125a19fd90255966d5047a7113058bdbb1a76151d60f251442d228888f86ccbb",
+      "card": "cards/f0f3dc6de58ce297155e8336019b00f991a01fe888026b96c77137008bd24c30.json",
+      "sha256": "f0f3dc6de58ce297155e8336019b00f991a01fe888026b96c77137008bd24c30",
       "localized": true,
       "provider": "github"
     },
@@ -4726,10 +4726,10 @@
         "Приключения",
         "Комедия"
       ],
-      "imdbRating": "7.6",
+      "imdbRating": "7.3",
       "runtime": "103 мин",
-      "card": "cards/b4f1288ecac34474d703823e198cf20852cae4262c4a2aec4eacff076c4afa3f.json",
-      "sha256": "b4f1288ecac34474d703823e198cf20852cae4262c4a2aec4eacff076c4afa3f",
+      "card": "cards/2e4be4f471a425d0e77e636aed876adbeb2d125704b7a3383c6f7efa29ea7081.json",
+      "sha256": "2e4be4f471a425d0e77e636aed876adbeb2d125704b7a3383c6f7efa29ea7081",
       "localized": true,
       "provider": "github"
     },
@@ -4745,7 +4745,7 @@
       "origin": "other",
       "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9c7c77f26c3248971467ba4511d9d5007cd800c41fc0d12cfab69bbd006be8d7.jpg",
       "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c4fa6859d1f0bbc19354dad6006d6c7aaf1c7360a1da272c27e55967e3f2d57e.jpg",
-      "description": "После авиакатастрофы офицер спецназа Джеймс Белмонт и его боевая собака Один оказываются в глуши Аляски. Вместе они вынуждены вести жестокую борьбу за выживание против стихии.",
+      "description": "Спецназовец в отставке Джеймс Белмонт и его боевой пёс Один, травмированные на войне, путешествуют на небольшом самолёте по Аляске. Во время очередного перелёта у Джеймса случается приступ, самолёт теряет управление и разбивается, а Одина выбрасывает в лесной массив. Чудом уцелев, Джеймс и Один п…",
       "originalName": "Heart of the Beast",
       "aliases": [
         "Сердце зверя",
@@ -4756,40 +4756,10 @@
         "Приключения",
         "Драма"
       ],
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "runtime": "105 мин",
-      "card": "cards/abe9a735aaa7b9764540bfc2d21926e0fa0a5fe87a94951c73659ce0e9c72c77.json",
-      "sha256": "abe9a735aaa7b9764540bfc2d21926e0fa0a5fe87a94951c73659ce0e9c72c77",
-      "localized": true,
-      "provider": "github"
-    },
-    {
-      "id": "tt31349844",
-      "ids": [
-        "tt31349844"
-      ],
-      "imdbId": "tt31349844",
-      "name": "Курьер",
-      "type": "movie",
-      "year": "2026",
-      "origin": "other",
-      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/c8e816a427a1a5644b5bc89ad7d981a1d7f704aa96daf7b0b209bfb87d04ab68.jpg",
-      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/591bcf7c56652f19d98977c698d1bafc4ec98746e18854a8f961b9d0f24f54e8.jpg",
-      "description": "Брисбен. Хэнк Мэлоун — бывший военный и алкоголик в завязке, ныне работающий частным курьером. Его новый заказ — в кратчайшие сроки доставить в больницу перевозчика органов Бена Бишопа, везущего печень для семилетней девочки, которой требуется срочная пересадка. Вскоре простая задача превращается…",
-      "originalName": "Runner",
-      "aliases": [
-        "Курьер",
-        "Runner"
-      ],
-      "genres": [
-        "Боевик",
-        "Комедия",
-        "Триллер"
-      ],
-      "imdbRating": "6.6",
-      "runtime": "97 мин",
-      "card": "cards/a7c208adc1360400ef49e2f814008d2b4ea2092d091d479234f526147a202a6a.json",
-      "sha256": "a7c208adc1360400ef49e2f814008d2b4ea2092d091d479234f526147a202a6a",
+      "card": "cards/e32c2a6e2d233db8cc1e3e0ea2bce3454c374daea861c9048bd4d24633770067.json",
+      "sha256": "e32c2a6e2d233db8cc1e3e0ea2bce3454c374daea861c9048bd4d24633770067",
       "localized": true,
       "provider": "github"
     },

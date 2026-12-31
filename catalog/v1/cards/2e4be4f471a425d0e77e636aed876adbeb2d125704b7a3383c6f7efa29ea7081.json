@@ -1,0 +1,118 @@
+{
+  "id": "tt1756855",
+  "type": "movie",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/df92a634d2546a405d366ed4e15d665c9da7a16485fce136af9b721c77cdf704.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/de4ba27aca34cdc949597b2f509872b49a2c20f84b38d7446cb2e7562f6fc6e0.jpg",
+  "genres": [
+    "Мультфильм",
+    "Приключения",
+    "Комедия"
+  ],
+  "runtime": "103 мин",
+  "imdbRating": "7.3",
+  "releaseInfo": "2026",
+  "trailers": [
+    {
+      "source": "kMsiD1Nky5I",
+      "type": "Trailer"
+    },
+    {
+      "source": "H-43VeYGiPM",
+      "type": "Trailer"
+    }
+  ],
+  "name": "Хитрый койот",
+  "description": "Легендарный Хитрый Койот оказывается среди людей. Устав быть вечной жертвой неудачных изобретений корпорации «АКМЕ», он нанимает адвоката и подает на компанию в суд. Теперь вместо погони за Дорожным Бегуном его ждет судебная битва с безжалостным корпоративным юристом Бадди Крейном, для которого прибыль важнее справедливости.",
+  "aliases": [
+    "Хитрый койот",
+    "Coyote vs. Acme"
+  ],
+  "kpId": 572477,
+  "origin": "other",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/572477/"
+  ],
+  "year": "2026",
+  "imdbId": "tt1756855",
+  "ids": [
+    "tt1756855"
+  ],
+  "originalName": "Coyote vs. Acme",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2026-12-31T07:11:22Z",
+  "sources": [
+    {
+      "title": "Хитрый койот / Coyote vs. Acme (Дэйв Грин / Dave Green) [2026, США, фэнтези, комедия, приключения, семейный, WEB-DL 1080p] [Локализованный видеоряд] Dub (Мосфильм-Мастер) + Original Eng + Sub (Rus, Eng)",
+      "magnet": "magnet:?xt=urn:btih:CCAE098E94BDD7A3A00912DAFEC0E72EAA615D9E&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 4166118277,
+      "size": "3.88 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Хитрый койот / Coyote vs. Acme (Дэйв Грин / Dave Green) [2026, США, фэнтези, комедия, приключения, семейный, WEB-DL 1080p] [Локализованный видеоряд] Dub (Мосфильм-Мастер) + Original Eng + Sub (Rus, Eng)"
+    },
+    {
+      "title": "Хитрый койот / Coyote vs. Acme (2026) BDRip 1080p от селезень | D | Мосфильм-Мастер",
+      "magnet": "magnet:?xt=urn:btih:826F2ACC5CEDD39DD7101C9B3724E773170093C9&xl=9064313515&dn=Coyote.Vs.Acme.2026.BDRip.1080p.seleZen.mkv.torrent&tr=http%3A%2F%2Fbt.desol.one%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.tamersunion.org%3A443%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker1.myporn.club%3A9337%2Fannounce&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Fbt.desol.one%3A2710%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · selezen",
+      "bytes": 9062380994,
+      "size": "8.44 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Хитрый койот / Coyote vs. Acme (2026) BDRip 1080p от селезень | D | Мосфильм-Мастер"
+    },
+    {
+      "title": "Хитрый койот / Coyote vs. Acme (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:6486e11aebb78dd1bff732558c0683667497f292&dn=Coyote.vs.Acme.2026.x265.WEB-DL.2160p.HDR-DV.mkv",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 19767586979,
+      "size": "18.41 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Хитрый койот / Coyote vs. Acme (2026) UHD WEB-DL 2160p | 4K | HDR10+ | Dolby Vision P8 | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Хитрый койот / Coyote vs. Acme (2026) UHD DCPRip 2160p | 4K | HDR10 | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:70e211914b5b65d057fd2c491b9501c60eccb0b3&dn=Coyote.vs.Acme.2026.DCP.x265.WEB-DL.2160p.HDR.mkv",
+      "quality": "4K",
+      "source": "JacRed · korsars",
+      "bytes": 12219181957,
+      "size": "11.38 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Хитрый койот / Coyote vs. Acme (2026) UHD DCPRip 2160p | 4K | HDR10 | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Хитрый койот / Coyote vs. Acme (2026) DCPRip 720p от New-Team | D, P | HDRezka Studio",
+      "magnet": "magnet:?xt=urn:btih:0cf256a65e023073cd7f73044f7ffacd589417f9&tr=http%3A%2F%2Fkorsars.pro%2Fbt%2Fannounce.php%3Fuk%3DRm2prGZuq2",
+      "quality": "720p",
+      "source": "JacRed · korsars",
+      "bytes": 4552665333,
+      "size": "4.24 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Хитрый койот / Coyote vs. Acme (2026) DCPRip 720p от New-Team | D, P | HDRezka Studio"
+    },
+    {
+      "title": "Хитрый койот / Coyote vs. Acme (2026) BDRip 720p от DoMiNo &amp; селезень | D | Мосфильм-Мастер",
+      "magnet": "magnet:?xt=urn:btih:A3CB650BAA81289B287D119F32AD41F1A2D2D0EC&xl=4605872205&dn=%D0%A5%D0%B8%D1%82%D1%80%D1%8B%D0%B9+%D0%BA%D0%BE%D0%B9%D0%BE%D1%82.2026.DUB.BDRip.720p.x264.seleZen.mkv.torrent&tr=http%3A%2F%2Fbt.desol.one%3A2710%2Fannounce&tr=https%3A%2F%2Ftracker.pmman.tech%3A443%2Fannounce&tr=udp%3A%2F%2Ftracker.qu.ax%3A6969%2Fannounce&tr=http%3A%2F%2Fbt.searchtor.to%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Fopentor.net%3A6969&tr=http%3A%2F%2Fh4.trakx.nibba.trade%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.dler.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.bt4g.com%3A2095%2Fannounce&tr=http%3A%2F%2Ftracker.renfei.net%3A8080%2Fannounce&tr=http%3A%2F%2Fbt.desol.one%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.torrent.eu.org%3A451%2Fannounce&tr=http%3A%2F%2Ftracker.waaa.moe%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.breizh.pm%3A6969%2Fannounce&tr=http%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce&tr=http%3A%2F%2Fbt2.archive.org%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.zhuqiy.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.mywaifu.best%3A6969%2Fannounce&tr=https%3A%2F%2Ftracker.breizh.pm%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.zhuqiy.com%3A443%2Fannounce&tr=https%3A%2F%2Ftracker.7471.top%3A443%2Fannounce",
+      "quality": "720p",
+      "source": "JacRed · selezen",
+      "bytes": 4606352424,
+      "size": "4.29 GB",
+      "audioLanguage": "ru",
+      "label": "Русская озвучка · по описанию раздачи",
+      "languageEvidence": "Хитрый койот / Coyote vs. Acme (2026) BDRip 720p от DoMiNo &amp; селезень | D | Мосфильм-Мастер"
+    }
+  ],
+  "sourcesUpdatedAt": "2026-12-31T07:11:22Z",
+  "artworkSources": {
+    "poster": "https://images.metahub.space/poster/small/tt1756855/img",
+    "background": "https://images.metahub.space/background/medium/tt1756855/img"
+  }
+}
