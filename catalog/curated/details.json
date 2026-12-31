@@ -1782,6 +1782,15 @@
         "description": "",
         "released": "2026-12-19",
         "source": "https://api.tvmaze.com/shows/74556/episodes"
+      },
+      {
+        "id": "tt31712367:3:8",
+        "season": 3,
+        "episode": 8,
+        "title": "Выпуск 8. Финал",
+        "description": "",
+        "released": "2026-12-31",
+        "source": "https://api.tvmaze.com/shows/74556/episodes"
       }
     ],
     "episodeFeeds": [
