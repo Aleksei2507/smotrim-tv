@@ -6,7 +6,7 @@ import hashlib
 import json
 import re
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import parse_qs, quote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 CATALOG = ROOT / 'catalog'
@@ -109,6 +109,8 @@ def season_scope(title, lengths=None, default_season=None):
         episode = re.match(r'[ ._-]*e(\d{1,3})(?!\d)', tail, re.I) if match[3] else None
         span = re.match(_RANGE, tail) if match[4] else re.search(_EPISODES + r'\s*[:№]?\s*' + _RANGE, tail, re.I)
         if not span:
+            span = re.match(r'\s*\(\s*'+_RANGE+r'\s+из\s+\d+\s*\)', tail, re.I)
+        if not span:
             span = re.search(r'(?<!\d)' + _RANGE + r'\s*' + _EPISODES, tail, re.I)
         if len(seasons) == 1 or not (span or episode):
             scope = {'episode': int(episode[1]) if episode else 0}
@@ -153,7 +155,26 @@ def source_scope_key(source):
     last=episode or source.get('episodeTo',first)
     return (source.get('season',0),source['quality'],first,last)
 
-def variants(seed, metadata, rows, lengths=None):
+def public_magnet(magnet, digest):
+    # Publish only the hash and ordinary tracker endpoints, never account-specific
+    # paths, parameters, user credentials or arbitrary additional magnet fields.
+    link = 'magnet:?xt=urn:btih:' + digest
+    trackers = parse_qs(magnet.partition('?')[2]).get('tr', [])
+    for tracker in dict.fromkeys(trackers):
+        try:
+            url = urlsplit(tracker)
+            if (url.scheme not in ('udp','http','https') or not url.hostname or url.username is not None
+                    or url.path not in ('', '/', '/ann', '/announce', '/announce.php')):
+                continue
+            endpoint = url._replace(query='', fragment='').geturl()
+        except ValueError:
+            continue
+        extra = '&tr=' + quote(endpoint, safe='')
+        if len(link) + len(extra) <= 8192:
+            link += extra
+    return link
+
+def variants(seed, metadata, rows, lengths=None, per_scope=2):
     aliases = [seed['name'], metadata.get('name', ''), *seed.get('aliases', [])]
     year = str(seed.get('year', metadata.get('releaseInfo', '')))[:4]
     buckets = {}; seen = set()
@@ -168,6 +189,12 @@ def variants(seed, metadata, rows, lengths=None):
                 continue
         voice = russian_audio(title, seed['origin'])
         magnet = source.get('magnet', '')
+        if (not voice and seed['type']=='series' and source.get('source')=='JacRed · ultradox'
+                and '[ultradox]' in title.lower() and '[+' in title and len(magnet)<=8192):
+            # A studio name alone or a subtitle marker is not a language.
+            name = parse_qs(magnet.partition('?')[2]).get('dn', [''])[0]
+            if re.search(r'(?i)(?:^|[. _-])ru[. _-]ultradox(?:\.torrent)?$', name):
+                voice = 'Русская озвучка · Ultradox'
         match = re.search(r'(?i)xt=urn:btih:([a-f0-9]{40})(?:&|$)', magnet)
         quality = source.get('quality', '')
         if not voice or not match or quality not in ('4K','1080p','720p'):
@@ -181,10 +208,11 @@ def variants(seed, metadata, rows, lengths=None):
         for scope in scopes:
             key=source_scope_key(dict(scope,quality=quality))
             identity=(scope.get('season', 0), match[1].lower())
-            if identity in seen or len(buckets.get(key, [])) >= 2:
+            if identity in seen or len(buckets.get(key, [])) >= per_scope:
                 continue
             seen.add(identity)
             row={k:source[k] for k in ('title','magnet','quality','source','bytes','size') if k in source}
+            row['magnet']=public_magnet(magnet, match[1])
             row.update(scope, audioLanguage='ru', label=voice, languageEvidence=title)
             buckets.setdefault(key, []).append(row)
     return [r for key in sorted(buckets, key=lambda k:(k[0], {'1080p':0,'4K':1,'720p':2}[k[1]],k[2],k[3])) for r in buckets[key]]

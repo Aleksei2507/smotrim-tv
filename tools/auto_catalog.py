@@ -259,7 +259,13 @@ def refresh_card(old,meta,raw_rows,override,stamp):
         rebuilt=build.make_card(old,meta,[],effective,stamp)
         if 'videos' not in override:
             episodes={(e['season'],e['episode']):e for e in old.get('videos',[])}
-            episodes.update({(e['season'],e['episode']):e for e in rebuilt.get('videos',[])})
+            for e in rebuilt.get('videos',[]):
+                key=(e['season'],e['episode'])
+                prior=episodes.get(key,{})
+                # The series workflow owns availability and validated broadcast dates.
+                if prior.get('released'):
+                    e['released']=prior['released']
+                episodes[key]={**prior,**e}
             rebuilt['videos']=sorted(episodes.values(),key=lambda e:(e['season'],e['episode']))
         fresh['videos']=rebuilt['videos']
         fresh['seasons']=[{'number':s,'name':'Сезон '+str(s)} for s in sorted({e['season'] for e in fresh['videos']})]
@@ -346,7 +352,9 @@ def run(directory,state_file,provider,max_candidates=24,max_new=8,refresh_limit=
             translated=getattr(provider,'episode_details',lambda *_:{})(old['id'],old['type'])
             manual=overrides.get(old['id'],{})
             details={**translated,**manual,'episodes':{**translated.get('episodes',{}),**manual.get('episodes',{})}}
-            try:rows=provider.torrents(base,meta)
+            # Existing series have their own schedule with file-level verification.
+            # Do not replace its verified ranges with title guesses in the daily job.
+            try:rows=[] if old['type']=='series' else provider.torrents(base,meta)
             except Unavailable:
                 rows=[];report['warnings'].append('Source refresh unavailable: '+old['id'])
             fresh=refresh_card(base,meta,rows,details,stamp)

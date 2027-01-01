@@ -1,0 +1,4730 @@
+{
+  "id": "tt0442730",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/560a8f2a4a01b92163c383ce1f9a07f3941050203a7fce476af5c6bfd9f03074.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/37c857789b5854cc1706d190418870e39d4040f71982b8bff94f6fa557101faa.jpg",
+  "genres": [
+    "Детектив",
+    "Драма",
+    "Криминал"
+  ],
+  "runtime": "45 мин",
+  "imdbRating": "6.2",
+  "releaseInfo": "2000–",
+  "trailers": [],
+  "name": "Тайны следствия",
+  "description": "Истории нелегких будней работников прокуратуры, ежедневно лицом к лицу сталкивающихся с жестоким миром преступности.",
+  "aliases": [
+    "Тайны следствия"
+  ],
+  "kpId": 94106,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://www.kinopoisk.ru/film/94106/"
+  ],
+  "year": "2000",
+  "imdbId": "tt0442730",
+  "ids": [
+    "tt0442730"
+  ],
+  "originalName": "Secrecy of the Investigation",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2027-01-01T15:34:42Z",
+  "videos": [
+    {
+      "id": "tt0442730:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Мягкая лапа смерти. Часть 1",
+      "description": "",
+      "released": "2000-09-01"
+    },
+    {
+      "id": "tt0442730:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Мягкая лапа смерти. Часть 2",
+      "description": "",
+      "released": "2000-09-01"
+    },
+    {
+      "id": "tt0442730:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Мягкая лапа смерти. Часть 3",
+      "description": "",
+      "released": "2000-09-01"
+    },
+    {
+      "id": "tt0442730:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Мягкая лапа смерти. Часть 4",
+      "description": "",
+      "released": "2000-09-01"
+    },
+    {
+      "id": "tt0442730:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Гроб на две персоны. Часть 1",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Гроб на две персоны. Часть 2",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Гроб на две персоны. Часть 3",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Гроб на две персоны. Часть 4",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:9",
+      "season": 1,
+      "episode": 9,
+      "title": "Странности Алисы. Часть 1",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:10",
+      "season": 1,
+      "episode": 10,
+      "title": "Странности Алисы. Часть 2",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:11",
+      "season": 1,
+      "episode": 11,
+      "title": "Женские слезы. Часть 1",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:12",
+      "season": 1,
+      "episode": 12,
+      "title": "Женские слезы. Часть 2",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:13",
+      "season": 1,
+      "episode": 13,
+      "title": "Чужой крест. Часть 1",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:14",
+      "season": 1,
+      "episode": 14,
+      "title": "Чужой крест. Часть 2",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:15",
+      "season": 1,
+      "episode": 15,
+      "title": "Практикантка. Часть 1",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:1:16",
+      "season": 1,
+      "episode": 16,
+      "title": "Практикантка. Часть 2",
+      "description": "",
+      "released": "2001-11-01"
+    },
+    {
+      "id": "tt0442730:2:1",
+      "season": 2,
+      "episode": 1,
+      "title": "Заказчик. Часть 1",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:2",
+      "season": 2,
+      "episode": 2,
+      "title": "Заказчик. Часть 2",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:3",
+      "season": 2,
+      "episode": 3,
+      "title": "Суббота, 15 часов. Часть 1",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:4",
+      "season": 2,
+      "episode": 4,
+      "title": "Суббота, 15 часов. Часть 2",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:5",
+      "season": 2,
+      "episode": 5,
+      "title": "Падение. Часть 1",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:6",
+      "season": 2,
+      "episode": 6,
+      "title": "Падение. Часть 2",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:7",
+      "season": 2,
+      "episode": 7,
+      "title": "Марионетки. Часть 1",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:8",
+      "season": 2,
+      "episode": 8,
+      "title": "Марионетки. Часть 2",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:9",
+      "season": 2,
+      "episode": 9,
+      "title": "Роль жертвы. Часть 1",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:10",
+      "season": 2,
+      "episode": 10,
+      "title": "Роль жертвы. Часть 2",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:11",
+      "season": 2,
+      "episode": 11,
+      "title": "Черный бог. Часть 1",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:2:12",
+      "season": 2,
+      "episode": 12,
+      "title": "Черный бог. Часть 2",
+      "description": "",
+      "released": "2003-03-01"
+    },
+    {
+      "id": "tt0442730:3:1",
+      "season": 3,
+      "episode": 1,
+      "title": "Заложники. Часть 1",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:2",
+      "season": 3,
+      "episode": 2,
+      "title": "Заложники. Часть 2",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:3",
+      "season": 3,
+      "episode": 3,
+      "title": "Исчезновение. Часть 1",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:4",
+      "season": 3,
+      "episode": 4,
+      "title": "Исчезновение. Часть 2",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:5",
+      "season": 3,
+      "episode": 5,
+      "title": "Бумажная работа. Часть 1",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:6",
+      "season": 3,
+      "episode": 6,
+      "title": "Бумажная работа. Часть 2",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:7",
+      "season": 3,
+      "episode": 7,
+      "title": "Овечья шкура. Часть 1",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:8",
+      "season": 3,
+      "episode": 8,
+      "title": "Овечья шкура. Часть 2",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:9",
+      "season": 3,
+      "episode": 9,
+      "title": "Покушение. Часть 1",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:10",
+      "season": 3,
+      "episode": 10,
+      "title": "Покушение. Часть 2",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:11",
+      "season": 3,
+      "episode": 11,
+      "title": "Третий лишний. Часть 1",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:3:12",
+      "season": 3,
+      "episode": 12,
+      "title": "Третий лишний. Часть 2",
+      "description": "",
+      "released": "2004-03-01"
+    },
+    {
+      "id": "tt0442730:4:1",
+      "season": 4,
+      "episode": 1,
+      "title": "Истинные ценности. Часть 1",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:2",
+      "season": 4,
+      "episode": 2,
+      "title": "Истинные ценности. Часть 2",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:3",
+      "season": 4,
+      "episode": 3,
+      "title": "Доктор. Часть 1",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:4",
+      "season": 4,
+      "episode": 4,
+      "title": "Доктор. Часть 2",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:5",
+      "season": 4,
+      "episode": 5,
+      "title": "Работа над ошибками. Часть 1",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:6",
+      "season": 4,
+      "episode": 6,
+      "title": "Работа над ошибками. Часть 2",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:7",
+      "season": 4,
+      "episode": 7,
+      "title": "Поедем, красотка, кататься. Часть 1",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:8",
+      "season": 4,
+      "episode": 8,
+      "title": "Поедем, красотка, кататься. Часть 2",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:9",
+      "season": 4,
+      "episode": 9,
+      "title": "История болезни. Часть 1",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:10",
+      "season": 4,
+      "episode": 10,
+      "title": "История болезни. Часть 2",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:11",
+      "season": 4,
+      "episode": 11,
+      "title": "Выбор оружия. Часть 1",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:4:12",
+      "season": 4,
+      "episode": 12,
+      "title": "Выбор оружия. Часть 2",
+      "description": "",
+      "released": "2005-03-01"
+    },
+    {
+      "id": "tt0442730:5:1",
+      "season": 5,
+      "episode": 1,
+      "title": "Поклонники. Часть 1",
+      "description": "",
+      "released": "2006-04-01"
+    },
+    {
+      "id": "tt0442730:5:2",
+      "season": 5,
+      "episode": 2,
+      "title": "Поклонники. Часть 2",
+      "description": "",
+      "released": "2006-04-01"
+    },
+    {
+      "id": "tt0442730:5:3",
+      "season": 5,
+      "episode": 3,
+      "title": "Кто есть кто. Часть 1",
+      "description": "",
+      "released": "2006-04-01"
+    },
+    {
+      "id": "tt0442730:5:4",
+      "season": 5,
+      "episode": 4,
+      "title": "Кто есть кто. Часть 2",
+      "description": "",
+      "released": "2006-04-01"
+    },
+    {
+      "id": "tt0442730:5:5",
+      "season": 5,
+      "episode": 5,
+      "title": "Фотограф. Часть 1",
+      "description": "",
+      "released": "2006-05-01"
+    },
+    {
+      "id": "tt0442730:5:6",
+      "season": 5,
+      "episode": 6,
+      "title": "Фотограф. Часть 2",
+      "description": "",
+      "released": "2006-05-01"
+    },
+    {
+      "id": "tt0442730:5:7",
+      "season": 5,
+      "episode": 7,
+      "title": "Приличные люди. Часть 1",
+      "description": "",
+      "released": "2006-05-01"
+    },
+    {
+      "id": "tt0442730:5:8",
+      "season": 5,
+      "episode": 8,
+      "title": "Приличные люди. Часть 2",
+      "description": "",
+      "released": "2006-05-01"
+    },
+    {
+      "id": "tt0442730:5:9",
+      "season": 5,
+      "episode": 9,
+      "title": "Смерть за кадром. Часть 1",
+      "description": "",
+      "released": "2006-05-01"
+    },
+    {
+      "id": "tt0442730:5:10",
+      "season": 5,
+      "episode": 10,
+      "title": "Смерть за кадром. Часть 2",
+      "description": "",
+      "released": "2006-05-01"
+    },
+    {
+      "id": "tt0442730:5:11",
+      "season": 5,
+      "episode": 11,
+      "title": "Вопросы воспитания. Часть 1",
+      "description": "",
+      "released": "2006-05-01"
+    },
+    {
+      "id": "tt0442730:5:12",
+      "season": 5,
+      "episode": 12,
+      "title": "Вопросы воспитания. Часть 2",
+      "description": "",
+      "released": "2006-05-01"
+    },
+    {
+      "id": "tt0442730:6:1",
+      "season": 6,
+      "episode": 1,
+      "title": "Личный состав. Часть 1",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:2",
+      "season": 6,
+      "episode": 2,
+      "title": "Личный состав. Часть 2",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:3",
+      "season": 6,
+      "episode": 3,
+      "title": "Веселый слоник. Часть 1",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:4",
+      "season": 6,
+      "episode": 4,
+      "title": "Веселый слоник. Часть 2",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:5",
+      "season": 6,
+      "episode": 5,
+      "title": "Звуки музыки. Часть 1",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:6",
+      "season": 6,
+      "episode": 6,
+      "title": "Звуки музыки. Часть 2",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:7",
+      "season": 6,
+      "episode": 7,
+      "title": "Защита свидетеля. Часть 1",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:8",
+      "season": 6,
+      "episode": 8,
+      "title": "Защита свидетеля. Часть 2",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:9",
+      "season": 6,
+      "episode": 9,
+      "title": "Срок давности. Часть 1",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:10",
+      "season": 6,
+      "episode": 10,
+      "title": "Срок давности. Часть 2",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:11",
+      "season": 6,
+      "episode": 11,
+      "title": "Вызов. Часть 1",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:6:12",
+      "season": 6,
+      "episode": 12,
+      "title": "Вызов. Часть 2",
+      "description": "",
+      "released": "2006-12-01"
+    },
+    {
+      "id": "tt0442730:7:1",
+      "season": 7,
+      "episode": 1,
+      "title": "Черная магия. Часть 1",
+      "description": "",
+      "released": "2008-03-01"
+    },
+    {
+      "id": "tt0442730:7:2",
+      "season": 7,
+      "episode": 2,
+      "title": "Черная магия. Часть 2",
+      "description": "",
+      "released": "2008-03-01"
+    },
+    {
+      "id": "tt0442730:7:3",
+      "season": 7,
+      "episode": 3,
+      "title": "Дорогой подарок. Часть 1",
+      "description": "",
+      "released": "2008-03-01"
+    },
+    {
+      "id": "tt0442730:7:4",
+      "season": 7,
+      "episode": 4,
+      "title": "Дорогой подарок. Часть 2",
+      "description": "",
+      "released": "2008-03-01"
+    },
+    {
+      "id": "tt0442730:7:5",
+      "season": 7,
+      "episode": 5,
+      "title": "Лучший способ защиты. Часть 1",
+      "description": "",
+      "released": "2008-03-01"
+    },
+    {
+      "id": "tt0442730:7:6",
+      "season": 7,
+      "episode": 6,
+      "title": "Лучший способ защиты. Часть 2",
+      "description": "",
+      "released": "2008-03-01"
+    },
+    {
+      "id": "tt0442730:7:7",
+      "season": 7,
+      "episode": 7,
+      "title": "Родственные узы. Часть 1",
+      "description": "",
+      "released": "2008-04-01"
+    },
+    {
+      "id": "tt0442730:7:8",
+      "season": 7,
+      "episode": 8,
+      "title": "Родственные узы. Часть 2",
+      "description": "",
+      "released": "2008-04-01"
+    },
+    {
+      "id": "tt0442730:7:9",
+      "season": 7,
+      "episode": 9,
+      "title": "Домой. Часть 1",
+      "description": "",
+      "released": "2008-04-01"
+    },
+    {
+      "id": "tt0442730:7:10",
+      "season": 7,
+      "episode": 10,
+      "title": "Домой. Часть 2",
+      "description": "",
+      "released": "2008-04-01"
+    },
+    {
+      "id": "tt0442730:7:11",
+      "season": 7,
+      "episode": 11,
+      "title": "Три дня. Часть 1",
+      "description": "",
+      "released": "2008-04-01"
+    },
+    {
+      "id": "tt0442730:7:12",
+      "season": 7,
+      "episode": 12,
+      "title": "Три дня. Часть 2",
+      "description": "",
+      "released": "2008-04-01"
+    },
+    {
+      "id": "tt0442730:8:1",
+      "season": 8,
+      "episode": 1,
+      "title": "Превышение власти. Часть 1",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:2",
+      "season": 8,
+      "episode": 2,
+      "title": "Превышение власти. Часть 2",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:3",
+      "season": 8,
+      "episode": 3,
+      "title": "Семейное дело. Часть 1",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:4",
+      "season": 8,
+      "episode": 4,
+      "title": "Семейное дело. Часть 2",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:5",
+      "season": 8,
+      "episode": 5,
+      "title": "Встать, суд идет! Часть 1",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:6",
+      "season": 8,
+      "episode": 6,
+      "title": "Встать, суд идет! Часть 2",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:7",
+      "season": 8,
+      "episode": 7,
+      "title": "Коллекционеры. Часть 1",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:8",
+      "season": 8,
+      "episode": 8,
+      "title": "Коллекционеры. Часть 2",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:9",
+      "season": 8,
+      "episode": 9,
+      "title": "Группа риска. Часть 1",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:10",
+      "season": 8,
+      "episode": 10,
+      "title": "Группа риска. Часть 2",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:11",
+      "season": 8,
+      "episode": 11,
+      "title": "Явка с повинной. Часть 1",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:8:12",
+      "season": 8,
+      "episode": 12,
+      "title": "Явка с повинной. Часть 2",
+      "description": "",
+      "released": "2009-04-01"
+    },
+    {
+      "id": "tt0442730:9:1",
+      "season": 9,
+      "episode": 1,
+      "title": "Защита Полежаева. Часть 1",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:2",
+      "season": 9,
+      "episode": 2,
+      "title": "Защита Полежаева. Часть 2",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:3",
+      "season": 9,
+      "episode": 3,
+      "title": "Смерть для служебного пользования. Часть 1",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:4",
+      "season": 9,
+      "episode": 4,
+      "title": "Смерть для служебного пользования. Часть 2",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:5",
+      "season": 9,
+      "episode": 5,
+      "title": "Миллионер в трущобах. Часть 1",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:6",
+      "season": 9,
+      "episode": 6,
+      "title": "Миллионер в трущобах. Часть 2",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:7",
+      "season": 9,
+      "episode": 7,
+      "title": "Треугольник ненависти. Часть 1",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:8",
+      "season": 9,
+      "episode": 8,
+      "title": "Треугольник ненависти. Часть 2",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:9",
+      "season": 9,
+      "episode": 9,
+      "title": "Товар - деньги - товар. Часть 1",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:10",
+      "season": 9,
+      "episode": 10,
+      "title": "Товар - деньги - товар. Часть 2",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:11",
+      "season": 9,
+      "episode": 11,
+      "title": "Попутчик. Часть 1",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:12",
+      "season": 9,
+      "episode": 12,
+      "title": "Попутчик. Часть 2",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:13",
+      "season": 9,
+      "episode": 13,
+      "title": "Дед Мороз в гневе. Часть 1",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:14",
+      "season": 9,
+      "episode": 14,
+      "title": "Дед Мороз в гневе. Часть 2",
+      "description": "",
+      "released": "2011-10-01"
+    },
+    {
+      "id": "tt0442730:9:15",
+      "season": 9,
+      "episode": 15,
+      "title": "Кровь и кетчуп. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:16",
+      "season": 9,
+      "episode": 16,
+      "title": "Кровь и кетчуп. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:17",
+      "season": 9,
+      "episode": 17,
+      "title": "Гибельный код. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:18",
+      "season": 9,
+      "episode": 18,
+      "title": "Гибельный код. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:19",
+      "season": 9,
+      "episode": 19,
+      "title": "Чистосердечное признание. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:20",
+      "season": 9,
+      "episode": 20,
+      "title": "Чистосердечное признание. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:21",
+      "season": 9,
+      "episode": 21,
+      "title": "Семейные ценности. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:22",
+      "season": 9,
+      "episode": 22,
+      "title": "Семейные ценности. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:23",
+      "season": 9,
+      "episode": 23,
+      "title": "Шесть миллионов свидетелей. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:9:24",
+      "season": 9,
+      "episode": 24,
+      "title": "Шесть миллионов свидетелей. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:1",
+      "season": 10,
+      "episode": 1,
+      "title": "Горячие следы. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:2",
+      "season": 10,
+      "episode": 2,
+      "title": "Горячие следы. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:3",
+      "season": 10,
+      "episode": 3,
+      "title": "Чужая дверь. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:4",
+      "season": 10,
+      "episode": 4,
+      "title": "Чужая дверь. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:5",
+      "season": 10,
+      "episode": 5,
+      "title": "Перевернутая Дженни. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:6",
+      "season": 10,
+      "episode": 6,
+      "title": "Перевернутая Дженни. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:7",
+      "season": 10,
+      "episode": 7,
+      "title": "Черная метка. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:8",
+      "season": 10,
+      "episode": 8,
+      "title": "Черная метка. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:9",
+      "season": 10,
+      "episode": 9,
+      "title": "Воровская кровь. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:10",
+      "season": 10,
+      "episode": 10,
+      "title": "Воровская кровь. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:11",
+      "season": 10,
+      "episode": 11,
+      "title": "Кровь за кровь. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:12",
+      "season": 10,
+      "episode": 12,
+      "title": "Кровь за кровь. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:13",
+      "season": 10,
+      "episode": 13,
+      "title": "Подозреваемый джип. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:14",
+      "season": 10,
+      "episode": 14,
+      "title": "Подозреваемый джип. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:15",
+      "season": 10,
+      "episode": 15,
+      "title": "Любовь к деньгам с первого взгляда. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:16",
+      "season": 10,
+      "episode": 16,
+      "title": "Любовь к деньгам с первого взгляда. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:17",
+      "season": 10,
+      "episode": 17,
+      "title": "Не сидите на столе. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:18",
+      "season": 10,
+      "episode": 18,
+      "title": "Не сидите на столе. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:19",
+      "season": 10,
+      "episode": 19,
+      "title": "Гоп-стоп. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:20",
+      "season": 10,
+      "episode": 20,
+      "title": "Гоп-стоп. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:21",
+      "season": 10,
+      "episode": 21,
+      "title": "Кто старое помянет. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:22",
+      "season": 10,
+      "episode": 22,
+      "title": "Кто старое помянет. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:23",
+      "season": 10,
+      "episode": 23,
+      "title": "Золотое дело. Часть 1",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:10:24",
+      "season": 10,
+      "episode": 24,
+      "title": "Золотое дело. Часть 2",
+      "description": "",
+      "released": "2011-11-01"
+    },
+    {
+      "id": "tt0442730:11:1",
+      "season": 11,
+      "episode": 1,
+      "title": "Переходящее пиво. Часть 1",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:2",
+      "season": 11,
+      "episode": 2,
+      "title": "Переходящее пиво. Часть 2",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:3",
+      "season": 11,
+      "episode": 3,
+      "title": "Последние часы. Часть 1",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:4",
+      "season": 11,
+      "episode": 4,
+      "title": "Последние часы. Часть 2",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:5",
+      "season": 11,
+      "episode": 5,
+      "title": "Сила звука. Часть 1",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:6",
+      "season": 11,
+      "episode": 6,
+      "title": "Сила звука. Часть 2",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:7",
+      "season": 11,
+      "episode": 7,
+      "title": "Маэстро. Часть 1",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:8",
+      "season": 11,
+      "episode": 8,
+      "title": "Маэстро. Часть 2",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:9",
+      "season": 11,
+      "episode": 9,
+      "title": "Треугольная история. Часть 1",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:10",
+      "season": 11,
+      "episode": 10,
+      "title": "Треугольная история. Часть 2",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:11",
+      "season": 11,
+      "episode": 11,
+      "title": "Велосипедист на том свете. Часть 1",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:11:12",
+      "season": 11,
+      "episode": 12,
+      "title": "Велосипедист на том свете. Часть 2",
+      "description": "",
+      "released": "2012-05-01"
+    },
+    {
+      "id": "tt0442730:12:1",
+      "season": 12,
+      "episode": 1,
+      "title": "Лишний. Часть 1",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:2",
+      "season": 12,
+      "episode": 2,
+      "title": "Лишний. Часть 2",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:3",
+      "season": 12,
+      "episode": 3,
+      "title": "Нелюдь. Часть 1",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:4",
+      "season": 12,
+      "episode": 4,
+      "title": "Нелюдь. Часть 2",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:5",
+      "season": 12,
+      "episode": 5,
+      "title": "Четыре женщины. Часть 1",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:6",
+      "season": 12,
+      "episode": 6,
+      "title": "Четыре женщины. Часть 2",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:7",
+      "season": 12,
+      "episode": 7,
+      "title": "Родительский день. Часть 1",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:8",
+      "season": 12,
+      "episode": 8,
+      "title": "Родительский день. Часть 2",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:9",
+      "season": 12,
+      "episode": 9,
+      "title": "Реликт. Часть 1",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:10",
+      "season": 12,
+      "episode": 10,
+      "title": "Реликт. Часть 2",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:11",
+      "season": 12,
+      "episode": 11,
+      "title": "Панацея. Часть 1",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:12:12",
+      "season": 12,
+      "episode": 12,
+      "title": "Панацея. Часть 2",
+      "description": "",
+      "released": "2013-02-01"
+    },
+    {
+      "id": "tt0442730:13:1",
+      "season": 13,
+      "episode": 1,
+      "title": "Извозчик. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:2",
+      "season": 13,
+      "episode": 2,
+      "title": "Извозчик. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:3",
+      "season": 13,
+      "episode": 3,
+      "title": "Злая любовь. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:4",
+      "season": 13,
+      "episode": 4,
+      "title": "Злая любовь. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:5",
+      "season": 13,
+      "episode": 5,
+      "title": "Маньяк. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:6",
+      "season": 13,
+      "episode": 6,
+      "title": "Маньяк. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:7",
+      "season": 13,
+      "episode": 7,
+      "title": "Дурные деньги. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:8",
+      "season": 13,
+      "episode": 8,
+      "title": "Дурные деньги. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:9",
+      "season": 13,
+      "episode": 9,
+      "title": "Секретный объект. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:10",
+      "season": 13,
+      "episode": 10,
+      "title": "Секретный объект. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:11",
+      "season": 13,
+      "episode": 11,
+      "title": "Авария. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:12",
+      "season": 13,
+      "episode": 12,
+      "title": "Авария. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:13",
+      "season": 13,
+      "episode": 13,
+      "title": "Ледовый месяц. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:14",
+      "season": 13,
+      "episode": 14,
+      "title": "Ледовый месяц. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:15",
+      "season": 13,
+      "episode": 15,
+      "title": "Семья без урода. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:16",
+      "season": 13,
+      "episode": 16,
+      "title": "Семья без урода. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:17",
+      "season": 13,
+      "episode": 17,
+      "title": "Маракасы. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:18",
+      "season": 13,
+      "episode": 18,
+      "title": "Маракасы. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:19",
+      "season": 13,
+      "episode": 19,
+      "title": "Дорогая жена. Часть 1",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:13:20",
+      "season": 13,
+      "episode": 20,
+      "title": "Дорогая жена. Часть 2",
+      "description": "",
+      "released": "2013-12-01"
+    },
+    {
+      "id": "tt0442730:14:1",
+      "season": 14,
+      "episode": 1,
+      "title": "Оторва. Часть 1",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:2",
+      "season": 14,
+      "episode": 2,
+      "title": "Оторва. Часть 2",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:3",
+      "season": 14,
+      "episode": 3,
+      "title": "Компромат. Часть 1",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:4",
+      "season": 14,
+      "episode": 4,
+      "title": "Компромат. Часть 2",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:5",
+      "season": 14,
+      "episode": 5,
+      "title": "Сердечная недостаточность. Часть 1",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:6",
+      "season": 14,
+      "episode": 6,
+      "title": "Сердечная недостаточность. Часть 2",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:7",
+      "season": 14,
+      "episode": 7,
+      "title": "Лишние люди. Часть 1",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:8",
+      "season": 14,
+      "episode": 8,
+      "title": "Лишние люди. Часть 2",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:9",
+      "season": 14,
+      "episode": 9,
+      "title": "Парик. Часть 1",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:10",
+      "season": 14,
+      "episode": 10,
+      "title": "Парик. Часть 2",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:11",
+      "season": 14,
+      "episode": 11,
+      "title": "Добрый человек. Часть 1",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:12",
+      "season": 14,
+      "episode": 12,
+      "title": "Добрый человек. Часть 2",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:13",
+      "season": 14,
+      "episode": 13,
+      "title": "Бодяга. Часть 1",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:14",
+      "season": 14,
+      "episode": 14,
+      "title": "Бодяга. Часть 2",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:15",
+      "season": 14,
+      "episode": 15,
+      "title": "Доставка. Часть 1",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:14:16",
+      "season": 14,
+      "episode": 16,
+      "title": "Доставка. Часть 2",
+      "description": "",
+      "released": "2014-12-01"
+    },
+    {
+      "id": "tt0442730:15:1",
+      "season": 15,
+      "episode": 1,
+      "title": "С чистого листа. Часть 1",
+      "description": "",
+      "released": "2015-12-14"
+    },
+    {
+      "id": "tt0442730:15:2",
+      "season": 15,
+      "episode": 2,
+      "title": "С чистого листа. Часть 2",
+      "description": "",
+      "released": "2015-12-14"
+    },
+    {
+      "id": "tt0442730:15:3",
+      "season": 15,
+      "episode": 3,
+      "title": "Мальчик со скрипкой. Часть 1",
+      "description": "",
+      "released": "2015-12-14"
+    },
+    {
+      "id": "tt0442730:15:4",
+      "season": 15,
+      "episode": 4,
+      "title": "Мальчик со скрипкой. Часть 2",
+      "description": "",
+      "released": "2015-12-15"
+    },
+    {
+      "id": "tt0442730:15:5",
+      "season": 15,
+      "episode": 5,
+      "title": "Верное средство. Часть 1",
+      "description": "",
+      "released": "2015-12-15"
+    },
+    {
+      "id": "tt0442730:15:6",
+      "season": 15,
+      "episode": 6,
+      "title": "Верное средство. Часть 2",
+      "description": "",
+      "released": "2015-12-15"
+    },
+    {
+      "id": "tt0442730:15:7",
+      "season": 15,
+      "episode": 7,
+      "title": "Короткое замыкание. Часть 1",
+      "description": "",
+      "released": "2015-12-16"
+    },
+    {
+      "id": "tt0442730:15:8",
+      "season": 15,
+      "episode": 8,
+      "title": "Короткое замыкание. Часть 2",
+      "description": "",
+      "released": "2015-12-16"
+    },
+    {
+      "id": "tt0442730:15:9",
+      "season": 15,
+      "episode": 9,
+      "title": "Луна в скорпионе. Часть 1",
+      "description": "",
+      "released": "2015-12-17"
+    },
+    {
+      "id": "tt0442730:15:10",
+      "season": 15,
+      "episode": 10,
+      "title": "Луна в скорпионе. Часть 2",
+      "description": "",
+      "released": "2015-12-17"
+    },
+    {
+      "id": "tt0442730:15:11",
+      "season": 15,
+      "episode": 11,
+      "title": "Должник. Часть 1",
+      "description": "",
+      "released": "2015-12-21"
+    },
+    {
+      "id": "tt0442730:15:12",
+      "season": 15,
+      "episode": 12,
+      "title": "Должник. Часть 2",
+      "description": "",
+      "released": "2015-12-21"
+    },
+    {
+      "id": "tt0442730:15:13",
+      "season": 15,
+      "episode": 13,
+      "title": "Маска смерти. Часть 1",
+      "description": "",
+      "released": "2015-12-21"
+    },
+    {
+      "id": "tt0442730:15:14",
+      "season": 15,
+      "episode": 14,
+      "title": "Маска смерти. Часть 2",
+      "description": "",
+      "released": "2015-12-22"
+    },
+    {
+      "id": "tt0442730:15:15",
+      "season": 15,
+      "episode": 15,
+      "title": "Смешанные чувства. Часть 1",
+      "description": "",
+      "released": "2015-12-22"
+    },
+    {
+      "id": "tt0442730:15:16",
+      "season": 15,
+      "episode": 16,
+      "title": "Смешанные чувства. Часть 2",
+      "description": "",
+      "released": "2015-12-22"
+    },
+    {
+      "id": "tt0442730:16:1",
+      "season": 16,
+      "episode": 1,
+      "title": "Черный список. Часть 1",
+      "description": "",
+      "released": "2016-12-05"
+    },
+    {
+      "id": "tt0442730:16:2",
+      "season": 16,
+      "episode": 2,
+      "title": "Черный список. Часть 2",
+      "description": "",
+      "released": "2016-12-05"
+    },
+    {
+      "id": "tt0442730:16:3",
+      "season": 16,
+      "episode": 3,
+      "title": "Заколдованный круг. Часть 1",
+      "description": "",
+      "released": "2016-12-06"
+    },
+    {
+      "id": "tt0442730:16:4",
+      "season": 16,
+      "episode": 4,
+      "title": "Заколдованный круг. Часть 2",
+      "description": "",
+      "released": "2016-12-06"
+    },
+    {
+      "id": "tt0442730:16:5",
+      "season": 16,
+      "episode": 5,
+      "title": "Любовь должна быть счастливой. Часть 1",
+      "description": "",
+      "released": "2016-12-07"
+    },
+    {
+      "id": "tt0442730:16:6",
+      "season": 16,
+      "episode": 6,
+      "title": "Любовь должна быть счастливой. Часть 2",
+      "description": "",
+      "released": "2016-12-07"
+    },
+    {
+      "id": "tt0442730:16:7",
+      "season": 16,
+      "episode": 7,
+      "title": "Тень из прошлого. Часть 1",
+      "description": "",
+      "released": "2016-12-08"
+    },
+    {
+      "id": "tt0442730:16:8",
+      "season": 16,
+      "episode": 8,
+      "title": "Тень из прошлого. Часть 2",
+      "description": "",
+      "released": "2016-12-08"
+    },
+    {
+      "id": "tt0442730:16:9",
+      "season": 16,
+      "episode": 9,
+      "title": "Личные интересы. Часть 1",
+      "description": "",
+      "released": "2016-12-26"
+    },
+    {
+      "id": "tt0442730:16:10",
+      "season": 16,
+      "episode": 10,
+      "title": "Личные интересы. Часть 2",
+      "description": "",
+      "released": "2016-12-26"
+    },
+    {
+      "id": "tt0442730:16:11",
+      "season": 16,
+      "episode": 11,
+      "title": "Смерть поэта. Часть 1",
+      "description": "",
+      "released": "2016-12-27"
+    },
+    {
+      "id": "tt0442730:16:12",
+      "season": 16,
+      "episode": 12,
+      "title": "Смерть поэта. Часть 2",
+      "description": "",
+      "released": "2016-12-27"
+    },
+    {
+      "id": "tt0442730:16:13",
+      "season": 16,
+      "episode": 13,
+      "title": "Последний вызов. Часть 1",
+      "description": "",
+      "released": "2016-12-28"
+    },
+    {
+      "id": "tt0442730:16:14",
+      "season": 16,
+      "episode": 14,
+      "title": "Последний вызов. Часть 2",
+      "description": "",
+      "released": "2016-12-28"
+    },
+    {
+      "id": "tt0442730:16:15",
+      "season": 16,
+      "episode": 15,
+      "title": "Ближний круг. Часть 1",
+      "description": "",
+      "released": "2016-12-29"
+    },
+    {
+      "id": "tt0442730:16:16",
+      "season": 16,
+      "episode": 16,
+      "title": "Ближний круг. Часть 2",
+      "description": "",
+      "released": "2016-12-29"
+    },
+    {
+      "id": "tt0442730:16:17",
+      "season": 16,
+      "episode": 17,
+      "title": "Решала. Часть 1",
+      "description": "",
+      "released": "2016-12-30"
+    },
+    {
+      "id": "tt0442730:16:18",
+      "season": 16,
+      "episode": 18,
+      "title": "Решала. Часть 2",
+      "description": "",
+      "released": "2016-12-30"
+    },
+    {
+      "id": "tt0442730:16:19",
+      "season": 16,
+      "episode": 19,
+      "title": "Отец. Часть 1",
+      "description": "",
+      "released": "2016-12-30"
+    },
+    {
+      "id": "tt0442730:16:20",
+      "season": 16,
+      "episode": 20,
+      "title": "Отец. Часть 2",
+      "description": "",
+      "released": "2016-12-30"
+    },
+    {
+      "id": "tt0442730:17:1",
+      "season": 17,
+      "episode": 1,
+      "title": "Кошки-мышки. Часть 1",
+      "description": "",
+      "released": "2017-12-11"
+    },
+    {
+      "id": "tt0442730:17:2",
+      "season": 17,
+      "episode": 2,
+      "title": "Кошки-мышки. Часть 2",
+      "description": "",
+      "released": "2017-12-11"
+    },
+    {
+      "id": "tt0442730:17:3",
+      "season": 17,
+      "episode": 3,
+      "title": "Бессонница. Часть 1",
+      "description": "",
+      "released": "2017-12-12"
+    },
+    {
+      "id": "tt0442730:17:4",
+      "season": 17,
+      "episode": 4,
+      "title": "Бессонница. Часть 2",
+      "description": "",
+      "released": "2017-12-12"
+    },
+    {
+      "id": "tt0442730:17:5",
+      "season": 17,
+      "episode": 5,
+      "title": "Без срока давности. Часть 1",
+      "description": "",
+      "released": "2017-12-13"
+    },
+    {
+      "id": "tt0442730:17:6",
+      "season": 17,
+      "episode": 6,
+      "title": "Без срока давности. Часть 2",
+      "description": "",
+      "released": "2017-12-13"
+    },
+    {
+      "id": "tt0442730:17:7",
+      "season": 17,
+      "episode": 7,
+      "title": "Условный рефлекс. Часть 1",
+      "description": "",
+      "released": "2017-12-14"
+    },
+    {
+      "id": "tt0442730:17:8",
+      "season": 17,
+      "episode": 8,
+      "title": "Условный рефлекс. Часть 2",
+      "description": "",
+      "released": "2017-12-14"
+    },
+    {
+      "id": "tt0442730:17:9",
+      "season": 17,
+      "episode": 9,
+      "title": "Каприз. Часть 1",
+      "description": "",
+      "released": "2017-12-18"
+    },
+    {
+      "id": "tt0442730:17:10",
+      "season": 17,
+      "episode": 10,
+      "title": "Каприз. Часть 2",
+      "description": "",
+      "released": "2017-12-18"
+    },
+    {
+      "id": "tt0442730:17:11",
+      "season": 17,
+      "episode": 11,
+      "title": "Достойный представитель. Часть 1",
+      "description": "",
+      "released": "2017-12-19"
+    },
+    {
+      "id": "tt0442730:17:12",
+      "season": 17,
+      "episode": 12,
+      "title": "Достойный представитель. Часть 2",
+      "description": "",
+      "released": "2017-12-19"
+    },
+    {
+      "id": "tt0442730:17:13",
+      "season": 17,
+      "episode": 13,
+      "title": "Конечная остановка. Часть 1",
+      "description": "",
+      "released": "2017-12-20"
+    },
+    {
+      "id": "tt0442730:17:14",
+      "season": 17,
+      "episode": 14,
+      "title": "Конечная остановка. Часть 2",
+      "description": "",
+      "released": "2017-12-20"
+    },
+    {
+      "id": "tt0442730:17:15",
+      "season": 17,
+      "episode": 15,
+      "title": "Женщина для двоих. Часть 1",
+      "description": "",
+      "released": "2017-12-21"
+    },
+    {
+      "id": "tt0442730:17:16",
+      "season": 17,
+      "episode": 16,
+      "title": "Женщина для двоих. Часть 2",
+      "description": "",
+      "released": "2017-12-21"
+    },
+    {
+      "id": "tt0442730:17:17",
+      "season": 17,
+      "episode": 17,
+      "title": "Явный мотив. Часть 1",
+      "description": "",
+      "released": "2017-12-25"
+    },
+    {
+      "id": "tt0442730:17:18",
+      "season": 17,
+      "episode": 18,
+      "title": "Явный мотив. Часть 2",
+      "description": "",
+      "released": "2017-12-25"
+    },
+    {
+      "id": "tt0442730:17:19",
+      "season": 17,
+      "episode": 19,
+      "title": "Семейная сцена. Часть 1",
+      "description": "",
+      "released": "2017-12-26"
+    },
+    {
+      "id": "tt0442730:17:20",
+      "season": 17,
+      "episode": 20,
+      "title": "Семейная сцена. Часть 2",
+      "description": "",
+      "released": "2017-12-26"
+    },
+    {
+      "id": "tt0442730:17:21",
+      "season": 17,
+      "episode": 21,
+      "title": "Случай на пробежке. Часть 1",
+      "description": "",
+      "released": "2017-12-27"
+    },
+    {
+      "id": "tt0442730:17:22",
+      "season": 17,
+      "episode": 22,
+      "title": "Случай на пробежке. Часть 2",
+      "description": "",
+      "released": "2017-12-27"
+    },
+    {
+      "id": "tt0442730:17:23",
+      "season": 17,
+      "episode": 23,
+      "title": "Вирус. Часть 1",
+      "description": "",
+      "released": "2017-12-28"
+    },
+    {
+      "id": "tt0442730:17:24",
+      "season": 17,
+      "episode": 24,
+      "title": "Вирус. Часть 2",
+      "description": "",
+      "released": "2017-12-28"
+    },
+    {
+      "id": "tt0442730:18:1",
+      "season": 18,
+      "episode": 1,
+      "title": "Готовые убивать. Часть 1",
+      "description": "",
+      "released": "2018-12-17"
+    },
+    {
+      "id": "tt0442730:18:2",
+      "season": 18,
+      "episode": 2,
+      "title": "Готовые убивать. Часть 2",
+      "description": "",
+      "released": "2018-12-17"
+    },
+    {
+      "id": "tt0442730:18:3",
+      "season": 18,
+      "episode": 3,
+      "title": "Вечерние новости. Часть 1",
+      "description": "",
+      "released": "2018-12-18"
+    },
+    {
+      "id": "tt0442730:18:4",
+      "season": 18,
+      "episode": 4,
+      "title": "Вечерние новости. Часть 2",
+      "description": "",
+      "released": "2018-12-18"
+    },
+    {
+      "id": "tt0442730:18:5",
+      "season": 18,
+      "episode": 5,
+      "title": "След волка. Часть 1",
+      "description": "",
+      "released": "2018-12-19"
+    },
+    {
+      "id": "tt0442730:18:6",
+      "season": 18,
+      "episode": 6,
+      "title": "След волка. Часть 2",
+      "description": "",
+      "released": "2018-12-19"
+    },
+    {
+      "id": "tt0442730:18:7",
+      "season": 18,
+      "episode": 7,
+      "title": "Похищение невесты. Часть 1",
+      "description": "",
+      "released": "2018-12-20"
+    },
+    {
+      "id": "tt0442730:18:8",
+      "season": 18,
+      "episode": 8,
+      "title": "Похищение невесты. Часть 2",
+      "description": "",
+      "released": "2018-12-20"
+    },
+    {
+      "id": "tt0442730:18:9",
+      "season": 18,
+      "episode": 9,
+      "title": "Пробуждение дьявола. Часть 1",
+      "description": "",
+      "released": "2018-12-21"
+    },
+    {
+      "id": "tt0442730:18:10",
+      "season": 18,
+      "episode": 10,
+      "title": "Пробуждение дьявола. Часть 2",
+      "description": "",
+      "released": "2018-12-21"
+    },
+    {
+      "id": "tt0442730:18:11",
+      "season": 18,
+      "episode": 11,
+      "title": "Автопортрет художника Арнольдова. Часть 1",
+      "description": "",
+      "released": "2018-12-24"
+    },
+    {
+      "id": "tt0442730:18:12",
+      "season": 18,
+      "episode": 12,
+      "title": "Автопортрет художника Арнольдова. Часть 2",
+      "description": "",
+      "released": "2018-12-24"
+    },
+    {
+      "id": "tt0442730:18:13",
+      "season": 18,
+      "episode": 13,
+      "title": "Настоящая любовь. Часть 1",
+      "description": "",
+      "released": "2018-12-25"
+    },
+    {
+      "id": "tt0442730:18:14",
+      "season": 18,
+      "episode": 14,
+      "title": "Настоящая любовь. Часть 2",
+      "description": "",
+      "released": "2018-12-25"
+    },
+    {
+      "id": "tt0442730:18:15",
+      "season": 18,
+      "episode": 15,
+      "title": "Божий одуванчик. Часть 1",
+      "description": "",
+      "released": "2018-12-26"
+    },
+    {
+      "id": "tt0442730:18:16",
+      "season": 18,
+      "episode": 16,
+      "title": "Божий одуванчик. Часть 2",
+      "description": "",
+      "released": "2018-12-26"
+    },
+    {
+      "id": "tt0442730:18:17",
+      "season": 18,
+      "episode": 17,
+      "title": "Сезон охоты. Часть 1",
+      "description": "",
+      "released": "2018-12-27"
+    },
+    {
+      "id": "tt0442730:18:18",
+      "season": 18,
+      "episode": 18,
+      "title": "Сезон охоты. Часть 2",
+      "description": "",
+      "released": "2018-12-27"
+    },
+    {
+      "id": "tt0442730:18:19",
+      "season": 18,
+      "episode": 19,
+      "title": "Линия смерти. Часть 1",
+      "description": "",
+      "released": "2018-12-28"
+    },
+    {
+      "id": "tt0442730:18:20",
+      "season": 18,
+      "episode": 20,
+      "title": "Линия смерти. Часть 2",
+      "description": "",
+      "released": "2018-12-28"
+    },
+    {
+      "id": "tt0442730:18:21",
+      "season": 18,
+      "episode": 21,
+      "title": "Визит призрака. Часть 1",
+      "description": "",
+      "released": "2018-12-29"
+    },
+    {
+      "id": "tt0442730:18:22",
+      "season": 18,
+      "episode": 22,
+      "title": "Визит призрака. Часть 2",
+      "description": "",
+      "released": "2018-12-29"
+    },
+    {
+      "id": "tt0442730:18:23",
+      "season": 18,
+      "episode": 23,
+      "title": "Третий в капюшоне. Часть 1",
+      "description": "",
+      "released": "2018-12-29"
+    },
+    {
+      "id": "tt0442730:18:24",
+      "season": 18,
+      "episode": 24,
+      "title": "Третий в капюшоне. Часть 2",
+      "description": "",
+      "released": "2018-12-29"
+    },
+    {
+      "id": "tt0442730:19:1",
+      "season": 19,
+      "episode": 1,
+      "title": "Нежный возраст. Часть 1",
+      "description": "",
+      "released": "2019-12-09"
+    },
+    {
+      "id": "tt0442730:19:2",
+      "season": 19,
+      "episode": 2,
+      "title": "Нежный возраст. Часть 2",
+      "description": "",
+      "released": "2019-12-09"
+    },
+    {
+      "id": "tt0442730:19:3",
+      "season": 19,
+      "episode": 3,
+      "title": "Око за око. Часть 1",
+      "description": "",
+      "released": "2019-12-10"
+    },
+    {
+      "id": "tt0442730:19:4",
+      "season": 19,
+      "episode": 4,
+      "title": "Око за око. Часть 2",
+      "description": "",
+      "released": "2019-12-10"
+    },
+    {
+      "id": "tt0442730:19:5",
+      "season": 19,
+      "episode": 5,
+      "title": "Приглашение в ад. Часть 1",
+      "description": "",
+      "released": "2019-12-11"
+    },
+    {
+      "id": "tt0442730:19:6",
+      "season": 19,
+      "episode": 6,
+      "title": "Приглашение в ад. Часть 2",
+      "description": "",
+      "released": "2019-12-11"
+    },
+    {
+      "id": "tt0442730:19:7",
+      "season": 19,
+      "episode": 7,
+      "title": "Без права на счастье. Часть 1",
+      "description": "",
+      "released": "2019-12-12"
+    },
+    {
+      "id": "tt0442730:19:8",
+      "season": 19,
+      "episode": 8,
+      "title": "Без права на счастье. Часть 2",
+      "description": "",
+      "released": "2019-12-12"
+    },
+    {
+      "id": "tt0442730:19:9",
+      "season": 19,
+      "episode": 9,
+      "title": "Последний бой. Часть 1",
+      "description": "",
+      "released": "2019-12-16"
+    },
+    {
+      "id": "tt0442730:19:10",
+      "season": 19,
+      "episode": 10,
+      "title": "Последний бой. Часть 2",
+      "description": "",
+      "released": "2019-12-16"
+    },
+    {
+      "id": "tt0442730:19:11",
+      "season": 19,
+      "episode": 11,
+      "title": "В ногу со временем. Часть 1",
+      "description": "",
+      "released": "2019-12-17"
+    },
+    {
+      "id": "tt0442730:19:12",
+      "season": 19,
+      "episode": 12,
+      "title": "В ногу со временем. Часть 2",
+      "description": "",
+      "released": "2019-12-17"
+    },
+    {
+      "id": "tt0442730:19:13",
+      "season": 19,
+      "episode": 13,
+      "title": "Под толщей воды. Часть 1",
+      "description": "",
+      "released": "2019-12-18"
+    },
+    {
+      "id": "tt0442730:19:14",
+      "season": 19,
+      "episode": 14,
+      "title": "Под толщей воды. Часть 2",
+      "description": "",
+      "released": "2019-12-18"
+    },
+    {
+      "id": "tt0442730:19:15",
+      "season": 19,
+      "episode": 15,
+      "title": "Слепая месть. Часть 1",
+      "description": "",
+      "released": "2019-12-19"
+    },
+    {
+      "id": "tt0442730:19:16",
+      "season": 19,
+      "episode": 16,
+      "title": "Слепая месть. Часть 2",
+      "description": "",
+      "released": "2019-12-19"
+    },
+    {
+      "id": "tt0442730:19:17",
+      "season": 19,
+      "episode": 17,
+      "title": "Белые ночи. Часть 1",
+      "description": "",
+      "released": "2019-12-23"
+    },
+    {
+      "id": "tt0442730:19:18",
+      "season": 19,
+      "episode": 18,
+      "title": "Белые ночи. Часть 2",
+      "description": "",
+      "released": "2019-12-23"
+    },
+    {
+      "id": "tt0442730:19:19",
+      "season": 19,
+      "episode": 19,
+      "title": "Клиническая ложь. Часть 1",
+      "description": "",
+      "released": "2019-12-24"
+    },
+    {
+      "id": "tt0442730:19:20",
+      "season": 19,
+      "episode": 20,
+      "title": "Клиническая ложь. Часть 2",
+      "description": "",
+      "released": "2019-12-24"
+    },
+    {
+      "id": "tt0442730:19:21",
+      "season": 19,
+      "episode": 21,
+      "title": "В рамках проверки установлено. Часть 1",
+      "description": "",
+      "released": "2019-12-25"
+    },
+    {
+      "id": "tt0442730:19:22",
+      "season": 19,
+      "episode": 22,
+      "title": "В рамках проверки установлено. Часть 2",
+      "description": "",
+      "released": "2019-12-25"
+    },
+    {
+      "id": "tt0442730:19:23",
+      "season": 19,
+      "episode": 23,
+      "title": "Дополнительная опция. Часть 1",
+      "description": "",
+      "released": "2019-12-26"
+    },
+    {
+      "id": "tt0442730:19:24",
+      "season": 19,
+      "episode": 24,
+      "title": "Дополнительная опция. Часть 2",
+      "description": "",
+      "released": "2019-12-26"
+    },
+    {
+      "id": "tt0442730:20:1",
+      "season": 20,
+      "episode": 1,
+      "title": "Московские гости. Часть 1",
+      "description": "",
+      "released": "2020-12-14"
+    },
+    {
+      "id": "tt0442730:20:2",
+      "season": 20,
+      "episode": 2,
+      "title": "Московские гости. Часть 2",
+      "description": "",
+      "released": "2020-12-14"
+    },
+    {
+      "id": "tt0442730:20:3",
+      "season": 20,
+      "episode": 3,
+      "title": "Шиномонтаж. Часть 1",
+      "description": "",
+      "released": "2020-12-15"
+    },
+    {
+      "id": "tt0442730:20:4",
+      "season": 20,
+      "episode": 4,
+      "title": "Шиномонтаж. Часть 2",
+      "description": "",
+      "released": "2020-12-15"
+    },
+    {
+      "id": "tt0442730:20:5",
+      "season": 20,
+      "episode": 5,
+      "title": "Смерть по расчету. Часть 1",
+      "description": "",
+      "released": "2020-12-16"
+    },
+    {
+      "id": "tt0442730:20:6",
+      "season": 20,
+      "episode": 6,
+      "title": "Смерть по расчету. Часть 2",
+      "description": "",
+      "released": "2020-12-16"
+    },
+    {
+      "id": "tt0442730:20:7",
+      "season": 20,
+      "episode": 7,
+      "title": "Счастливы вместе. Часть 1",
+      "description": "",
+      "released": "2020-12-17"
+    },
+    {
+      "id": "tt0442730:20:8",
+      "season": 20,
+      "episode": 8,
+      "title": "Счастливы вместе. Часть 2",
+      "description": "",
+      "released": "2020-12-17"
+    },
+    {
+      "id": "tt0442730:20:9",
+      "season": 20,
+      "episode": 9,
+      "title": "Ритуальная жертва. Часть 1",
+      "description": "",
+      "released": "2020-12-21"
+    },
+    {
+      "id": "tt0442730:20:10",
+      "season": 20,
+      "episode": 10,
+      "title": "Ритуальная жертва. Часть 2",
+      "description": "",
+      "released": "2020-12-21"
+    },
+    {
+      "id": "tt0442730:20:11",
+      "season": 20,
+      "episode": 11,
+      "title": "Попытка к бегству. Часть 1",
+      "description": "",
+      "released": "2020-12-22"
+    },
+    {
+      "id": "tt0442730:20:12",
+      "season": 20,
+      "episode": 12,
+      "title": "Попытка к бегству. Часть 2",
+      "description": "",
+      "released": "2020-12-22"
+    },
+    {
+      "id": "tt0442730:20:13",
+      "season": 20,
+      "episode": 13,
+      "title": "Тройной прыжок. Часть 1",
+      "description": "",
+      "released": "2020-12-23"
+    },
+    {
+      "id": "tt0442730:20:14",
+      "season": 20,
+      "episode": 14,
+      "title": "Тройной прыжок. Часть 2",
+      "description": "",
+      "released": "2020-12-23"
+    },
+    {
+      "id": "tt0442730:20:15",
+      "season": 20,
+      "episode": 15,
+      "title": "Дом с привидениями. Часть 1",
+      "description": "",
+      "released": "2020-12-24"
+    },
+    {
+      "id": "tt0442730:20:16",
+      "season": 20,
+      "episode": 16,
+      "title": "Дом с привидениями. Часть 2",
+      "description": "",
+      "released": "2020-12-24"
+    },
+    {
+      "id": "tt0442730:20:17",
+      "season": 20,
+      "episode": 17,
+      "title": "Доброе утро, страна. Часть 1",
+      "description": "",
+      "released": "2020-12-25"
+    },
+    {
+      "id": "tt0442730:20:18",
+      "season": 20,
+      "episode": 18,
+      "title": "Доброе утро, страна. Часть 2",
+      "description": "",
+      "released": "2020-12-25"
+    },
+    {
+      "id": "tt0442730:20:19",
+      "season": 20,
+      "episode": 19,
+      "title": "Тайный пациент. Часть 1",
+      "description": "",
+      "released": "2020-12-28"
+    },
+    {
+      "id": "tt0442730:20:20",
+      "season": 20,
+      "episode": 20,
+      "title": "Тайный пациент. Часть 2",
+      "description": "",
+      "released": "2020-12-28"
+    },
+    {
+      "id": "tt0442730:20:21",
+      "season": 20,
+      "episode": 21,
+      "title": "Последний праздник. Часть 1",
+      "description": "",
+      "released": "2020-12-29"
+    },
+    {
+      "id": "tt0442730:20:22",
+      "season": 20,
+      "episode": 22,
+      "title": "Последний праздник. Часть 2",
+      "description": "",
+      "released": "2020-12-29"
+    },
+    {
+      "id": "tt0442730:20:23",
+      "season": 20,
+      "episode": 23,
+      "title": "Незваный труп. Часть 1",
+      "description": "",
+      "released": "2020-12-30"
+    },
+    {
+      "id": "tt0442730:20:24",
+      "season": 20,
+      "episode": 24,
+      "title": "Незваный труп. Часть 2",
+      "description": "",
+      "released": "2020-12-30"
+    },
+    {
+      "id": "tt0442730:21:1",
+      "season": 21,
+      "episode": 1,
+      "title": "Из личной неприязни. Часть 1",
+      "description": "",
+      "released": "2021-12-13"
+    },
+    {
+      "id": "tt0442730:21:2",
+      "season": 21,
+      "episode": 2,
+      "title": "Из личной неприязни. Часть 2",
+      "description": "",
+      "released": "2021-12-13"
+    },
+    {
+      "id": "tt0442730:21:3",
+      "season": 21,
+      "episode": 3,
+      "title": "По ту сторону льда. Часть 1",
+      "description": "",
+      "released": "2021-12-14"
+    },
+    {
+      "id": "tt0442730:21:4",
+      "season": 21,
+      "episode": 4,
+      "title": "По ту сторону льда. Часть 2",
+      "description": "",
+      "released": "2021-12-14"
+    },
+    {
+      "id": "tt0442730:21:5",
+      "season": 21,
+      "episode": 5,
+      "title": "Охота. Часть 1",
+      "description": "",
+      "released": "2021-12-15"
+    },
+    {
+      "id": "tt0442730:21:6",
+      "season": 21,
+      "episode": 6,
+      "title": "Охота. Часть 2",
+      "description": "",
+      "released": "2021-12-15"
+    },
+    {
+      "id": "tt0442730:21:7",
+      "season": 21,
+      "episode": 7,
+      "title": "Цена свободы. Часть 1",
+      "description": "",
+      "released": "2021-12-16"
+    },
+    {
+      "id": "tt0442730:21:8",
+      "season": 21,
+      "episode": 8,
+      "title": "Цена свободы. Часть 2",
+      "description": "",
+      "released": "2021-12-16"
+    },
+    {
+      "id": "tt0442730:21:9",
+      "season": 21,
+      "episode": 9,
+      "title": "Наследство. Часть 1",
+      "description": "",
+      "released": "2021-12-21"
+    },
+    {
+      "id": "tt0442730:21:10",
+      "season": 21,
+      "episode": 10,
+      "title": "Наследство. Часть 2",
+      "description": "",
+      "released": "2021-12-21"
+    },
+    {
+      "id": "tt0442730:21:11",
+      "season": 21,
+      "episode": 11,
+      "title": "Старые связи. Часть 1",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt0442730:21:12",
+      "season": 21,
+      "episode": 12,
+      "title": "Старые связи. Часть 2",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt0442730:21:13",
+      "season": 21,
+      "episode": 13,
+      "title": "Хитрец. Часть 1",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt0442730:21:14",
+      "season": 21,
+      "episode": 14,
+      "title": "Хитрец. Часть 2",
+      "description": "",
+      "released": "2021-12-22"
+    },
+    {
+      "id": "tt0442730:21:15",
+      "season": 21,
+      "episode": 15,
+      "title": "Пустота. Часть 1",
+      "description": "",
+      "released": "2021-12-23"
+    },
+    {
+      "id": "tt0442730:21:16",
+      "season": 21,
+      "episode": 16,
+      "title": "Пустота. Часть 2",
+      "description": "",
+      "released": "2021-12-23"
+    },
+    {
+      "id": "tt0442730:21:17",
+      "season": 21,
+      "episode": 17,
+      "title": "Кукловод. Часть 1",
+      "description": "",
+      "released": "2022-11-28"
+    },
+    {
+      "id": "tt0442730:21:18",
+      "season": 21,
+      "episode": 18,
+      "title": "Кукловод. Часть 2",
+      "description": "",
+      "released": "2022-11-28"
+    },
+    {
+      "id": "tt0442730:21:19",
+      "season": 21,
+      "episode": 19,
+      "title": "Человек из ниоткуда. Часть 1",
+      "description": "",
+      "released": "2022-11-29"
+    },
+    {
+      "id": "tt0442730:21:20",
+      "season": 21,
+      "episode": 20,
+      "title": "Человек из ниоткуда. Часть 2",
+      "description": "",
+      "released": "2022-11-29"
+    },
+    {
+      "id": "tt0442730:21:21",
+      "season": 21,
+      "episode": 21,
+      "title": "Насыщенная жизнь студентки Королевой. Часть 1",
+      "description": "",
+      "released": "2022-11-30"
+    },
+    {
+      "id": "tt0442730:21:22",
+      "season": 21,
+      "episode": 22,
+      "title": "Насыщенная жизнь студентки Королевой. Часть 2",
+      "description": "",
+      "released": "2022-11-30"
+    },
+    {
+      "id": "tt0442730:21:23",
+      "season": 21,
+      "episode": 23,
+      "title": "Чужое счастье. Часть 1",
+      "description": "",
+      "released": "2022-12-02"
+    },
+    {
+      "id": "tt0442730:21:24",
+      "season": 21,
+      "episode": 24,
+      "title": "Чужое счастье. Часть 2",
+      "description": "",
+      "released": "2022-12-02"
+    },
+    {
+      "id": "tt0442730:22:1",
+      "season": 22,
+      "episode": 1,
+      "title": "Зелье. Часть 1",
+      "description": "",
+      "released": "2022-12-05"
+    },
+    {
+      "id": "tt0442730:22:2",
+      "season": 22,
+      "episode": 2,
+      "title": "Зелье. Часть 2",
+      "description": "",
+      "released": "2022-12-06"
+    },
+    {
+      "id": "tt0442730:22:3",
+      "season": 22,
+      "episode": 3,
+      "title": "Сердечная недостаточность. Часть 1",
+      "description": "",
+      "released": "2022-12-07"
+    },
+    {
+      "id": "tt0442730:22:4",
+      "season": 22,
+      "episode": 4,
+      "title": "Сердечная недостаточность. Часть 2",
+      "description": "",
+      "released": "2022-12-08"
+    },
+    {
+      "id": "tt0442730:22:5",
+      "season": 22,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2022-12-07"
+    },
+    {
+      "id": "tt0442730:22:6",
+      "season": 22,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2022-12-07"
+    },
+    {
+      "id": "tt0442730:22:7",
+      "season": 22,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2022-12-08"
+    },
+    {
+      "id": "tt0442730:22:8",
+      "season": 22,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2022-12-08"
+    },
+    {
+      "id": "tt0442730:22:9",
+      "season": 22,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2022-12-12"
+    },
+    {
+      "id": "tt0442730:22:10",
+      "season": 22,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2022-12-12"
+    },
+    {
+      "id": "tt0442730:22:11",
+      "season": 22,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2022-12-13"
+    },
+    {
+      "id": "tt0442730:22:12",
+      "season": 22,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2022-12-13"
+    },
+    {
+      "id": "tt0442730:22:13",
+      "season": 22,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2022-12-14"
+    },
+    {
+      "id": "tt0442730:22:14",
+      "season": 22,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2022-12-14"
+    },
+    {
+      "id": "tt0442730:22:15",
+      "season": 22,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2022-12-15"
+    },
+    {
+      "id": "tt0442730:22:16",
+      "season": 22,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2022-12-15"
+    },
+    {
+      "id": "tt0442730:23:1",
+      "season": 23,
+      "episode": 1,
+      "title": "Чудовище и чудовище. Часть 1",
+      "description": "Спортивного агента убивают сразу после свадьбы. Следователь Швецова берётся за дело вместе с коллегами Федей и Олегом.",
+      "released": "2023-12-08"
+    },
+    {
+      "id": "tt0442730:23:2",
+      "season": 23,
+      "episode": 2,
+      "title": "Чудовище и чудовище. Часть 2",
+      "description": "Полиция узнаёт, что у жены погибшего были проблемы с бизнесом. Олег получает от Швецовой неожиданное сообщение.",
+      "released": "2023-12-08"
+    },
+    {
+      "id": "tt0442730:23:3",
+      "season": 23,
+      "episode": 3,
+      "title": "Срок годности. Часть 1",
+      "description": "В магазине электроники в холодильнике обнаружена отрезанная рука. Девушка Олега, Вера, ревнует его к Швецовой.",
+      "released": "2023-12-08"
+    },
+    {
+      "id": "tt0442730:23:4",
+      "season": 23,
+      "episode": 4,
+      "title": "Срок годности. Часть 2",
+      "description": "У следователей появляется новый подозреваемый — хирург. Олег ссорится с Верой и просит Швецову объяснить сообщение.",
+      "released": "2023-12-08"
+    },
+    {
+      "id": "tt0442730:23:5",
+      "season": 23,
+      "episode": 5,
+      "title": "Билет в кино. Часть 1",
+      "description": "Директора строительной фирмы сбивают на каршеринге. Врач сообщает Лёне, шефу Феди, неутешительный диагноз.",
+      "released": "2023-12-08"
+    },
+    {
+      "id": "tt0442730:23:6",
+      "season": 23,
+      "episode": 6,
+      "title": "Билет в кино. Часть 2",
+      "description": "Швецова выясняет, что погибший обналичивал деньги. Её подруга Люда собирается на свидание с мужчиной из приложения для знакомств.",
+      "released": "2023-12-08"
+    },
+    {
+      "id": "tt0442730:23:7",
+      "season": 23,
+      "episode": 7,
+      "title": "Клятва. Часть 1",
+      "description": "На свалке находят труп пропавшего травматолога, у полиции есть зацепка — синяя машина. Вера хочет встретиться со Швецовой.",
+      "released": "2023-12-08"
+    },
+    {
+      "id": "tt0442730:23:8",
+      "season": 23,
+      "episode": 8,
+      "title": "Клятва. Часть 2",
+      "description": "Следствие устанавливает связь с давним убийством девушки. Люда жалуется на шумного соседа криминалисту Аркаше.",
+      "released": "2023-12-08"
+    },
+    {
+      "id": "tt0442730:23:9",
+      "season": 23,
+      "episode": 9,
+      "title": "Мастер на все руки. Часть 1",
+      "description": "В сгоревшей машине обнаруживают тело таксиста. Олег ругается с Верой из-за еды, Швецова застревает в лифте с журналистом Пашей.",
+      "released": "2023-12-15"
+    },
+    {
+      "id": "tt0442730:23:10",
+      "season": 23,
+      "episode": 10,
+      "title": "Мастер на все руки. Часть 2",
+      "description": "Пока полиция ищет преступника, погибает ещё один человек. Олег и Федя пытаются предотвратить появление третьей жертвы.",
+      "released": "2023-12-15"
+    },
+    {
+      "id": "tt0442730:23:11",
+      "season": 23,
+      "episode": 11,
+      "title": "Между строк. Часть 1",
+      "description": "В центре города расстрелян журналист, который писал о недвижимости. Швецова обращается за информацией к Паше.",
+      "released": "2023-12-15"
+    },
+    {
+      "id": "tt0442730:23:12",
+      "season": 23,
+      "episode": 12,
+      "title": "Между строк. Часть 2",
+      "description": "Швецову заинтересовывает девушка, которая была в автомобиле с убитым. Коллеги и Вера поздравляют Олега с днём рождения.",
+      "released": "2023-12-15"
+    },
+    {
+      "id": "tt0442730:23:13",
+      "season": 23,
+      "episode": 13,
+      "title": "Старая схема. Часть 1",
+      "description": "Бизнесмен заколот ножом во время ограбления его загородного дома. Олег сомневается, что у его отношений с Верой есть будущее.",
+      "released": "2023-12-15"
+    },
+    {
+      "id": "tt0442730:23:14",
+      "season": 23,
+      "episode": 14,
+      "title": "Старая схема. Часть 2",
+      "description": "Полиция поднимает давнее дело о краже, чтобы выйти на преступника. Олег признаётся Вере, что у него нет к ней чувств.",
+      "released": "2023-12-15"
+    },
+    {
+      "id": "tt0442730:23:15",
+      "season": 23,
+      "episode": 15,
+      "title": "«Филадельфия» за полцены. Часть 1",
+      "description": "Мужчина умирает, отравившись ядом, подозреваемой становится его девушка. Люда замечает Пашу в больнице вместе с бывшей женой.",
+      "released": "2023-12-15"
+    },
+    {
+      "id": "tt0442730:23:16",
+      "season": 23,
+      "episode": 16,
+      "title": "«Филадельфия» за полцены. Часть 2",
+      "description": "Швецова предполагает, что погибший не был настоящей целью. Люду преследует кавалер после неудачного свидания.",
+      "released": "2023-12-15"
+    },
+    {
+      "id": "tt0442730:24:1",
+      "season": 24,
+      "episode": 1,
+      "title": "Братья по крови. Часть 1",
+      "description": "Олег и Федя расследуют тройное убийство в квартире. Паша делает Швецовой предложение, её шеф Ковин собирается на пенсию.",
+      "released": "2024-12-09"
+    },
+    {
+      "id": "tt0442730:24:2",
+      "season": 24,
+      "episode": 2,
+      "title": "Братья по крови. Часть 2",
+      "description": "Полиция выходит на киллера, Олег в одиночку бросается за ним в погоню. Паша объясняет Швецовой, почему он жутко напился.",
+      "released": "2024-12-09"
+    },
+    {
+      "id": "tt0442730:24:3",
+      "season": 24,
+      "episode": 3,
+      "title": "Смертельный сюрприз. Часть 1",
+      "description": "",
+      "released": "2024-12-10"
+    },
+    {
+      "id": "tt0442730:24:4",
+      "season": 24,
+      "episode": 4,
+      "title": "Смертельный сюрприз. Часть 2",
+      "description": "",
+      "released": "2024-12-10"
+    },
+    {
+      "id": "tt0442730:24:5",
+      "season": 24,
+      "episode": 5,
+      "title": "Такой вот шоу-бизнес. Часть 1",
+      "description": "",
+      "released": "2024-12-11"
+    },
+    {
+      "id": "tt0442730:24:6",
+      "season": 24,
+      "episode": 6,
+      "title": "Такой вот шоу-бизнес. Часть 2",
+      "description": "",
+      "released": "2024-12-11"
+    },
+    {
+      "id": "tt0442730:24:7",
+      "season": 24,
+      "episode": 7,
+      "title": "Вторая жизнь. Часть 1",
+      "description": "",
+      "released": "2024-12-12"
+    },
+    {
+      "id": "tt0442730:24:8",
+      "season": 24,
+      "episode": 8,
+      "title": "Вторая жизнь. Часть 2",
+      "description": "",
+      "released": "2024-12-12"
+    },
+    {
+      "id": "tt0442730:24:9",
+      "season": 24,
+      "episode": 9,
+      "title": "Семейные тайны. Часть 1",
+      "description": "",
+      "released": "2024-12-16"
+    },
+    {
+      "id": "tt0442730:24:10",
+      "season": 24,
+      "episode": 10,
+      "title": "Семейные тайны. Часть 2",
+      "description": "",
+      "released": "2024-12-16"
+    },
+    {
+      "id": "tt0442730:24:11",
+      "season": 24,
+      "episode": 11,
+      "title": "Тихий омут. Часть 1",
+      "description": "",
+      "released": "2024-12-17"
+    },
+    {
+      "id": "tt0442730:24:12",
+      "season": 24,
+      "episode": 12,
+      "title": "Тихий омут. Часть 2",
+      "description": "",
+      "released": "2024-12-17"
+    },
+    {
+      "id": "tt0442730:24:13",
+      "season": 24,
+      "episode": 13,
+      "title": "Лёгкие деньги. Часть 1",
+      "description": "",
+      "released": "2024-12-18"
+    },
+    {
+      "id": "tt0442730:24:14",
+      "season": 24,
+      "episode": 14,
+      "title": "Лёгкие деньги. Часть 2",
+      "description": "",
+      "released": "2024-12-18"
+    },
+    {
+      "id": "tt0442730:24:15",
+      "season": 24,
+      "episode": 15,
+      "title": "Роковая ошибка. Часть 1",
+      "description": "",
+      "released": "2024-12-19"
+    },
+    {
+      "id": "tt0442730:24:16",
+      "season": 24,
+      "episode": 16,
+      "title": "Роковая ошибка. Часть 2",
+      "description": "",
+      "released": "2024-12-19"
+    },
+    {
+      "id": "tt0442730:25:1",
+      "season": 25,
+      "episode": 1,
+      "title": "Громкий юбилей. Часть 1",
+      "description": "В ресторане, где коллеги празднуют день рождения секретарши Зои, происходит взрыв. Олег и Швецова скрывают свои отношения.",
+      "released": "2025-11-05"
+    },
+    {
+      "id": "tt0442730:25:2",
+      "season": 25,
+      "episode": 2,
+      "title": "Громкий юбилей. Часть 2",
+      "description": "Между бизнесменом Храбровым и работником цирка обнаруживается связь. У Златы, дочки Швецовой, трагедия: её парень уезжает в Китай.",
+      "released": "2025-11-05"
+    },
+    {
+      "id": "tt0442730:25:3",
+      "season": 25,
+      "episode": 3,
+      "title": "Последний прыжок. Часть 1",
+      "description": "Неизвестный стреляет в массажистку на выходе из салона. Лёня тайком от жены приносит домой бездомную кошку.",
+      "released": "2025-11-12"
+    },
+    {
+      "id": "tt0442730:25:4",
+      "season": 25,
+      "episode": 4,
+      "title": "Последний прыжок. Часть 2",
+      "description": "Следствие выясняет, что пострадавшая девушка не была настоящей целью. Олег ревнует Швецову к Храброву, Люда оставляет сына с Олей.",
+      "released": "2025-11-12"
+    },
+    {
+      "id": "tt0442730:25:5",
+      "season": 25,
+      "episode": 5,
+      "title": "Наполеон. Часть 1",
+      "description": "Аниматор в костюме Наполеона заколот ножом. Люда решает защитить соседку от мужа-абьюзера, Лёня пытается пристроить кошку.",
+      "released": "2025-11-19"
+    },
+    {
+      "id": "tt0442730:25:6",
+      "season": 25,
+      "episode": 6,
+      "title": "Наполеон. Часть 2",
+      "description": "Швецова встречается с первым мужем из-за найденной у преступника улики. Горчаков отстраняет Люду от работы.",
+      "released": "2025-11-19"
+    },
+    {
+      "id": "tt0442730:25:7",
+      "season": 25,
+      "episode": 7,
+      "title": "Парное катание. Часть 1",
+      "description": "В раздевалке спорткомплекса задушена фигуристка, звезда ледового шоу. Лёня узнаёт, что свидетель — его бывший коллега.",
+      "released": "2025-11-26"
+    },
+    {
+      "id": "tt0442730:25:8",
+      "season": 25,
+      "episode": 8,
+      "title": "Парное катание. Часть 2",
+      "description": "Полиции нужно разобраться в туманном прошлом погибшей девушки. Швецова и Злата приходят на презентацию, устроенную Храбровым.",
+      "released": "2025-11-26"
+    },
+    {
+      "id": "tt0442730:25:9",
+      "season": 25,
+      "episode": 9,
+      "title": "Смерть до востребования. Часть 1",
+      "description": "На берегу залива находят тело жестоко избитой сотрудницы порта. Храбров не оставляет попытки завоевать Швецову.",
+      "released": "2025-11-26"
+    },
+    {
+      "id": "tt0442730:25:10",
+      "season": 25,
+      "episode": 10,
+      "title": "Смерть до востребования. Часть 2",
+      "description": "Следователи обнаруживают ещё один труп и странные нестыковки в деле. Храбров привозит Швецовой подарок с Камчатки.",
+      "released": "2025-11-26"
+    },
+    {
+      "id": "tt0442730:25:11",
+      "season": 25,
+      "episode": 11,
+      "title": "Ты у меня одна. Часть 1",
+      "description": "На владельца бизнеса по аренде яхт нападает преступник с заточкой. Швецова неожиданно сталкивается с давней подругой Альбиной.",
+      "released": "2025-12-03"
+    },
+    {
+      "id": "tt0442730:25:12",
+      "season": 25,
+      "episode": 12,
+      "title": "Ты у меня одна. Часть 2",
+      "description": "Пока идёт расследование, погибают еще двое людей. Олег встречает в спортзале бывшую девушку Женю, Лёня ищет приют для кошки.",
+      "released": "2025-12-03"
+    },
+    {
+      "id": "tt0442730:25:13",
+      "season": 25,
+      "episode": 13,
+      "title": "Страсти по Марии. Часть 1",
+      "description": "Поиски убийцы приводят полицию в подпольное казино и к Луганскому, второму мужу Швецовой. Олег хочет защитить Женю от её бывшего.",
+      "released": "2025-12-03"
+    },
+    {
+      "id": "tt0442730:25:14",
+      "season": 25,
+      "episode": 14,
+      "title": "Страсти по Марии. Часть 2",
+      "description": "Коллеги идут по следу ценной иконы, вокруг которой становится всё больше трупов. Олега вызывают на допрос из-за драки.",
+      "released": "2025-12-03"
+    },
+    {
+      "id": "tt0442730:25:15",
+      "season": 25,
+      "episode": 15,
+      "title": "Подарок ко дню рождения. Часть 1",
+      "description": "Молодой участковый погибает на вызове. Храбров приглашает Швецову сняться в его фильме, к Люде наведывается отец её ребёнка.",
+      "released": "2025-12-10"
+    },
+    {
+      "id": "tt0442730:25:16",
+      "season": 25,
+      "episode": 16,
+      "title": "Подарок ко дню рождения. Часть 2",
+      "description": "Приехавший из Москвы следователь отказывается сотрудничать по делу. Швецова рискует собой, чтобы поймать преступников.",
+      "released": "2025-12-10"
+    },
+    {
+      "id": "tt0442730:26:1",
+      "season": 26,
+      "episode": 1,
+      "title": "Серия 1",
+      "description": "",
+      "released": "2026-12-01"
+    },
+    {
+      "id": "tt0442730:26:2",
+      "season": 26,
+      "episode": 2,
+      "title": "Серия 2",
+      "description": "",
+      "released": "2026-12-01"
+    },
+    {
+      "id": "tt0442730:26:3",
+      "season": 26,
+      "episode": 3,
+      "title": "Серия 3",
+      "description": "",
+      "released": "2026-12-01"
+    },
+    {
+      "id": "tt0442730:26:4",
+      "season": 26,
+      "episode": 4,
+      "title": "Серия 4",
+      "description": "",
+      "released": "2026-12-01"
+    },
+    {
+      "id": "tt0442730:26:5",
+      "season": 26,
+      "episode": 5,
+      "title": "Серия 5",
+      "description": "",
+      "released": "2026-12-08"
+    },
+    {
+      "id": "tt0442730:26:6",
+      "season": 26,
+      "episode": 6,
+      "title": "Серия 6",
+      "description": "",
+      "released": "2026-12-08"
+    },
+    {
+      "id": "tt0442730:26:7",
+      "season": 26,
+      "episode": 7,
+      "title": "Серия 7",
+      "description": "",
+      "released": "2026-12-08"
+    },
+    {
+      "id": "tt0442730:26:8",
+      "season": 26,
+      "episode": 8,
+      "title": "Серия 8",
+      "description": "",
+      "released": "2026-12-08"
+    },
+    {
+      "id": "tt0442730:26:9",
+      "season": 26,
+      "episode": 9,
+      "title": "Серия 9",
+      "description": "",
+      "released": "2026-12-15"
+    },
+    {
+      "id": "tt0442730:26:10",
+      "season": 26,
+      "episode": 10,
+      "title": "Серия 10",
+      "description": "",
+      "released": "2026-12-15"
+    },
+    {
+      "id": "tt0442730:26:11",
+      "season": 26,
+      "episode": 11,
+      "title": "Серия 11",
+      "description": "",
+      "released": "2026-12-15"
+    },
+    {
+      "id": "tt0442730:26:12",
+      "season": 26,
+      "episode": 12,
+      "title": "Серия 12",
+      "description": "",
+      "released": "2026-12-15"
+    },
+    {
+      "id": "tt0442730:26:13",
+      "season": 26,
+      "episode": 13,
+      "title": "Серия 13",
+      "description": "",
+      "released": "2026-12-22"
+    },
+    {
+      "id": "tt0442730:26:14",
+      "season": 26,
+      "episode": 14,
+      "title": "Серия 14",
+      "description": "",
+      "released": "2026-12-22"
+    },
+    {
+      "id": "tt0442730:26:15",
+      "season": 26,
+      "episode": 15,
+      "title": "Серия 15",
+      "description": "",
+      "released": "2026-12-22"
+    },
+    {
+      "id": "tt0442730:26:16",
+      "season": 26,
+      "episode": 16,
+      "title": "Серия 16",
+      "description": "",
+      "released": "2026-12-22"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    },
+    {
+      "number": 2,
+      "name": "Сезон 2"
+    },
+    {
+      "number": 3,
+      "name": "Сезон 3"
+    },
+    {
+      "number": 4,
+      "name": "Сезон 4"
+    },
+    {
+      "number": 5,
+      "name": "Сезон 5"
+    },
+    {
+      "number": 6,
+      "name": "Сезон 6"
+    },
+    {
+      "number": 7,
+      "name": "Сезон 7"
+    },
+    {
+      "number": 8,
+      "name": "Сезон 8"
+    },
+    {
+      "number": 9,
+      "name": "Сезон 9"
+    },
+    {
+      "number": 10,
+      "name": "Сезон 10"
+    },
+    {
+      "number": 11,
+      "name": "Сезон 11"
+    },
+    {
+      "number": 12,
+      "name": "Сезон 12"
+    },
+    {
+      "number": 13,
+      "name": "Сезон 13"
+    },
+    {
+      "number": 14,
+      "name": "Сезон 14"
+    },
+    {
+      "number": 15,
+      "name": "Сезон 15"
+    },
+    {
+      "number": 16,
+      "name": "Сезон 16"
+    },
+    {
+      "number": 17,
+      "name": "Сезон 17"
+    },
+    {
+      "number": 18,
+      "name": "Сезон 18"
+    },
+    {
+      "number": 19,
+      "name": "Сезон 19"
+    },
+    {
+      "number": 20,
+      "name": "Сезон 20"
+    },
+    {
+      "number": 21,
+      "name": "Сезон 21"
+    },
+    {
+      "number": 22,
+      "name": "Сезон 22"
+    },
+    {
+      "number": 23,
+      "name": "Сезон 23"
+    },
+    {
+      "number": 24,
+      "name": "Сезон 24"
+    },
+    {
+      "number": 25,
+      "name": "Сезон 25"
+    },
+    {
+      "number": 26,
+      "name": "Сезон 26"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Тайны следствия / Сезон: 01 / Серии: 1-16 из 16 (Илья Макаров) [2000, детектив, HDTV 1080p]",
+      "magnet": "magnet:?xt=urn:btih:39837BBAA7CCC714004778466791068D59AD11C0&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 31686121226,
+      "size": "29.51 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 01 / Серии: 1-16 из 16 (Илья Макаров) [2000, детектив, HDTV 1080p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 1,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 2 / Серии: 1-12 из 12 (Илья Макаров) [2002, детектив, HDTV 1080p]",
+      "magnet": "magnet:?xt=urn:btih:57E50584DCE10B9DAC55F2FDA695DE508EDCFC21&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 26242250178,
+      "size": "24.44 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 2,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 2 / Серии: 1-12 из 12 (Илья Макаров) [2002, детектив, HDTV 1080p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 2,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 03 / Серии: 1-12 из 12 (Александр Бурцев) [2003, детектив, HDTV 1080p]",
+      "magnet": "magnet:?xt=urn:btih:41788C8335AB1E7FAD9B26103C97D41B570B1EC8&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 26403311452,
+      "size": "24.59 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 3,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 03 / Серии: 1-12 из 12 (Александр Бурцев) [2003, детектив, HDTV 1080p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 3,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 4 / Серии: 1-12 из 12 (Александр Бурцев) [2004, детектив, HDTV 1080p]",
+      "magnet": "magnet:?xt=urn:btih:234C51F9F34EDA38645E0AD3BE49E064C0DA5D76&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 25694641848,
+      "size": "23.93 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 4,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 4 / Серии: 1-12 из 12 (Александр Бурцев) [2004, детектив, HDTV 1080p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 4,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 5 / Серии: 1-12 из 12 (Александр Бурцев, Михаил Вассербаум) [2005, детектив, HDTV 1080p]",
+      "magnet": "magnet:?xt=urn:btih:C19CA80BDD28DA7B63B7D71915CA9258ED0FD3E1&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 24900072898,
+      "size": "23.19 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 5,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 5 / Серии: 1-12 из 12 (Александр Бурцев, Михаил Вассербаум) [2005, детектив, HDTV 1080p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 5,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 6,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 7,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 8,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 9,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 10,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 11,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (11 сезон: 1-12 серии из 12) / 2012 / РУ / HDTVRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:37006D39027CC9D22CB7C47D4FB0EDD5DB837FF1",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 16084652523,
+      "size": "14.98 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 11,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (11 сезон: 1-12 серии из 12) / 2012 / РУ / HDTVRip (720p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 11 / Серии: 1-12 из 12 (Михаил Вассербаум) [2012, Детектив, HDTVRip 720p]",
+      "magnet": "magnet:?xt=urn:btih:D1439DA6BB1D85D9F9E755EB2A49079C0A4B6FB1&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 16084652523,
+      "size": "14.98 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 11,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 11 / Серии: 1-12 из 12 (Михаил Вассербаум) [2012, Детектив, HDTVRip 720p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 12,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 12 / Серии: 1-12 из 12 (Ольга Кандидатова) [2012, Детектив, криминал, WEBRip, 720p]",
+      "magnet": "magnet:?xt=urn:btih:D2A20AA39F923A4AC7AD138F64ED2D9FA6C1576C&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 10372346019,
+      "size": "9.66 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 12 / Серии: 1-12 из 12 (Ольга Кандидатова) [2012, Детектив, криминал, WEBRip, 720p]"
+    },
+    {
+      "title": "Тайны следствия (12 сезон: 1-12 серии из 12) / 2012 / РУ / HDTVRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:D162746C37C9370C381C0BA7216D12BF00E37F77",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 15848429322,
+      "size": "14.76 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 12,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (12 сезон: 1-12 серии из 12) / 2012 / РУ / HDTVRip (720p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 13,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 13 / Серии: 1-20 из 20 (Рената Грицкова) [2013, Детектив, криминал, WEBRip 720p]",
+      "magnet": "magnet:?xt=urn:btih:87414C704BB6D7B0D8F6A399F3B31B1D78294504&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 17276505948,
+      "size": "16.09 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "season": 13,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 13 / Серии: 1-20 из 20 (Рената Грицкова) [2013, Детектив, криминал, WEBRip 720p]"
+    },
+    {
+      "title": "Тайны следствия (13 сезон: 1-20 серии из 20) / 2013 / РУ / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:6FBC4214B443D3AA7236A3401048D38098705525",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 17748952350,
+      "size": "16.53 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "season": 13,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (13 сезон: 1-20 серии из 20) / 2013 / РУ / WEB-DL (720p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 14,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 14 / Серии: 1-16 из 16 (Ольга Кандидатова) [2014, Детектив, драма, криминальный, HDTVRip 720p]",
+      "magnet": "magnet:?xt=urn:btih:1E8F31EA1FBB95EE6C8D5D72077DCB766026B7B0&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 26703959162,
+      "size": "24.87 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 14,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 14 / Серии: 1-16 из 16 (Ольга Кандидатова) [2014, Детектив, драма, криминальный, HDTVRip 720p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 15,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 15 / Серии: 1-16 из 16 (Ольга Кандидатова) [2015, Детектив, криминал, HDTVRip 720p]",
+      "magnet": "magnet:?xt=urn:btih:65472112588FD2912DF07DA19FD4467CDFDFE894&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 26693221744,
+      "size": "24.86 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 15,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 15 / Серии: 1-16 из 16 (Ольга Кандидатова) [2015, Детектив, криминал, HDTVRip 720p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 16,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 20,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 11,12,13,14,15,16 / Серии: 96 из 96 [2012-2017, Детектив, криминал, WEBRip, 720p]",
+      "magnet": "magnet:?xt=urn:btih:5A886E733C32892D39076A9DFB864E99DBF13D94&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 87381109637,
+      "size": "81.38 GB",
+      "season": 16,
+      "episode": 0,
+      "episodeFrom": 20,
+      "episodeTo": 20,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 11,12,13,14,15,16 / Серии: 96 из 96 [2012-2017, Детектив, криминал, WEBRip, 720p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 17,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 17 / Серии: 1-24 из 24 (Владимир Шевельков, Егор Баринов) [2017, Детектив, криминал, WEBRip, 720p]",
+      "magnet": "magnet:?xt=urn:btih:34A7EDB8D982DEB0140E30DF437F8722AF03AAC8&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "720p",
+      "source": "JacRed · rutracker",
+      "bytes": 26703959162,
+      "size": "24.87 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "season": 17,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 17 / Серии: 1-24 из 24 (Владимир Шевельков, Егор Баринов) [2017, Детектив, криминал, WEBRip, 720p]"
+    },
+    {
+      "title": "Тайны следствия 17 сезон (1-24 из 24) (2017) HDTV 720p",
+      "magnet": "magnet:?xt=urn:btih:3998e3a84192be962c78297d781b58bb775020c6&tr=udp%3A%2F%2Fshubt.net%3A2710&tr=udp%3A%2F%2Ftracker.openbittorrent.com%3A80%2Fannounce&tr=udp%3A%2F%2Fkaztorka.org%3A2710&tr=udp%3A%2F%2Ftracker.publicbt.com%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.filetracker.pl%3A8089%2Fannounce&tr=http%3A%2F%2Ftracker2.wasabii.com.tw%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.grepler.com%3A6969%2Fannounce&tr=http%3A%2F%2F125.227.35.196%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.tiny-vps.com%3A6969%2Fannounce&tr=http%3A%2F%2F87.248.186.252%3A8080%2Fannounce&tr=http%3A%2F%2F210.244.71.25%3A6969%2Fannounce&tr=http%3A%2F%2F46.4.109.148%3A6969%2Fannounce&tr=http%3A%2F%2Fkaztorka.org%2Fannounce.php&tr=http%3A%2F%2Ftracker.dler.org%3A6969%2Fannounce&tr=udp%3A%2F%2F46.148.18.250%3A2710&tr=udp%3A%2F%2F%5B2001%3A67c%3A28f8%3A92%3A%3A1111%3A1%5D%3A2710&tr=udp%3A%2F%2Fipv6.leechers-paradise.org%3A6969&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopen.stealth.si%3A80%2Fannounce&tr=udp%3A%2F%2Ftracker.moeking.me%3A6969%2Fannounce&tr=udp%3A%2F%2Fcode2chicken.nl%3A6969%2Fannounce&tr=udp%3A%2F%2Fdiscord.heihachi.pw%3A6969%2Fannounce&tr=http%3A%2F%2Fvps02.net.orel.ru%3A80%2Fannounce&tr=http%3A%2F%2Ftracker.files.fm%3A6969%2Fannounce",
+      "quality": "720p",
+      "source": "JacRed · bitru",
+      "bytes": 33855079710,
+      "size": "31.53 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "season": 17,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия 17 сезон (1-24 из 24) (2017) HDTV 720p"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 18,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 19,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (19 сезон: 1-24 серии из 24) / 2019 / РУ / HDTVRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:F0036BAFAFD26D932CD89BD81D9F6E5D8782AB86",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 33940979056,
+      "size": "31.61 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "season": 19,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (19 сезон: 1-24 серии из 24) / 2019 / РУ / HDTVRip (720p)"
+    },
+    {
+      "title": "Тайны следствия (20 сезон: 1-24 серии из 24) / 2020 / РУ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:EC9D2A3DE9D3B4A108BF6D42FE4F348FDE6E8BD3",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 48393544007,
+      "size": "45.07 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "season": 20,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (20 сезон: 1-24 серии из 24) / 2020 / РУ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 20,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия [20 сезон] (2020) HDTV 1080p",
+      "magnet": "magnet:?xt=urn:btih:d75f6080279332a3dc00e85b3f7802324debe1f1&dn=Тайны.следствия.20.сезон_HDTVRip1080p&tr=udp://tracker.torrent.eu.org:451/announce&tr=udp://opentracker.i2p.rocks:6969/announce&tr=http://bt02.nnm-club.cc:2710/announce&tr=udp://opentor.net:6969&tr=udp://tracker.bitsearch.to:1337/announce&tr=http://bt4.t-ru.org/ann&tr=http://bt3.t-ru.org/ann&tr=http://bt2.t-ru.org/ann&tr=http://bt.t-ru.org/ann&tr=udp://tracker.opentrackr.org:1337/announce&tr=http://tracker.dler.org:6969/announce&tr=udp://open.stealth.si:80&tr=udp://exodus.desync.com:6969&tr=udp://tracker.openbittorrent.com:80/announce&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · megapeer",
+      "bytes": 24556475514,
+      "size": "22.87 GB",
+      "episode": 0,
+      "season": 20,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [20 сезон] (2020) HDTV 1080p"
+    },
+    {
+      "title": "Тайны следствия (21 сезон: 1-24 серии из 24) / 2021 / РУ / WEBRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:45D59D0CD9435E657019975AD0701FFE07538660",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 48533130444,
+      "size": "45.20 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "season": 21,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (21 сезон: 1-24 серии из 24) / 2021 / РУ / WEBRip (1080p)"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 21,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия [22x01-06 из 24] (2022) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:e4923503c3dbbd186b6dac5b215485f87c9f299a&dn=Tayny-sledstviya-22x01-06-iz-24-2022-WEBRip-1080p&tr=http://retracker.local/announce&tr=udp://torrent.by:2710",
+      "quality": "1080p",
+      "source": "JacRed · torrentby",
+      "bytes": 12251394211,
+      "size": "11.41 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 22,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [22x01-06 из 24] (2022) WEBRip 1080p"
+    },
+    {
+      "title": "Тайны следствия [22x01-04 из 24] (2022) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:84856eabbbe15feea8a0e8e7f9f7b6c3d96955ca&dn=Tayny-sledstviya-22x01-04-iz-24-2022-WEBRip-1080p&tr=http://retracker.local/announce&tr=udp://torrent.by:2710",
+      "quality": "1080p",
+      "source": "JacRed · torrentby",
+      "bytes": 8214124953,
+      "size": "7.65 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 4,
+      "season": 22,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [22x01-04 из 24] (2022) WEBRip 1080p"
+    },
+    {
+      "title": "Тайны следствия [22x01-10 из 24] (2022) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:237fbe20df66bae35d0816892105c3418ace2230&dn=Tayny-sledstviya-22x01-10-iz-24-2022-WEBRip-1080p&tr=http://retracker.local/announce&tr=udp://torrent.by:2710&tr=udp://tracker.torrent.eu.org:451&tr=udp://opentor.net:6969",
+      "quality": "1080p",
+      "source": "JacRed · torrentby",
+      "bytes": 20519206256,
+      "size": "19.11 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 10,
+      "season": 22,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [22x01-10 из 24] (2022) WEBRip 1080p"
+    },
+    {
+      "title": "Тайны следствия [22x01-12 из 24] (2022) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:ceac09bda796c803c3bed66117d8a2a59bc5fc6e&dn=Tayny-sledstviya-22x01-12-iz-24-2022-WEBRip-1080p&tr=http://retracker.local/announce&tr=udp://torrent.by:2710&tr=udp://tracker.torrent.eu.org:451&tr=udp://opentor.net:6969",
+      "quality": "1080p",
+      "source": "JacRed · torrentby",
+      "bytes": 24610162606,
+      "size": "22.92 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 22,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [22x01-12 из 24] (2022) WEBRip 1080p"
+    },
+    {
+      "title": "Тайны следствия [22x01-14 из 24] (2022) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:01b116bc822ffc4ec7719fded55254a4eca5b814&dn=Tayny-sledstviya-22x01-14-iz-24-2022-WEBRip-1080p&tr=http://retracker.local/announce&tr=udp://torrent.by:2710&tr=udp://tracker.torrent.eu.org:451&tr=udp://opentor.net:6969",
+      "quality": "1080p",
+      "source": "JacRed · torrentby",
+      "bytes": 28711856373,
+      "size": "26.74 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 14,
+      "season": 22,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [22x01-14 из 24] (2022) WEBRip 1080p"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 22 / Серии: 1-16 из 16 (Максим Демченко) [2022, детектив, WEBRip 1080p]",
+      "magnet": "magnet:?xt=urn:btih:2992CD5B8C4C28806C2D982A1CFB957CFADACB85&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 32845762396,
+      "size": "30.59 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 22,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 22 / Серии: 1-16 из 16 (Максим Демченко) [2022, детектив, WEBRip 1080p]"
+    },
+    {
+      "title": "Тайны следствия [22x01-08 из 24] (2022) WEBRip 1080p",
+      "magnet": "magnet:?xt=urn:btih:9f827032910640e5ce5114e6859d0d80eb3de6fa&dn=Tayny-sledstviya-22x01-08-iz-24-2022-WEBRip-1080p&tr=http://retracker.local/announce&tr=udp://torrent.by:2710",
+      "quality": "1080p",
+      "source": "JacRed · torrentby",
+      "bytes": 16353087979,
+      "size": "15.23 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 22,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [22x01-08 из 24] (2022) WEBRip 1080p"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 22,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 23 / Серии: 1-16 из 16 (Максим Демченко) [2023, детектив, WEBRip 1080p]",
+      "magnet": "magnet:?xt=urn:btih:8FA7E2D028AF5BACAF701FF23EA72FD8C6F00F9A&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 32437740503,
+      "size": "30.21 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 23,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 23 / Серии: 1-16 из 16 (Максим Демченко) [2023, детектив, WEBRip 1080p]"
+    },
+    {
+      "title": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)",
+      "magnet": "magnet:?xt=urn:btih:86DA2607C4B5F6829C1ACBD4CAAF71F79BBAFCAF",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 770860730286,
+      "size": "717.92 GB",
+      "season": 23,
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (1-24 сезоны: 1-412 серии из 412 + Прошлый век (1-4 серии из 4)) / 2001-2024 / РУ / WEB-DL (1080p), HDTV (1080p)"
+    },
+    {
+      "title": "Тайны следствия (23 сезон: 1-16 серии из 16) / 2023 / РУ / WEBRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:50D0D963C932482524CF14B6617A93CF6B3BDE70",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 12466142576,
+      "size": "11.61 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 23,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (23 сезон: 1-16 серии из 16) / 2023 / РУ / WEBRip (720p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 24 / Серии: 1-16 из 16 (Илья Макаров, Максим Демченко) [2024, детектив, WEBRip 1080p]",
+      "magnet": "magnet:?xt=urn:btih:DF069758AA1799B4CF4276DCAB2C2BF754090E4B&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 32663226286,
+      "size": "30.42 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 24 / Серии: 1-16 из 16 (Илья Макаров, Максим Демченко) [2024, детектив, WEBRip 1080p]"
+    },
+    {
+      "title": "Тайны следствия (2024) WEBRip [H.264/1080p] (сезон 24, серии 1-16 из 16)",
+      "magnet": "magnet:?xt=urn:btih:CF3463D14B5A3B89F56D1061E2F90AE25D2AF561",
+      "quality": "1080p",
+      "source": "JacRed · nnmclub",
+      "bytes": 32641751449,
+      "size": "30.40 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (2024) WEBRip [H.264/1080p] (сезон 24, серии 1-16 из 16)"
+    },
+    {
+      "title": "Тайны следствия (24 сезон: 1-16 серии из 16) / 2024 / РУ / WEBRip (720p)",
+      "magnet": "magnet:?xt=urn:btih:F5D0186B7C030B4F2EC4A42A1EB51F02BCCF2CB7",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 12552041922,
+      "size": "11.69 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 24,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (24 сезон: 1-16 серии из 16) / 2024 / РУ / WEBRip (720p)"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 25 / Серии: 1-16 из 16 (Максим Демченко) [2025, детектив, криминал, драма, WEBRip 1080p]",
+      "magnet": "magnet:?xt=urn:btih:25A96F8F9D5D50EE3DE8732263390536585E2B06&tr=http%3A%2F%2Fbt.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 32330366320,
+      "size": "30.11 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 25,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 25 / Серии: 1-16 из 16 (Максим Демченко) [2025, детектив, криминал, драма, WEBRip 1080p]"
+    },
+    {
+      "title": "Тайны следствия [S25] (2025) WEBRip 720p от Files-x",
+      "magnet": "magnet:?xt=urn:btih:9f570f7ea015cfc57f9a7e3abf0f26ab1fff5a0e&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 12498354831,
+      "size": "11.64 GB",
+      "episode": 0,
+      "season": 25,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [S25] (2025) WEBRip 720p от Files-x"
+    },
+    {
+      "title": "Тайны следствия / Сезон: 26 / Серии: 1-16 из 16 (Мирослав Малич) [2026, Россия, драма, криминал, детектив, WEBRip 1080p]",
+      "magnet": "magnet:?xt=urn:btih:668BF770F0B38FEAC937B31265DA81F191967E62&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann%3Fmagnet",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 28443420917,
+      "size": "26.49 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 16,
+      "season": 26,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия / Сезон: 26 / Серии: 1-16 из 16 (Мирослав Малич) [2026, Россия, драма, криминал, детектив, WEBRip 1080p]"
+    },
+    {
+      "title": "Тайны следствия (26 сезон: 1-12 серии из 16) / 2026 / РУ / WEB-DL (1080p)",
+      "magnet": "magnet:?xt=urn:btih:431563CAE3AEE4D49A8A1DFF4FD7114E282A81FE",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 23837068492,
+      "size": "22.20 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 26,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (26 сезон: 1-12 серии из 16) / 2026 / РУ / WEB-DL (1080p)"
+    },
+    {
+      "title": "Тайны следствия [S26] (2026) WEBRip 720p от Files-x",
+      "magnet": "magnet:?xt=urn:btih:9c524746d7062df3705fe037bee84c0ad46d50a7&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 12734578032,
+      "size": "11.86 GB",
+      "episode": 0,
+      "season": 26,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [S26] (2026) WEBRip 720p от Files-x"
+    },
+    {
+      "title": "Тайны следствия (26 сезон: 1-12 серия из 16) / 2026 / РУ / WEB-DL (720p)",
+      "magnet": "magnet:?xt=urn:btih:A7B7397A2A5004FE517BB8D93FA9877F5FF090AB",
+      "quality": "720p",
+      "source": "JacRed · kinozal",
+      "bytes": 9320079032,
+      "size": "8.68 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 12,
+      "season": 26,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (26 сезон: 1-12 серия из 16) / 2026 / РУ / WEB-DL (720p)"
+    },
+    {
+      "title": "Тайны следствия (26 сезон) [+8 серия] [Оригинал] [1080p]",
+      "magnet": "magnet:?xt=urn:btih:2BF7B613C00D1D2A3B3D1C18B2130A6A4B06AAB6&xl=15978262442&dn=Tayna.Sledstviya.S26.WEB-DL.1080p.torrent&tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce&tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · ultradox",
+      "bytes": 15977278341,
+      "size": "14.88 GB",
+      "episode": 0,
+      "episodeFrom": 8,
+      "episodeTo": 8,
+      "season": 26,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (26 сезон) [+8 серия] [Оригинал] [1080p]"
+    },
+    {
+      "title": "Тайны следствия (26 сезон) [+12 серия] [Оригинал] [1080p]",
+      "magnet": "magnet:?xt=urn:btih:9533E9433D759003ADD68FE41834BDC680ED0986&xl=23837337922&dn=Tayna.Sledstviya.S26.WEB-DL.1080p.torrent&tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce&tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · ultradox",
+      "bytes": 23837068492,
+      "size": "22.20 GB",
+      "episode": 0,
+      "episodeFrom": 12,
+      "episodeTo": 12,
+      "season": 26,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (26 сезон) [+12 серия] [Оригинал] [1080p]"
+    },
+    {
+      "title": "Тайны следствия (26 сезон) [+16 серия] [Оригинал] [1080p]",
+      "magnet": "magnet:?xt=urn:btih:EEF9B933522EEC80FDAEE1A77CA89C690EF71CA9&xl=28439525925&dn=Tayna.Sledstviya.S26.WEB-DL.1080p.torrent&tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce&tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · ultradox",
+      "bytes": 28443420917,
+      "size": "26.49 GB",
+      "episode": 0,
+      "episodeFrom": 16,
+      "episodeTo": 16,
+      "season": 26,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия (26 сезон) [+16 серия] [Оригинал] [1080p]"
+    },
+    {
+      "title": "Тайны следствия 23 сезон (1-16 из 16) (2023) HDTV 1080p | AVC",
+      "magnet": "magnet:?xt=urn:btih:7c6bda9a319df0680f61643d38b92581da90b2a1&dn=Tayny sledstviya 23 2023 HDTV 1080i ( rip by mutabor369 )&tr=http://bt2.t-ru.org/ann?pk=81fb67f7f4d3b901d0af107c5249ab50&tr=udp://explodie.org:6969/announce&tr=udp://exodus.desync.com:6969/announce&tr=udp://tracker.opentrackr.org:1337/announce&tr=udp://open.stealth.si:80/announce&tr=udp://tracker.openbittorrent.com:6969/announce&tr=udp://tracker.torrent.eu.org:451/announce&tr=http://bvarf.tracker.sh:2086/announce&tr=http://open.acgnxtracker.com:80/announce&tr=http://tracker.files.fm:6969/announce&tr=https://tracker.tamersunion.org:443/announce",
+      "quality": "1080p",
+      "source": "JacRed · bitru",
+      "bytes": 73733851054,
+      "size": "68.67 GB",
+      "episode": 0,
+      "season": 23,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия 23 сезон (1-16 из 16) (2023) HDTV 1080p | AVC"
+    },
+    {
+      "title": "Тайны следствия [25x01-04 из 16] (2025) WEBRip 1080p от Files-x",
+      "magnet": "magnet:?xt=urn:btih:ee2c077e82b8056d089d984cc0adda936f394aaf&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 8138963025,
+      "size": "7.58 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 4,
+      "season": 25,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [25x01-04 из 16] (2025) WEBRip 1080p от Files-x"
+    },
+    {
+      "title": "Тайны следствия [25x01-14 из 16] (2025) WEBRip 1080p от Files-x",
+      "magnet": "magnet:?xt=urn:btih:cf62780c58984483d125833a610bab2b41780679&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "1080p",
+      "source": "JacRed · rutor",
+      "bytes": 28314571898,
+      "size": "26.37 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 14,
+      "season": 25,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [25x01-14 из 16] (2025) WEBRip 1080p от Files-x"
+    },
+    {
+      "title": "Тайны следствия [25x01-02 из 16] (2025) WEBRip 720p от Files-x",
+      "magnet": "magnet:?xt=urn:btih:60565bd46789ea0baec7da70fb93d8cc279ccea6&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 1578400481,
+      "size": "1.47 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 2,
+      "season": 25,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [25x01-02 из 16] (2025) WEBRip 720p от Files-x"
+    },
+    {
+      "title": "Тайны следствия [25x01-06 из 16] (2025) WEBRip 720p от Files-x",
+      "magnet": "magnet:?xt=urn:btih:8f2787ccf8b3394952f49388ef0218aec812725f&dn=rutor.info&tr=udp://opentor.net:6969&tr=http://retracker.local/announce",
+      "quality": "720p",
+      "source": "JacRed · rutor",
+      "bytes": 4702989189,
+      "size": "4.38 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 6,
+      "season": 25,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Тайны следствия [25x01-06 из 16] (2025) WEBRip 720p от Files-x"
+    }
+  ],
+  "sourcesUpdatedAt": "2027-01-01T15:34:42Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt0442730/img",
+    "background": "https://live.metahub.space/background/medium/tt0442730/img"
+  }
+}
