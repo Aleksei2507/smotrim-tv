@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798796755,
-  "updatedAt": "2027-01-01T09:42:38Z",
+  "revision": 1798816084,
+  "updatedAt": "2027-01-01T15:08:04Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -6766,8 +6766,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "48 мин",
-      "card": "cards/7689d961f04b0ad9197dd1e248e2e882117f496513b86fe9a126b88f7e7804d7.json",
-      "sha256": "7689d961f04b0ad9197dd1e248e2e882117f496513b86fe9a126b88f7e7804d7",
+      "card": "cards/9696d01aa9e7656cf2ab47effa7d6fd19de1ed1ee657810643331300c1d1fdb5.json",
+      "sha256": "9696d01aa9e7656cf2ab47effa7d6fd19de1ed1ee657810643331300c1d1fdb5",
       "localized": true,
       "provider": "github"
     },
