@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798846488,
-  "updatedAt": "2027-01-01T23:32:36Z",
+  "revision": 1798869839,
+  "updatedAt": "2027-01-02T06:01:22Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -2018,8 +2018,8 @@
       ],
       "imdbRating": "7.4",
       "runtime": "46 мин",
-      "card": "cards/939480e79f1f68f5389979c7dba3ae834d16744f93e938fdd65154db19f078cf.json",
-      "sha256": "939480e79f1f68f5389979c7dba3ae834d16744f93e938fdd65154db19f078cf",
+      "card": "cards/f00a9a0a136d4488f45b7e69a6ab0dc22b7a2a91b02ff7e467eab10fa299bf02.json",
+      "sha256": "f00a9a0a136d4488f45b7e69a6ab0dc22b7a2a91b02ff7e467eab10fa299bf02",
       "localized": true,
       "provider": "github"
     },
@@ -4913,8 +4913,8 @@
         "Телеигра"
       ],
       "imdbRating": "7.3",
-      "card": "cards/d77978ac28bf6a99b208f7746d5ad76b73b6e5ccf089e277759335245ff7d3f7.json",
-      "sha256": "d77978ac28bf6a99b208f7746d5ad76b73b6e5ccf089e277759335245ff7d3f7",
+      "card": "cards/cc883ea8a2bcd507ce5fd9d70b3aab3e1652f7a6ca074492cc20c69ee1209559.json",
+      "sha256": "cc883ea8a2bcd507ce5fd9d70b3aab3e1652f7a6ca074492cc20c69ee1209559",
       "localized": true,
       "provider": "github"
     },
