@@ -1,0 +1,217 @@
+{
+  "id": "tt51056478",
+  "type": "series",
+  "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7b6347261d67d23548954fb895edfbe334d771e4bce53afe1e32d73697a4652e.jpg",
+  "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/42ea8307798e3c690d23dd10403d4160ac511566abaed47c60ddc0d819f31ffb.jpg",
+  "genres": [],
+  "imdbRating": "6.0",
+  "releaseInfo": "2026–",
+  "trailers": [],
+  "name": "Очарованные",
+  "description": "На тихой окраине городка Искры, где жители даже не подозревают о соседстве с потусторонними силами, живут сёстры-двойняшки Злата и Марья, которые с детства знают: лишь одной из них суждено унаследовать от матери Ядвиги дар хранительницы границы между миром людей и миром теней. Казалось, судьба уже всё решила — волшебный дар пробудился в прилежной отличнице Злате. А Марья не готова жить по чужим правилам: она не хочет бесконечно зубрить заклинания, мечтает о простой человеческой жизни — дружбе, веселье, свободе — и никак не может найти своё предназначение. Всё меняется, когда она, желая победить в споре с заносчивой приёмной дочерью мэра Соней, случайно открывает портал в мир теней. Пытаясь исправить её ошибку, Злата погибает. Теперь у Марьи есть всего девять дней, чтобы отправиться по следу древних чудес, отыскать живую воду и спасти сестру, пока тьма окончательно не забрала её и не проникла в мир людей.",
+  "aliases": [
+    "Очарованные",
+    "Enchanted"
+  ],
+  "kpId": 10153042,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/series/tt51056478.json",
+    "https://www.kinopoisk.ru/film/10153042/"
+  ],
+  "year": "2026",
+  "imdbId": "tt51056478",
+  "ids": [
+    "tt51056478"
+  ],
+  "originalName": "Enchanted",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2027-01-02T13:36:10Z",
+  "videos": [
+    {
+      "id": "tt51056478:1:1",
+      "season": 1,
+      "episode": 1,
+      "title": "Калинов мост",
+      "description": "Колдунья Ядвига запрещает дочерям Марье и Злате появляться на балу Кощея, мэра города Искры. Марья идёт наперекор воле матери.",
+      "released": "2026-11-14"
+    },
+    {
+      "id": "tt51056478:1:2",
+      "season": 1,
+      "episode": 2,
+      "title": "Живая вода",
+      "description": "Ядвига и Марья ищут способ спасти Злату из мира теней. Журналист Свистунов-Наждачный решает доказать, что магия существует.",
+      "released": "2026-11-14"
+    },
+    {
+      "id": "tt51056478:1:3",
+      "season": 1,
+      "episode": 3,
+      "title": "Туман",
+      "description": "Софья, подопечная Кощея, случайно слышит, как её парень Иван признаётся в любви Марье. Злата получает шанс обрести вечный покой.",
+      "released": "2026-11-21"
+    },
+    {
+      "id": "tt51056478:1:4",
+      "season": 1,
+      "episode": 4,
+      "title": "Время откровений",
+      "description": "Древо откровений устраивает проверку Марье и её спутникам. Злата и опасный колдун Верлиока пытаются выбраться из мира теней.",
+      "released": "2026-11-28"
+    },
+    {
+      "id": "tt51056478:1:5",
+      "season": 1,
+      "episode": 5,
+      "title": "Призрачная чума",
+      "description": "Марья хочет снять проклятье с повелителя мороза Карачуна. Ядвига подозревает, что Кощей расплёл косу Златы.",
+      "released": "2026-12-05"
+    },
+    {
+      "id": "tt51056478:1:6",
+      "season": 1,
+      "episode": 6,
+      "title": "Башня времени",
+      "description": "Кощей обнаруживает, что его оболгал Христофорыч, помощник Ядвиги. Марья ревнует Ивана к красавице Зарянице.",
+      "released": "2026-12-12"
+    },
+    {
+      "id": "tt51056478:1:7",
+      "season": 1,
+      "episode": 7,
+      "title": "Посвящение",
+      "description": "Ядвига боится, что Марья погибнет во время обряда посвящения. Софья узнаёт, где Кощей прячет иглу, гарантирующую его бессмертие.",
+      "released": "2026-12-19"
+    },
+    {
+      "id": "tt51056478:1:8",
+      "season": 1,
+      "episode": 8,
+      "title": "Заклинание правды",
+      "description": "Иван должен отобрать у Софьи волшебный меч. Христофорыч предупреждает Ивана и Кузьму о надвигающейся опасности.",
+      "released": "2026-12-26"
+    }
+  ],
+  "episodeProvider": "github",
+  "seasons": [
+    {
+      "number": 1,
+      "name": "Сезон 1"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Очарованные / Сезон: 1 / Серии: 1-8 из 8 (Илья Шеховцов) [2026, Россия, фэнтези, приключения, WEBRip 1080p] + Sub (Rus)",
+      "magnet": "magnet:?xt=urn:btih:08007784B8C7DCF6CA12CDAA37E073A8182D2ACB&tr=http%3A%2F%2Fbt.t-ru.org%2Fann",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 25082609008,
+      "size": "23.36 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Очарованные / Сезон: 1 / Серии: 1-8 из 8 (Илья Шеховцов) [2026, Россия, фэнтези, приключения, WEBRip 1080p] + Sub (Rus)"
+    },
+    {
+      "title": "Очарованные (1 сезон: 1-8 серии из 8) / 2026 / РУ, СТ / HEVC / WEB-DLRip (1080p)",
+      "magnet": "magnet:?xt=urn:btih:6A0F40541A0CA8BDFA4BC1D6D506D0348BA52101",
+      "quality": "1080p",
+      "source": "JacRed · kinozal",
+      "bytes": 9771050598,
+      "size": "9.10 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Очарованные (1 сезон: 1-8 серии из 8) / 2026 / РУ, СТ / HEVC / WEB-DLRip (1080p)"
+    },
+    {
+      "title": "Очарованные (2026) WEBRip [H.265/2160p] [4K, SDR, 8-bit] (сезон 1, серии 1-8 из 8)",
+      "magnet": "magnet:?xt=urn:btih:02D853DA2B21B7A2EEB72CF87FDF505F0A271089",
+      "quality": "4K",
+      "source": "JacRed · nnmclub",
+      "bytes": 39835821670,
+      "size": "37.10 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Очарованные (2026) WEBRip [H.265/2160p] [4K, SDR, 8-bit] (сезон 1, серии 1-8 из 8)"
+    },
+    {
+      "title": "Очарованные / Сезон: 1 / Серии: 1-8 из 8 (Илья Шеховцов) [2026, Россия, фэнтези, приключения, HDR, WEBRip 2160p] + Sub (Rus)",
+      "magnet": "magnet:?xt=urn:btih:4EE6E3D0D3D826E26F7D9A158FBC5818781EEAE7&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 40651865456,
+      "size": "37.86 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Очарованные / Сезон: 1 / Серии: 1-8 из 8 (Илья Шеховцов) [2026, Россия, фэнтези, приключения, HDR, WEBRip 2160p] + Sub (Rus)"
+    },
+    {
+      "title": "Очарованные (1 сезон) [+2 серия] [Оригинал] [1080p]",
+      "magnet": "magnet:?xt=urn:btih:81BF0D435045C0BCE03360FB7CFCDF0B86168C8D&tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce&tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · ultradox",
+      "bytes": 4488240824,
+      "size": "4.18 GB",
+      "episode": 0,
+      "episodeFrom": 2,
+      "episodeTo": 2,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Очарованные (1 сезон) [+2 серия] [Оригинал] [1080p]"
+    },
+    {
+      "title": "Очарованные (1 сезон) [+8 серия] [Оригинал] [1080p]",
+      "magnet": "magnet:?xt=urn:btih:283208902BE6B4AAE38494F376B9F3D4C15B8FE2&tr=http%3A%2F%2Fultradox.studio%3A2710%2Fannounce&tr=udp%3A%2F%2Ftracker.fatkhoala.org%3A13760%2Fannounce&tr=udp%3A%2F%2Ftracker.tallpenguin.org%3A15790%2Fannounce&tr=http%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexplodie.org%3A6969%2Fannounce&tr=udp%3A%2F%2Fexodus.desync.com%3A6969%2Fannounce&tr=http%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Ftracker.opentrackr.org%3A1337%2Fannounce&tr=udp%3A%2F%2Fopentracker.i2p.rocks%3A6969%2Fannounce",
+      "quality": "1080p",
+      "source": "JacRed · ultradox",
+      "bytes": 17330193039,
+      "size": "16.14 GB",
+      "episode": 0,
+      "episodeFrom": 8,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Очарованные (1 сезон) [+8 серия] [Оригинал] [1080p]"
+    },
+    {
+      "title": "Очарованные / Сезон: 1 / Серии: 1-8 из 8 (Илья Шеховцов) [2026, Россия, фэнтези, приключения, SDR, WEBRip 2160p] + Sub (Rus)",
+      "magnet": "magnet:?xt=urn:btih:B67E878DD5376FDC4804EA239241079B4A0A572B&tr=http%3A%2F%2Fbt.t-ru.org%2Fann",
+      "quality": "4K",
+      "source": "JacRed · rutracker",
+      "bytes": 40791451893,
+      "size": "37.99 GB",
+      "episode": 0,
+      "episodeFrom": 1,
+      "episodeTo": 8,
+      "season": 1,
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Очарованные / Сезон: 1 / Серии: 1-8 из 8 (Илья Шеховцов) [2026, Россия, фэнтези, приключения, SDR, WEBRip 2160p] + Sub (Rus)"
+    }
+  ],
+  "sourcesUpdatedAt": "2027-01-02T13:36:10Z",
+  "artworkSources": {
+    "poster": "https://live.metahub.space/poster/small/tt51056478/img",
+    "background": "https://live.metahub.space/background/medium/tt51056478/img"
+  }
+}
