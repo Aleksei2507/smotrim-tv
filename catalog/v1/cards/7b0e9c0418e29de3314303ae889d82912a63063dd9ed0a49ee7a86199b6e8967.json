@@ -1,0 +1,49 @@
+{
+  "id": "tt5897826",
+  "type": "movie",
+  "poster": "https://live.metahub.space/poster/small/tt5897826/img",
+  "background": "https://live.metahub.space/background/medium/tt5897826/img",
+  "genres": [
+    "Мультфильм"
+  ],
+  "runtime": "17 мин",
+  "imdbRating": "6.9",
+  "releaseInfo": "1991",
+  "trailers": [],
+  "name": "Потец",
+  "description": "Отец пытается иносказательно объяснить детям значение слова «потец». Но сыновья требуют прямого ответа.",
+  "aliases": [
+    "Потец",
+    "Potets"
+  ],
+  "kpId": 485332,
+  "origin": "ru",
+  "metadataProvider": "kinopoisk",
+  "metadataSources": [
+    "https://v3-cinemeta.strem.io/meta/movie/tt5897826.json",
+    "https://www.kinopoisk.ru/film/485332/"
+  ],
+  "year": "1992",
+  "imdbId": "tt5897826",
+  "ids": [
+    "tt5897826"
+  ],
+  "originalName": "Potets",
+  "localized": true,
+  "ratingSource": "IMDb",
+  "updatedAt": "2027-01-02T06:59:13Z",
+  "sources": [
+    {
+      "title": "Потец / Potets / Frother (Александр Федулов) [1992, Россия, мистерия, авангард, абсурд, психоделика, анимация, экранизация, короткий метр, HDTV 1080p] [реставрированная версия]",
+      "magnet": "magnet:?xt=urn:btih:EB014A0A8A90E34AA8729FA2A0777AA48A6B8F6E&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann",
+      "quality": "1080p",
+      "source": "JacRed · rutracker",
+      "bytes": 803733504,
+      "size": "0.75 GB",
+      "audioLanguage": "ru",
+      "label": "Оригинальный русский звук",
+      "languageEvidence": "Потец / Potets / Frother (Александр Федулов) [1992, Россия, мистерия, авангард, абсурд, психоделика, анимация, экранизация, короткий метр, HDTV 1080p] [реставрированная версия]"
+    }
+  ],
+  "sourcesUpdatedAt": "2027-01-02T06:59:13Z"
+}

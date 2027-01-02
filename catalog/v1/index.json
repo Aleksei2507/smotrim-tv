@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "revision": 1798869839,
-  "updatedAt": "2027-01-02T06:01:22Z",
+  "revision": 1798873245,
+  "updatedAt": "2027-01-02T07:00:44Z",
   "selectionNote": "Редакционная подборка популярных и высокооценённых фильмов и сериалов; не официальный рейтинг по местам.",
   "references": [
     "https://www.kinopoisk.ru/lists/movies/top250/",
@@ -10,6 +10,143 @@
     "https://www.imdb.com/chart/toptv/"
   ],
   "items": [
+    {
+      "id": "tt52720249",
+      "ids": [
+        "tt52720249"
+      ],
+      "imdbId": "tt52720249",
+      "name": "Тяжёлый люкс",
+      "type": "series",
+      "year": "2026",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/9ba97a76744531eba18d6b95251661f31c5bf7c579556ae4c3bd263e6f229bd0.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/32aab9306589e22d8dead8f3455611728a5468bb9e1046291492d5982859ecc6.jpg",
+      "description": "Жена богатого девелопера Ксения живёт в мире дорогих брендов, закрытых клубов и вечной борьбы за статус. Она отчаянно пытается стать своей среди рублёвских жён, а после одной трагической случайности Ксения вынуждена начать торговать элитным контрафактом.",
+      "originalName": "Severe Luxury",
+      "aliases": [
+        "Тяжёлый люкс",
+        "Severe Luxury"
+      ],
+      "genres": [
+        "Драма",
+        "Криминал"
+      ],
+      "imdbRating": "5.9",
+      "card": "cards/1a75c01aabdb62e8ec2f9a182f41fbea6cd4f570e15ff5dec3ab0d9185781b76.json",
+      "sha256": "1a75c01aabdb62e8ec2f9a182f41fbea6cd4f570e15ff5dec3ab0d9185781b76",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt51056478",
+      "ids": [
+        "tt51056478"
+      ],
+      "imdbId": "tt51056478",
+      "name": "Очарованные",
+      "type": "series",
+      "year": "2026",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/7b6347261d67d23548954fb895edfbe334d771e4bce53afe1e32d73697a4652e.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/42ea8307798e3c690d23dd10403d4160ac511566abaed47c60ddc0d819f31ffb.jpg",
+      "description": "На тихой окраине городка Искры, где жители даже не подозревают о соседстве с потусторонними силами, живут сёстры-двойняшки Злата и Марья, которые с детства знают: лишь одной из них суждено унаследовать от матери Ядвиги дар хранительницы границы между миром людей и миром теней. Казалось, судьба уж…",
+      "originalName": "Enchanted",
+      "aliases": [
+        "Очарованные",
+        "Enchanted"
+      ],
+      "genres": [],
+      "imdbRating": "6.0",
+      "card": "cards/8cfffc6ca5f9a2372ea5c318ad97f1744fdddc74ed01366c823d7759cfa52a00.json",
+      "sha256": "8cfffc6ca5f9a2372ea5c318ad97f1744fdddc74ed01366c823d7759cfa52a00",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt32603540",
+      "ids": [
+        "tt32603540"
+      ],
+      "imdbId": "tt32603540",
+      "name": "Ландыши",
+      "type": "series",
+      "year": "2024",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/8f7b4ae13abed612b7d8776559e843388c40d0d1d0fde9306b11a23396c28f91.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/818c3a24f1dacdbfd8fae390359d7a7928d43bb00f2e67c3fcfff3c2db0af62e.jpg",
+      "description": "Катя Орлова и Леха Данилин встречаются в провинциальном русском городе и женятся в один день. Он — обычный парень, а она — рафинированная дочка миллиардера, выросшая в Лондоне и потерявшая родителей в автомобильной катастрофе. Их отношения — борьба противоположностей.",
+      "originalName": "Lilies",
+      "aliases": [
+        "Ландыши",
+        "Lilies"
+      ],
+      "genres": [
+        "Драма"
+      ],
+      "imdbRating": "4.4",
+      "card": "cards/9f1d9ef8afdb034d69da08615771f10ac4436c7b836f592a0de1d152c1ace3cf.json",
+      "sha256": "9f1d9ef8afdb034d69da08615771f10ac4436c7b836f592a0de1d152c1ace3cf",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt7038964",
+      "ids": [
+        "tt7038964"
+      ],
+      "imdbId": "tt7038964",
+      "name": "Три кота",
+      "type": "series",
+      "year": "2015",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/aaa75cab7deaa8a07797e39f980a483538380c7c0afc9b9231859f64e8401bd3.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/4ee97a47788dd629a9c6000c2741a8b97973d66387f00cf3e8dd9e8a8470da99.jpg",
+      "description": "Три кота — история о повседневной жизни, отношениях и приключениях трех маленьких любознательных котят Коржика, Компота и Карамельки. В их большой семье жизнь никогда не стоит на месте: вместе они учатся выражать эмоции, поддерживать друг друга и находить выход из любой, даже непростой на первый…",
+      "originalName": "Kid-E-Cats",
+      "aliases": [
+        "Три кота",
+        "Kid-E-Cats"
+      ],
+      "genres": [
+        "Мультфильм",
+        "Семейный"
+      ],
+      "imdbRating": "6.6",
+      "runtime": "5 мин",
+      "card": "cards/ff6187edcc3ecac256fcfd876ebb87fd209ac0c6f4beea8b0885a37173505b73.json",
+      "sha256": "ff6187edcc3ecac256fcfd876ebb87fd209ac0c6f4beea8b0885a37173505b73",
+      "localized": true,
+      "provider": "github"
+    },
+    {
+      "id": "tt5897826",
+      "ids": [
+        "tt5897826"
+      ],
+      "imdbId": "tt5897826",
+      "name": "Потец",
+      "type": "movie",
+      "year": "1992",
+      "origin": "ru",
+      "poster": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/11fbe71b8d87e59ddbc54702158f33696eb0515fc7a338ddde25a9cc39367b5f.jpg",
+      "background": "https://raw.githubusercontent.com/Aleksei2507/smotrim-tv/main/catalog/v1/images/69847aeab5730588cf5cd7215508c5df4b84c80816c6db4bf76fa54d2905dcc0.jpg",
+      "description": "Отец пытается иносказательно объяснить детям значение слова «потец». Но сыновья требуют прямого ответа.",
+      "originalName": "Potets",
+      "aliases": [
+        "Потец",
+        "Potets"
+      ],
+      "genres": [
+        "Мультфильм"
+      ],
+      "imdbRating": "6.9",
+      "runtime": "17 мин",
+      "card": "cards/bf795ae1a36d9f49de9b05ee10dd043aa225e20b6d6c14fd922b76873287974e.json",
+      "sha256": "bf795ae1a36d9f49de9b05ee10dd043aa225e20b6d6c14fd922b76873287974e",
+      "localized": true,
+      "provider": "github"
+    },
     {
       "id": "tt13918446",
       "ids": [
